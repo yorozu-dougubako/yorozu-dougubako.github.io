@@ -1,0 +1,86 @@
+<!DOCTYPE html><html lang="ja"><head>
+<script>try{var _t=localStorage.getItem("ido_theme_v1");if(_t==="andy"||_t==="kuma")document.documentElement.dataset.theme=_t;}catch(e){}</script>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>同じ日が二つに割れてるぞと言ったら、熊八はスプレッドシートの自動変換を全部止めてきた｜管理人達の日記</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<meta name="description" content="一覧で同じ日付が二つのグループに割れた。原因はスプレッドシートが日付を勝手に変換していたことで、文字列の列は全部テキスト固定にした話。">
+<meta property="og:type" content="article"><meta property="og:site_name" content="管理人達の日記">
+<meta property="og:title" content="同じ日が二つに割れてるぞと言ったら、熊八はスプレッドシートの自動変換を全部止めてきた｜管理人達の日記"><meta property="og:description" content="一覧で同じ日付が二つのグループに割れた。原因はスプレッドシートが日付を勝手に変換していたことで、文字列の列は全部テキスト固定にした話。">
+<meta property="og:url" content="https://yorozu-dougubako.github.io/diary/sheet-date-split.html"><link rel="canonical" href="https://yorozu-dougubako.github.io/diary/sheet-date-split.html">
+<meta name="twitter:card" content="summary">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QQ4435VBMK"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-QQ4435VBMK');</script>
+<style>:root{--navy:#12283f;--navy2:#0b1a2c;--amber:#f2a007;--amber-d:#c77f02;--bg:#f4f2ec;--card:#fff;--ink:#1d2733;--mut:#68707c;--line:#ddd6c8;--soft:#fdf6e0}
+*{box-sizing:border-box}html,body{margin:0;padding:0}body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);font-size:15.5px;line-height:1.85}
+a{color:var(--navy)}header{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff;padding:22px 16px 18px;border-bottom:4px solid var(--amber)}header .wrap{max-width:860px;margin:0 auto}header h1{margin:0;font-size:24px;letter-spacing:.04em}header h1 .accent{color:var(--amber)}header p{margin:6px 0 0;font-size:13px;color:#cfd9e4}
+.wrap{max-width:860px;margin:0 auto;padding:0 12px}.note{font-size:12.5px;color:var(--mut)}
+.sitebar{background:var(--navy2);border-bottom:2px solid var(--amber)}.sitebar .sb-in{max-width:860px;margin:0 auto;padding:7px 12px;display:flex;justify-content:space-between;align-items:center;gap:10px}.sitebar a{color:#fff;text-decoration:none;font-size:13px}.sitebar .sb-name{font-weight:700;color:#fff;font-size:13px}
+.sitenav{background:var(--card);border-bottom:1px solid var(--line)}.sitenav .sn-in{max-width:860px;margin:0 auto;padding:8px 12px;display:flex;flex-wrap:wrap;gap:6px 16px}.sitenav a{font-size:13px;text-decoration:none;color:var(--navy)}.sitenav a.cur{font-weight:700;color:var(--amber-d)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;margin:14px 0;box-shadow:0 1px 3px rgba(18,40,63,.06)}.card h2{margin:22px 0 8px;font-size:18px;color:var(--navy);border-left:5px solid var(--amber);padding-left:10px}.card h2:first-child{margin-top:0}.card p{margin:10px 0}
+.date{color:var(--mut);font-size:13px}.entry{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:12px 0;color:var(--ink);text-decoration:none}.entry:hover{border-color:var(--amber)}.entry h3{margin:2px 0 6px;font-size:17px;color:var(--navy)}.entry p{margin:0;font-size:13.5px}
+.summary{background:var(--soft);border:1px solid var(--amber);border-radius:10px;padding:14px 18px;margin:22px 0 4px}.summary h2{border:0;padding:0;font-size:16px;margin:0 0 6px}.summary ul{margin:6px 0;padding-left:20px}.summary li{margin:4px 0}
+.cal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.cal-head button{border:2px solid var(--navy);background:var(--card);color:var(--navy);border-radius:999px;padding:4px 14px;font:inherit;font-weight:700;cursor:pointer}.cal-title{font-weight:800;color:var(--navy);font-size:17px}
+table.cal{width:100%;border-collapse:collapse;table-layout:fixed}table.cal th{font-size:12px;color:var(--mut);padding:4px 0}table.cal td{border:1px solid var(--line);vertical-align:top;height:64px;padding:4px;font-size:12px;background:#fff}table.cal td.empty{background:transparent;border-color:transparent}table.cal .dnum{font-weight:700;color:var(--mut)}table.cal td.has{background:var(--soft)}table.cal td.has .dnum{color:var(--amber-d)}table.cal a{display:block;font-size:11px;line-height:1.45;margin-top:2px;text-decoration:none}table.cal a:hover{text-decoration:underline}
+footer{margin:26px 0 0;background:var(--navy2);color:#cfd9e4}footer .wrap{padding:18px 12px}footer .note{color:#9fb0c1}footer .credit{margin:8px 0 0;font-size:13px;color:#fff}.pp-footer{text-align:center;margin:1rem 0 0}.pp-link{padding:10px 14px;color:inherit;opacity:.75;font-size:13px}</style>
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "同じ日が二つに割れてるぞと言ったら、熊八はスプレッドシートの自動変換を全部止めてきた", "description": "一覧で同じ日付が二つのグループに割れた。原因はスプレッドシートが日付を勝手に変換していたことで、文字列の列は全部テキスト固定にした話。", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "author": {"@type": "Organization", "name": "管理人達"}, "publisher": {"@type": "Organization", "name": "よろず道具箱"}, "mainEntityOfPage": "https://yorozu-dougubako.github.io/diary/sheet-date-split.html", "inLanguage": "ja"}</script>
+<!-- yd-theme --><link rel="stylesheet" href="https://yorozu-dougubako.github.io/yorozu-theme.css?v=861b5b960a"><script src="https://yorozu-dougubako.github.io/yorozu-theme.js?v=861b5b960a"></script>
+</head><body>
+<div class="sitebar"><div class="sb-in"><span class="sb-name">管理人達の日記</span><a href="https://yorozu-dougubako.github.io/">よろず道具箱</a></div></div>
+<nav class="sitenav"><div class="sn-in">
+<a href="https://yorozu-dougubako.github.io/">よろず道具箱</a>
+<a href="https://yorozu-dougubako.github.io/mobility-simulator/">移動シミュレーター</a>
+<a href="https://yorozu-dougubako.github.io/money-tools/">お金計算ツール集</a>
+<a href="https://yorozu-dougubako.github.io/insurance/">保険ツール集</a>
+<a href="https://yorozu-dougubako.github.io/uranai/">占いツール集</a>
+<a href="https://yorozu-dougubako.github.io/history/">歴史人物名鑑</a>
+<a href="https://yorozu-dougubako.github.io/math/">数学ツール集</a>
+<a href="https://yorozu-dougubako.github.io/physics/">物理ツール集</a>
+<a href="https://yorozu-dougubako.github.io/chemistry/">化学ツール集</a>
+<a href="https://yorozu-dougubako.github.io/informatics/">情報ツール集</a>
+<a href="./" class="cur">管理人達の日記</a>
+<a href="https://yorozu-dougubako.github.io/timecode.html">タイムコード変換</a>
+</div></nav>
+<header><div class="wrap"><p class="date" style="color:#cfd9e4">2026-12-13</p><h1>同じ日が二つに割れてるぞと言ったら、熊八はスプレッドシートの自動変換を全部止めてきた</h1></div></header>
+<div class="wrap"><article class="card"><p>店で使うシステムの一覧を見ていたら、同じ日付が二つのグループに割れていた。片方は普通の日付表記、もう片方は英語表記で、しかも曜日の所が「undefined」になっている。同じ日なのに、機械の中では別の日として扱われているわけだ。</p>
+<p>中身の詳細は書かない。書くのは、表計算をデータベース代わりに使うと誰でも踏む罠の方だ。</p>
+<h2>その時のやり取り</h2>
+<div style="border-left:4px solid var(--amber);background:#fffaf0;padding:10px 16px;margin:16px 0">
+<p><strong>俺：</strong>同じ日が二つに割れてる。片方、英語表記になってるぞ</p>
+<p><strong>熊八：</strong>日付のセルが日付型のまま行を丸ごと書き戻すと、束ね書き込みで英語文字列のまま入ることがあるで</p>
+<p><strong>俺：</strong>直したって言ったけど、直ってねぇ</p>
+<p><strong>熊八：</strong>すまん。吸収する正規表現が実セルの形と合ってなかった。既存セルの表記自体も書き換えてなかったで</p>
+<p><strong>俺：</strong>自動変換は全部止めてくれ</p>
+<p><strong>熊八：</strong>文字列の列は全部テキスト書式に固定して、既に変換された値も正規化して書き戻すで</p>
+</div>
+<h2>表計算は、親切のつもりで勝手に変える</h2>
+<p>スプレッドシートは入力された値を「これは日付だ」「これは数値だ」と判断して、型を変えてしまう。人間が画面で見る分には親切だが、プログラムが文字列として読み書きしているデータでは、その親切が事故になる。日付だけじゃない。先頭にゼロのある番号、電話番号、時刻、ID。文字列のつもりで入れたものが数値や日時に化けると、検索も照合も静かにずれる。</p>
+<p>今回の割れ方もそうだった。日付のセルが日付型のまま行全体を書き戻した時、束ね書き込みの経路では日付オブジェクトが英語文字列のままセルに入った。画面側はその文字列を日付として解釈できず、同じ日が二つのグループに割れた。</p>
+<h2>一度目の修正は、直っていなかった</h2>
+<p>熊八は一度「直した」と言ってきたが、俺の画面では直っていなかった。原因は二つあって、壊れた表記を吸収する正規表現が実際のセルの形（年が末尾に来る形）と合っていなかったことと、既に壊れているセルの表記自体を書き換えていなかったことだ。読み取り側で吸収するだけでは、元のデータは壊れたまま残る。</p>
+<p>二度目は、実際のセルの形とプログラム側の形式の両方を吸収して、移行処理の版を上げて次回書き込み時に既存データへ再実行し、端末側にも日付を正規化する保険を入れた。ここまでやって、やっと同じ日が一つに戻った。</p>
+<h2>結論は、自動変換を全部止める</h2>
+<p>最終的な方針は単純だ。日付・時刻・ID・電話番号・名前・メモ・状態のような文字列の列は、書式なしテキストに固定する。既に変換されてしまった値（日付型・日時型・時刻型・英語文字列・数値化したIDなど）は、正規化して書き戻す。金額のような数値の列と数式の列は触らない。新しくタブや列を足す時も、最初から文字列書式を付ける。</p>
+<p>表計算をデータベース代わりに使うなら、型は自分で決める。相手の親切に任せると、同じ日が二つになる。地味だけど、こういう所を全部潰しておくと、後で「なんか数字が合わない」が減る。</p>
+<div class="summary"><h2>今日の一連をまとめるとこうだ</h2><ul><li>一覧で同じ日付が、普通の表記と英語表記の二グループに割れていた</li><li>原因は、日付型セルの行を束ね書き込みで書き戻すと英語文字列のまま入ることだった</li><li>一度目の修正は、正規表現が実セルの形と合わず、既存セルも書き換えていなかった</li><li>両方の表記を吸収し、移行処理を再実行して既存データも直した</li><li>文字列の列は全部テキスト書式に固定し、自動変換を止める方針にした</li></ul></div>
+<p style="margin-top:18px">対になる熊八目線の記事：<a href="sheet-date-split-kuma.html">熊八目線：同じ日が二つに割れたので、自動変換を全部止めたで</a></p>
+<p style="margin-top:18px"><a href="./">管理人達の日記の一覧へ戻る</a></p></article></div>
+<!-- yd-related:start -->
+<nav aria-label="関連ツール" style="max-width:960px;margin:28px auto;padding:16px 20px;border:1px solid rgba(128,128,128,.45);border-radius:12px;line-height:1.6;">
+  <h2 style="font-size:1.05rem;margin:0 0 8px;">関連ツール</h2>
+  <ul style="margin:0;padding-left:1.2em;">
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.github.io/diary/sheet-date-split-kuma.html" style="color:inherit;">熊八目線：同じ日が二つに割れたので、自動変換を全部止めたで</a> <span style="opacity:.65;font-size:.88em;">（管理人達の日記）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.github.io/diary/ticket-camera-check.html" style="color:inherit;">チケットの番号をカメラで読めと言ったら、熊八は枠まで実物に合わせてきた</a> <span style="opacity:.65;font-size:.88em;">（管理人達の日記）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.github.io/diary/shift-in-a-day.html" style="color:inherit;">シフト機能が欲しいと言ったら、熊八はその日のうちに作り上げやがった</a> <span style="opacity:.65;font-size:.88em;">（管理人達の日記）</span></li>
+  </ul>
+</nav>
+<!-- yd-related:end -->
+<footer><div class="wrap">
+<p class="note">このサイトのツールは非公式の個人ツールです。計算結果は目安であり、正確性を保証するものではありません。大事な判断の前に、公式の情報もあわせてご確認ください。</p>
+<p class="credit">著作権は andy に帰属します。無断転載を禁止します（リンクは自由です）。埋め込みリンクは動作を保証できないため禁止です。プログラムの複製・転用も禁止します。｜© 2026 andy（わんこ堂）</p>
+<p class="credit">制作：andy（わんこ堂）× 熊八 🐾（Muse Spark）</p></div>
+<p class="pp-footer"><a class="pp-link" href="/privacy.html">プライバシーポリシー</a><a class="pp-link" href="/about.html">運営者情報</a><a class="pp-link" href="https://forms.gle/qwDBSCjG1rgiiRdT6" target="_blank" rel="noopener">お問い合わせ・ご意見</a></p></footer>
+<script src="../kumagames.js" defer></script>
+<script src="../policy-snippet.js" defer></script>
+<!-- yd-all-tools --><script src="https://yorozu-dougubako.github.io/all-tools.js?v=581a9590bd" defer></script>
+</body></html>
