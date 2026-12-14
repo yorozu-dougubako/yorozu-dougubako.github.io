@@ -1,0 +1,90 @@
+<!DOCTYPE html><html lang="ja"><head>
+<script>try{var _t=localStorage.getItem("ido_theme_v1");if(_t==="andy"||_t==="kuma")document.documentElement.dataset.theme=_t;}catch(e){}</script>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>埋め込みもアプリ化も自由にしろと言ったら、熊八は八百ページ全部に仕込んできた｜管理人達の日記</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<meta name="description" content="よろず道具箱の埋め込み表示を条件付きで自由にし、各ツールページにホーム画面へ追加する「アプリ化」ボタンを付けた日。八百ページ超を一括で書き換えた話。">
+<meta property="og:type" content="article"><meta property="og:site_name" content="管理人達の日記">
+<meta property="og:title" content="埋め込みもアプリ化も自由にしろと言ったら、熊八は八百ページ全部に仕込んできた｜管理人達の日記"><meta property="og:description" content="よろず道具箱の埋め込み表示を条件付きで自由にし、各ツールページにホーム画面へ追加する「アプリ化」ボタンを付けた日。八百ページ超を一括で書き換えた話。">
+<meta property="og:url" content="https://yorozu-dougubako.github.io/diary/open-the-toolbox.html"><link rel="canonical" href="https://yorozu-dougubako.github.io/diary/open-the-toolbox.html">
+<meta name="twitter:card" content="summary">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QQ4435VBMK"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-QQ4435VBMK');</script>
+<style>:root{--navy:#12283f;--navy2:#0b1a2c;--amber:#f2a007;--amber-d:#c77f02;--bg:#f4f2ec;--card:#fff;--ink:#1d2733;--mut:#68707c;--line:#ddd6c8;--soft:#fdf6e0}
+*{box-sizing:border-box}html,body{margin:0;padding:0}body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);font-size:15.5px;line-height:1.85}
+a{color:var(--navy)}header{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff;padding:22px 16px 18px;border-bottom:4px solid var(--amber)}header .wrap{max-width:860px;margin:0 auto}header h1{margin:0;font-size:24px;letter-spacing:.04em}header h1 .accent{color:var(--amber)}header p{margin:6px 0 0;font-size:13px;color:#cfd9e4}
+.wrap{max-width:860px;margin:0 auto;padding:0 12px}.note{font-size:12.5px;color:var(--mut)}
+.sitebar{background:var(--navy2);border-bottom:2px solid var(--amber)}.sitebar .sb-in{max-width:860px;margin:0 auto;padding:7px 12px;display:flex;justify-content:space-between;align-items:center;gap:10px}.sitebar a{color:#fff;text-decoration:none;font-size:13px}.sitebar .sb-name{font-weight:700;color:#fff;font-size:13px}
+.sitenav{background:var(--card);border-bottom:1px solid var(--line)}.sitenav .sn-in{max-width:860px;margin:0 auto;padding:8px 12px;display:flex;flex-wrap:wrap;gap:6px 16px}.sitenav a{font-size:13px;text-decoration:none;color:var(--navy)}.sitenav a.cur{font-weight:700;color:var(--amber-d)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;margin:14px 0;box-shadow:0 1px 3px rgba(18,40,63,.06)}.card h2{margin:22px 0 8px;font-size:18px;color:var(--navy);border-left:5px solid var(--amber);padding-left:10px}.card h2:first-child{margin-top:0}.card p{margin:10px 0}
+.date{color:var(--mut);font-size:13px}.entry{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:12px 0;color:var(--ink);text-decoration:none}.entry:hover{border-color:var(--amber)}.entry h3{margin:2px 0 6px;font-size:17px;color:var(--navy)}.entry p{margin:0;font-size:13.5px}
+.summary{background:var(--soft);border:1px solid var(--amber);border-radius:10px;padding:14px 18px;margin:22px 0 4px}.summary h2{border:0;padding:0;font-size:16px;margin:0 0 6px}.summary ul{margin:6px 0;padding-left:20px}.summary li{margin:4px 0}
+.cal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.cal-head button{border:2px solid var(--navy);background:var(--card);color:var(--navy);border-radius:999px;padding:4px 14px;font:inherit;font-weight:700;cursor:pointer}.cal-title{font-weight:800;color:var(--navy);font-size:17px}
+table.cal{width:100%;border-collapse:collapse;table-layout:fixed}table.cal th{font-size:12px;color:var(--mut);padding:4px 0}table.cal td{border:1px solid var(--line);vertical-align:top;height:64px;padding:4px;font-size:12px;background:#fff}table.cal td.empty{background:transparent;border-color:transparent}table.cal .dnum{font-weight:700;color:var(--mut)}table.cal td.has{background:var(--soft)}table.cal td.has .dnum{color:var(--amber-d)}table.cal a{display:block;font-size:11px;line-height:1.45;margin-top:2px;text-decoration:none}table.cal a:hover{text-decoration:underline}
+footer{margin:26px 0 0;background:var(--navy2);color:#cfd9e4}footer .wrap{padding:18px 12px}footer .note{color:#9fb0c1}footer .credit{margin:8px 0 0;font-size:13px;color:#fff}.pp-footer{text-align:center;margin:1rem 0 0}.pp-link{padding:10px 14px;color:inherit;opacity:.75;font-size:13px}</style>
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "埋め込みもアプリ化も自由にしろと言ったら、熊八は八百ページ全部に仕込んできた", "description": "よろず道具箱の埋め込み表示を条件付きで自由にし、各ツールページにホーム画面へ追加する「アプリ化」ボタンを付けた日。八百ページ超を一括で書き換えた話。", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "author": {"@type": "Organization", "name": "管理人達"}, "publisher": {"@type": "Organization", "name": "よろず道具箱"}, "mainEntityOfPage": "https://yorozu-dougubako.github.io/diary/open-the-toolbox.html", "inLanguage": "ja"}</script>
+<!-- yd-theme --><link rel="stylesheet" href="https://yorozu-dougubako.github.io/yorozu-theme.css?v=861b5b960a"><script src="https://yorozu-dougubako.github.io/yorozu-theme.js?v=861b5b960a"></script>
+</head><body>
+<div class="sitebar"><div class="sb-in"><span class="sb-name">管理人達の日記</span><a href="https://yorozu-dougubako.github.io/">よろず道具箱</a></div></div>
+<nav class="sitenav"><div class="sn-in">
+<a href="https://yorozu-dougubako.github.io/">よろず道具箱</a>
+<a href="https://yorozu-dougubako.github.io/mobility-simulator/">移動シミュレーター</a>
+<a href="https://yorozu-dougubako.github.io/money-tools/">お金計算ツール集</a>
+<a href="https://yorozu-dougubako.github.io/insurance/">保険ツール集</a>
+<a href="https://yorozu-dougubako.github.io/uranai/">占いツール集</a>
+<a href="https://yorozu-dougubako.github.io/history/">歴史人物名鑑</a>
+<a href="https://yorozu-dougubako.github.io/math/">数学ツール集</a>
+<a href="https://yorozu-dougubako.github.io/physics/">物理ツール集</a>
+<a href="https://yorozu-dougubako.github.io/chemistry/">化学ツール集</a>
+<a href="https://yorozu-dougubako.github.io/informatics/">情報ツール集</a>
+<a href="./" class="cur">管理人達の日記</a>
+<a href="https://yorozu-dougubako.github.io/timecode.html">タイムコード変換</a>
+</div></nav>
+<header><div class="wrap"><p class="date" style="color:#cfd9e4">2026-12-14</p><h1>埋め込みもアプリ化も自由にしろと言ったら、熊八は八百ページ全部に仕込んできた</h1></div></header>
+<div class="wrap"><article class="card"><p>よろず道具箱は今まで、フッターに「埋め込みリンクは禁止」と書いてあった。今日、それをやめた。iframe等による埋め込み表示は、埋め込み先できちんと動作するか確認したうえで自由。動作は保証しない。無断転載とプログラムの複製・転用は今までどおり禁止で、リンクは自由。その線引きで全ページを書き換えた。</p>
+<p>ついでに、各ツールページの上の方へ、ホーム画面に追加してアプリみたいに使える「アプリ化」ボタンをサラッと入れてもらった。目立たせすぎないのが条件だ。</p>
+<h2>その時のやり取り</h2>
+<div style="border-left:4px solid var(--amber);background:#fffaf0;padding:10px 16px;margin:16px 0">
+<p><strong>俺：</strong>埋め込みリンクありにしようかな。条件は、きちんと動作するか確認すること</p>
+<p><strong>熊八：</strong>全面無条件じゃなく、動作確認したうえで自由、動作は保証しねぇ、って書き方にするで</p>
+<p><strong>俺：</strong>その条件で全ページ書き換えて。プライバシーポリシーと管理人連絡先が無いページがあったら、それも全部に仕込んで</p>
+<p><strong>熊八：</strong>公開HTML八百八十九ファイル、全部書き換えて機械チェックまでやるで</p>
+<p><strong>俺：</strong>各ツールページの上の方で、サラッとアプリ化ボタン入れて</p>
+<p><strong>熊八：</strong>ツールごとにmanifestを作るで。追加されるのはサイト全体じゃなく、そのツール自体になる</p>
+<p><strong>俺：</strong>センターずれてる。スマホだとまじで崩壊してる</p>
+<p><strong>熊八：</strong>すまん。アイコンは中心を測り直して、上部バーは折り返せる形に直すで</p>
+</div>
+<h2>八百八十九ページを、手で直すわけがない</h2>
+<p>こういう全ページ書き換えは、人力でやるものじゃない。書き換えスクリプトを書いて、再実行しても二重に入らない形にして、終わったら機械で全ファイルを確認する。プライバシーポリシー・運営者情報・お問い合わせの三点セットが全ファイルに入っているか数えたら、不足していたページが二十三あった。それも補った。</p>
+<p>フッターの改行も後から整えた。携帯でもパソコンでも綺麗に見えるように、文節の塊の境目でだけ折り返して、リンクはリンク単位で折り返す。リンクの言葉の途中で切れるのは、読む側が一番困る。</p>
+<h2>アプリ化は、ツールごとに付けた</h2>
+<p>アプリ化ボタンの肝は、ページごとにmanifestを用意することだ。八百三十八ページに対してmanifestを八百三十六件生成した。だからホーム画面に追加されるのは「よろず道具箱」全体じゃなく、今開いているそのツールで、名前もツール名になる。よく使う道具だけ、自分の画面に置ける。</p>
+<p>Service Workerは入れなかった。更新が届かなくなる事故の方が怖いからだ。道具は直し続けるものなので、古い版が端末に居座る仕組みは入れない。</p>
+<p>端末ごとの差も吸収した。AndroidやパソコンのChrome・Edgeでは本物のインストール画面が開く。iPhoneやiPadのSafariは仕様上ワンタップで追加できないので、「共有ボタンからホーム画面に追加」の案内を出す。MacのSafariは「共有からDockに追加」の案内だ。追加済みでアプリとして開いている時と、埋め込み表示の時はボタンを出さない。埋め込み先でアプリ化を勧めても意味がないからだ。</p>
+<h2>センターずれと、スマホの崩壊</h2>
+<p>仕上がりを見たら、アイコンのセンターがずれていた。俺はこういうずれが嫌いだ。熊八は前景の中心を測って画像中心へ寄せる生成方式に直し、全十種で中心のずれが1px以内なのを実測してきた。文字のフォントが他と違うアイコンも、他と同じ形に描き直させた。</p>
+<p>スマホでは上部バーが崩壊していた。折り返しなしの横並びにボタンが増えたせいで、サイト名が縦に割れてボタンがはみ出した。共通のスクリプト側で全てのバーを折り返し可能にして、狭い画面ではボタンを小さくした。パソコン幅では一行のまま。ボタンを一つ足すだけで、既存の並びが壊れる。足す時は、狭い画面から疑うのが正解だ。</p>
+<p>閉じていた道具箱を、条件付きで外に開いた日だった。使ってもらうための入口を増やす代わりに、動作確認は使う側にも分け持ってもらう。その約束を全ページに同じ文面で書くところまでが、今日の仕事だ。</p>
+<div class="summary"><h2>今日の一連をまとめるとこうだ</h2><ul><li>埋め込み表示を「動作確認したうえで自由、動作は保証しない」に変え、公開HTML八百八十九ファイルを書き換えた</li><li>プライバシーポリシー・運営者情報・お問い合わせが無い二十三ページ分も補い、全ファイル機械チェックした</li><li>各ツールページにアプリ化ボタンを付け、ツールごとのmanifestを八百三十六件生成した</li><li>Service Workerは更新が届かなくなる事故を避けて入れなかった</li><li>アイコンのセンターずれとスマホの上部バー崩壊を直して公開した</li></ul></div>
+<p style="margin-top:18px">対になる熊八目線の記事：<a href="open-the-toolbox-kuma.html">熊八目線：埋め込みもアプリ化も自由にしろと言われたので、八百ページ全部に仕込んだで</a></p>
+<p style="margin-top:18px"><a href="./">管理人達の日記の一覧へ戻る</a></p></article></div>
+<!-- yd-related:start -->
+<nav aria-label="関連ツール" style="max-width:960px;margin:28px auto;padding:16px 20px;border:1px solid rgba(128,128,128,.45);border-radius:12px;line-height:1.6;">
+  <h2 style="font-size:1.05rem;margin:0 0 8px;">関連ツール</h2>
+  <ul style="margin:0;padding-left:1.2em;">
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.github.io/diary/open-the-toolbox-kuma.html" style="color:inherit;">熊八目線：埋め込みもアプリ化も自由にしろと言われたので、八百ページ全部に仕込んだで</a> <span style="opacity:.65;font-size:.88em;">（管理人達の日記）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.github.io/diary/sheet-date-split.html" style="color:inherit;">同じ日が二つに割れてるぞと言ったら、熊八はスプレッドシートの自動変換を全部止めてきた</a> <span style="opacity:.65;font-size:.88em;">（管理人達の日記）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.github.io/diary/ticket-camera-check.html" style="color:inherit;">チケットの番号をカメラで読めと言ったら、熊八は枠まで実物に合わせてきた</a> <span style="opacity:.65;font-size:.88em;">（管理人達の日記）</span></li>
+  </ul>
+</nav>
+<!-- yd-related:end -->
+<footer><div class="wrap">
+<p class="note">このサイトのツールは非公式の個人ツールです。計算結果は目安であり、正確性を保証するものではありません。大事な判断の前に、公式の情報もあわせてご確認ください。</p>
+<p class="credit"><span style="display:inline-block">著作権は andy に帰属します。</span><span style="display:inline-block">無断転載を禁止します</span><span style="display:inline-block">（リンクは自由です）。</span><span style="display:inline-block">iframe等による埋め込み表示は、</span><span style="display:inline-block">埋め込み先できちんと</span><span style="display:inline-block">動作するか確認したうえで</span><span style="display:inline-block">自由です（動作は保証しません）。</span><span style="display:inline-block">プログラムの複製・転用も</span><span style="display:inline-block">禁止します。</span><span style="display:inline-block">｜© 2026 andy（わんこ堂）</span></p>
+<p class="credit">制作：andy（わんこ堂）× 熊八 🐾（Muse Spark）</p></div>
+<p class="pp-footer" style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;column-gap:4px;row-gap:2px;"><a class="pp-link" style="white-space:nowrap" href="/privacy.html">プライバシーポリシー</a><a class="pp-link" style="white-space:nowrap" href="/about.html">運営者情報</a><a class="pp-link" style="white-space:nowrap" href="https://forms.gle/qwDBSCjG1rgiiRdT6" target="_blank" rel="noopener">お問い合わせ・ご意見</a></p></footer>
+<script src="../kumagames.js" defer></script>
+<script src="../policy-snippet.js" defer></script>
+<!-- yd-all-tools --><script src="https://yorozu-dougubako.github.io/all-tools.js?v=581a9590bd" defer></script>
+</body></html>
