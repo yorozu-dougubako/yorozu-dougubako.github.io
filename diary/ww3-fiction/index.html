@@ -90,6 +90,11 @@ a{color:#d7dee6}
 /* --- 操作系：細い銀の罫 --- */
 .viewer-nav button,.viewer-nav select{background:#000!important;color:var(--ww3-ink)!important;border:1px solid #3c454f!important;border-radius:0!important;letter-spacing:.14em;padding:8px 18px!important}
 .viewer-nav button:hover:not(:disabled){border-color:#fff!important;color:#fff!important}
+/* 横幅飛び出し防止：号選択プルダウンは画面幅に収める */
+html,body{overflow-x:clip}
+.viewer-nav{max-width:100%}
+.viewer-nav select{flex:1 1 180px;min-width:0;max-width:100%}
+.viewer-nav button{flex:0 0 auto}
 .viewer-nav .progress{color:var(--ww3-silver)!important;letter-spacing:.3em}
 .intro{color:var(--ww3-silver)!important}
 /* --- 本文：新聞の紙面をやめ、黒地に白文字 --- */
