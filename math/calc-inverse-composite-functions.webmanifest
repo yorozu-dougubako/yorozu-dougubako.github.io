@@ -1,0 +1,25 @@
+{
+ "name": "分数関数・無理関数と逆関数・合成関数 計算機",
+ "short_name": "分数関数・無理関数と逆関数・",
+ "lang": "ja",
+ "start_url": "./calc-inverse-composite-functions.html",
+ "scope": "./",
+ "id": "./calc-inverse-composite-functions.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
