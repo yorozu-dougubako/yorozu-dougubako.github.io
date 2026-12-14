@@ -1,0 +1,25 @@
+{
+ "name": "ルシャトリエの原理：平衡の移動の読み方",
+ "short_name": "ルシャトリエの原理：平衡の移",
+ "lang": "ja",
+ "start_url": "./le-chatelier.html",
+ "scope": "./",
+ "id": "./le-chatelier.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

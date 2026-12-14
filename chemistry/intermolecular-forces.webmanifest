@@ -1,0 +1,25 @@
+{
+ "name": "分子間力と水素結合：水の沸点が高い理由",
+ "short_name": "分子間力と水素結合：水の沸点",
+ "lang": "ja",
+ "start_url": "./intermolecular-forces.html",
+ "scope": "./",
+ "id": "./intermolecular-forces.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

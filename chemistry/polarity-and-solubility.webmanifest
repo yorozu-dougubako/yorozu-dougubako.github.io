@@ -1,0 +1,25 @@
+{
+ "name": "極性と溶解性：「似たものは似たものを溶かす」",
+ "short_name": "極性と溶解性：「似たものは似",
+ "lang": "ja",
+ "start_url": "./polarity-and-solubility.html",
+ "scope": "./",
+ "id": "./polarity-and-solubility.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

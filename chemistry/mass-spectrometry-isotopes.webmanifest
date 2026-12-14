@@ -1,0 +1,25 @@
+{
+ "name": "質量分析と同位体存在比から原子量を求める",
+ "short_name": "質量分析と同位体存在比から原",
+ "lang": "ja",
+ "start_url": "./mass-spectrometry-isotopes.html",
+ "scope": "./",
+ "id": "./mass-spectrometry-isotopes.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

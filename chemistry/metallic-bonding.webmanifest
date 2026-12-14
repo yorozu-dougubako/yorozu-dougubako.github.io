@@ -1,0 +1,25 @@
+{
+ "name": "金属結合と自由電子：展性・延性・伝導の理由",
+ "short_name": "金属結合と自由電子：展性・延",
+ "lang": "ja",
+ "start_url": "./metallic-bonding.html",
+ "scope": "./",
+ "id": "./metallic-bonding.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

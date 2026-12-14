@@ -1,0 +1,25 @@
+{
+ "name": "定比例・倍数比例の法則とドルトンの原子説",
+ "short_name": "定比例・倍数比例の法則とドル",
+ "lang": "ja",
+ "start_url": "./laws-of-composition-dalton.html",
+ "scope": "./",
+ "id": "./laws-of-composition-dalton.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

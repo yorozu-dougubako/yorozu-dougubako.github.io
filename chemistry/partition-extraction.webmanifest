@@ -1,0 +1,25 @@
+{
+ "name": "分配の法則と抽出：少量で複数回が効率的な理由",
+ "short_name": "分配の法則と抽出：少量で複数",
+ "lang": "ja",
+ "start_url": "./partition-extraction.html",
+ "scope": "./",
+ "id": "./partition-extraction.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

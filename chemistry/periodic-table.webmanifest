@@ -1,0 +1,25 @@
+{
+ "name": "周期表の読み方：族・周期と元素の性質の周期性",
+ "short_name": "周期表の読み方：族・周期と元",
+ "lang": "ja",
+ "start_url": "./periodic-table.html",
+ "scope": "./",
+ "id": "./periodic-table.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

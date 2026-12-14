@@ -1,0 +1,25 @@
+{
+ "name": "中和と塩：ちょうど中和する体積と塩の種類",
+ "short_name": "中和と塩：ちょうど中和する体",
+ "lang": "ja",
+ "start_url": "./neutralization-and-salts.html",
+ "scope": "./",
+ "id": "./neutralization-and-salts.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
