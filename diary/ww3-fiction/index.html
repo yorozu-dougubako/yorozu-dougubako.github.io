@@ -79,9 +79,14 @@ a{color:#d7dee6}
 .sitebar a{color:var(--ww3-silver)!important;letter-spacing:.12em}
 .sitebar a:hover{color:#fff!important}
 /* --- 表紙：黒い余白＋弾痕＋題字 --- */
-.ww3-hero{position:relative;overflow:hidden;margin:0 -12px 8px;background:#000;text-align:center;padding:54px 20px 58px}
-.ww3-hero-img{display:block;width:min(820px,100%);height:auto;margin:0 auto}
-.ww3-hero-text{position:relative;z-index:2;margin-top:26px}
+.ww3-hero{position:relative;overflow:hidden;margin:0 -12px 8px;background:#000;text-align:center;"
+"min-height:clamp(440px,64vw,660px);display:flex;align-items:flex-end;justify-content:center;padding:54px 20px 52px}
+"
+".ww3-hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%}
+"
+".ww3-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,.18) 0%,rgba(0,0,0,0) 34%,rgba(0,0,0,.42) 62%,rgba(0,0,0,.88) 100%)}
+"
+".ww3-hero-text{position:relative;z-index:2;margin-top:0;text-shadow:0 2px 18px rgba(0,0,0,.9),0 1px 4px rgba(0,0,0,.9)}
 .ww3-file{margin:0 0 18px;font-size:11px;font-weight:600;letter-spacing:.55em;text-indent:.55em;color:var(--ww3-silver)}
 .ww3-hero-title{margin:0;font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:clamp(30px,6.4vw,54px);font-weight:600;line-height:1.5;letter-spacing:.42em;text-indent:.42em;color:#f5f7f9}
 .ww3-hero-sub{margin:22px 0 0;font-size:12.5px;font-weight:600;letter-spacing:.3em;text-indent:.3em;color:var(--ww3-silver)}
@@ -120,7 +125,7 @@ html,body{overflow-x:clip}
 .card h2{color:#f5f7f9!important;border-left:none!important;border-bottom:1px solid #2c333b;padding-bottom:6px;letter-spacing:.3em;font-weight:600}
 footer{background:#000!important;border-top:1px solid #23282e}
 @media (max-width:640px){
- .ww3-hero{padding:38px 14px 44px}
+ .ww3-hero{min-height:520px;padding:38px 14px 40px}
  .ww3-hero-title{font-size:25px;letter-spacing:.2em;text-indent:.2em;white-space:nowrap}
  .ww3-file{letter-spacing:.34em;text-indent:.34em}
  .ww3-hero-sub{font-size:11px;letter-spacing:.1em;text-indent:.1em;line-height:2}
