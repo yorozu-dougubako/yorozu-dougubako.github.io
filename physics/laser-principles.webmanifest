@@ -1,0 +1,25 @@
+{
+ "name": "レーザーの原理 誘導放出・反転分布・共振器とは",
+ "short_name": "レーザーの原理 誘導放出・反",
+ "lang": "ja",
+ "start_url": "./laser-principles.html",
+ "scope": "./",
+ "id": "./laser-principles.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

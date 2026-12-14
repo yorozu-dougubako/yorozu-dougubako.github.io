@@ -1,0 +1,25 @@
+{
+ "name": "フックの法則と弾性力 伸びと弾性エネルギーの求め方",
+ "short_name": "フックの法則と弾性力 伸びと",
+ "lang": "ja",
+ "start_url": "./hookes-law.html",
+ "scope": "./",
+ "id": "./hookes-law.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

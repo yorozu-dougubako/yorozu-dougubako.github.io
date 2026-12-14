@@ -1,0 +1,25 @@
+{
+ "name": "発電機とモーター 交流発電と整流子の仕組み",
+ "short_name": "発電機とモーター 交流発電と",
+ "lang": "ja",
+ "start_url": "./generator-and-motor.html",
+ "scope": "./",
+ "id": "./generator-and-motor.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

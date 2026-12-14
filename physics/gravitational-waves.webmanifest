@@ -1,0 +1,25 @@
+{
+ "name": "重力波とは LIGO初検出とエネルギーの見積もり",
+ "short_name": "重力波とは LIGO初検出と",
+ "lang": "ja",
+ "start_url": "./gravitational-waves.html",
+ "scope": "./",
+ "id": "./gravitational-waves.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

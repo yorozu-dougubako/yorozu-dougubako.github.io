@@ -1,0 +1,25 @@
+{
+ "name": "電流が磁場から受ける力 F＝ILB sinθと向き",
+ "short_name": "電流が磁場から受ける力 F＝",
+ "lang": "ja",
+ "start_url": "./force-on-current.html",
+ "scope": "./",
+ "id": "./force-on-current.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
