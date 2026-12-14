@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script>try{var _t=localStorage.getItem("ido_theme_v1");if(_t==="andy"||_t==="kuma")document.documentElement.dataset.theme=_t;}catch(e){}</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第三次世界大戦新聞 ― 実際に起きたことをベースに脚色したフィクション</title>
+<link rel="icon" type="image/svg+xml" href="favicon-ww3-fiction.svg">
+<meta name="description" content="実際に起きたことをベースに脚色したフィクションです。現実の世界情勢を素材に、「いま第三次世界大戦が進行していたら」と仮定して報じる架空の新聞コーナー。実在の戦争・事件の報道ではありません。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="第三次世界大戦新聞（フィクション）">
+<meta property="og:title" content="第三次世界大戦新聞">
+<meta property="og:description" content="実際に起きたことをベースに脚色したフィクションです。実在の戦争・事件の報道ではありません。現実の情勢を素材に、架空の戦争を新聞形式で描きます。">
+<meta property="og:url" content="https://yorozu-dougubako.github.io/diary/ww3-fiction/">
+<meta name="twitter:card" content="summary">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QQ4435VBMK"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-QQ4435VBMK");</script>
+<style>
+:root{
+--navy:#12283f; --navy2:#0b1a2c; --amber:#f2a007; --amber-d:#c77f02;
+--bg:#f4f2ec; --card:#ffffff; --ink:#1d2733; --mut:#68707c;
+--line:#ddd6c8; --red:#b03a2e;
+--paper:#fbf7ea; --paper-ink:#22201a; --paper-line:#c9bfa5; --paper-accent:#8c2f26;
+--banner-bg:#b03a2e; --banner-ink:#ffffff;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.7;padding-top:76px}
+a{color:var(--navy)}
+/* ===== フィクションバナー（常時表示・閉じられない。設計書 §2） ===== */
+.fiction-banner{position:fixed;top:0;left:0;right:0;z-index:1000;background:var(--banner-bg);color:var(--banner-ink);text-align:center;padding:8px 10px 7px;box-shadow:0 2px 8px rgba(0,0,0,.35);border-bottom:3px solid #7c241b}
+.fiction-banner.fb-main{font-size:18px;font-weight:900;letter-spacing:.03em;line-height:1.3}
+.fiction-banner.fb-sub{font-size:12px;line-height:1.4;opacity:.95}
+.fiction-banner a{color:#ffe9a8;text-decoration:underline}
+/* ===== サイト共通バー ===== */
+.sitebar{background:var(--navy2);border-bottom:2px solid var(--amber)}
+.sitebar.sb-in{max-width:980px;margin:0 auto;padding:7px 12px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.sitebar a{color:#fff;text-decoration:none;font-size:13px}
+.sitebar a:hover{color:var(--amber)}
+.sitebar.sb-name{font-weight:700;letter-spacing:.03em;color:#fff;font-size:13px}
+.ido-theme-switch{position:relative;z-index:1;display:flex;gap:4px;padding:4px;border:1px solid rgba(255,255,255,.18);border-radius:999px;background:rgba(255,255,255,.07);flex:none}
+.ido-theme-switch button{border:0;border-radius:999px;padding:6px 13px;background:transparent;box-shadow:none;color:#cfe2f3;font:inherit;font-size:12.5px;font-weight:800;line-height:1.25;cursor:pointer}
+.ido-theme-switch button[aria-pressed="true"]{background:linear-gradient(180deg,#ffc44d,var(--amber));color:#14273c}
+html[data-theme="andy"].ido-theme-switch button[aria-pressed="true"]{background:linear-gradient(180deg,#8ff2ff,#46d9ec);color:#03222e;box-shadow:0 0 16px rgba(70,217,236,.55)}
+.wrap{max-width:980px;margin:0 auto;padding:0 12px}
+.intro{font-size:13.5px;color:var(--mut);margin:14px 0 4px}
+/* ===== ビューア操作系 ===== */
+.viewer-nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+.viewer-nav button,.viewer-nav select{font:inherit;font-size:14px;padding:7px 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.viewer-nav button:disabled{opacity:.4;cursor:default}
+.viewer-nav.progress{font-size:13px;color:var(--mut);margin-left:auto}
+/* ===== 紙面 ===== */
+.paper{background:var(--paper);color:var(--paper-ink);border:1px solid var(--paper-line);border-radius:4px;box-shadow:0 2px 10px rgba(18,40,63,.12);padding:22px 20px 18px;margin:6px 0 18px;font-family:"Hiragino Mincho ProN","Hiragino Mincho Pro","Yu Mincho","YuMincho","Noto Serif JP",serif}
+.masthead{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;border-bottom:4px double var(--paper-ink);padding-bottom:10px}
+.masthead.paper-name{font-size:40px;font-weight:900;letter-spacing:.22em;line-height:1.1}
+.masthead.paper-name.sakusei{display:inline-block;vertical-align:super;font-size:14px;letter-spacing:.05em;color:var(--paper-accent);border:2px solid var(--paper-accent);border-radius:4px;padding:1px 6px;margin-left:10px;transform:rotate(-4deg)}
+.masthead.paper-tag{font-size:12.5px;color:#5c5546;text-align:right;line-height:1.5}
+.issue-line{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;border-bottom:1px solid var(--paper-line);padding:7px 0;color:#4c4636}
+.extra-band{background:var(--paper-accent);color:#fff;font-weight:900;letter-spacing:.5em;text-align:center;font-size:19px;padding:5px 0;margin:12px 0 0;border-radius:2px}
+.kicker{font-size:14.5px;font-weight:700;color:var(--paper-accent);margin:14px 0 2px;letter-spacing:.06em}
+.headline-row{display:flex;gap:16px;margin:6px 0 4px}
+.headline-v{writing-mode:vertical-rl;font-size:31px;font-weight:900;line-height:1.45;letter-spacing:.05em;max-height:340px;border-right:1px solid var(--paper-line);padding-right:12px}
+.headline-lead{flex:1;min-width:0}
+.headline-lead.part-label{font-size:12.5px;color:#5c5546;letter-spacing:.1em}
+.face{margin:16px 0 0}
+.face h3{font-size:16.5px;margin:0 0 6px;border-left:5px solid var(--paper-accent);padding-left:9px;letter-spacing:.08em}
+.face p{margin:7px 0;font-size:15px;line-height:1.85;text-align:justify}
+.fiction-note{border:2px solid var(--paper-accent);background:rgba(176,58,46,.06);border-radius:4px;padding:10px 12px;font-size:13.5px;margin:16px 0 0;line-height:1.7}
+.source-line{border-top:1px solid var(--paper-line);margin:18px 0 0;padding-top:8px;font-size:12px;color:#5c5546;line-height:1.6}
+footer{margin:26px 0 0;background:var(--navy2);color:#cfd9e4}
+footer.wrap{max-width:980px;margin:0 auto;padding:18px 12px}
+footer.credit{margin:8px 0 0;font-size:13px;color:#fff}
+.pp-footer{text-align:center;margin:1rem 0 0}
+.pp-link{color:#cfd9e4;font-size:13px;margin:0 8px}
+/* ===== HUDテーマ（紙面の配色のみ切替、組版は維持） ===== */
+html[data-theme="andy"]{color-scheme:dark;--bg:#04090f;--card:#081623;--ink:#d8f1f6;--mut:#a9c9d9;--line:rgba(110,205,230,.32);--navy:#1d4568;--navy2:#02070d;--amber:#46d9ec;--paper:#081623;--paper-ink:#d8f1f6;--paper-line:rgba(110,205,230,.32);--paper-accent:#ff8a5c;--banner-bg:#5c1408}
+html[data-theme="andy"] body{background:#04090f}
+html[data-theme="andy"].masthead.paper-tag,html[data-theme="andy"].issue-line,html[data-theme="andy"].source-line,html[data-theme="andy"].headline-lead.part-label{color:#a9c9d9}
+@media (max-width:640px){.masthead.paper-name{font-size:29px}.headline-v{font-size:24px;max-height:280px}body{padding-top:118px}}
+</style>
+</head>
+<body>
+
+<div class="fiction-banner" role="alert">
+<div class="fb-main">実際に起きたことをベースに脚色したフィクションです</div>
+<div class="fb-sub">実在の戦争・事件そのものの報道ではありません。詳しくは<a href="guide-ww3-fiction.html">「このコーナーについて」</a>をご覧ください。</div>
+</div>
+
+<div class="sitebar"><div class="sb-in"><span class="sb-name">第三次世界大戦新聞（フィクション）</span><span style="display:flex;align-items:center;gap:12px;"><a href="../">管理人達の日記</a><a href="https://yorozu-dougubako.github.io/">よろず道具箱</a><div class="ido-theme-switch" role="group" aria-label="表示モード切替"><button type="button" data-ido-theme="kuma" aria-pressed="true">DEF</button><button type="button" data-ido-theme="andy" aria-pressed="false">HUD</button></div></span></div></div>
+
+<div class="wrap">
+<p class="intro">現実の世界情勢を素材に、「いま第三次世界大戦が進行していたら、その週の新聞はこう報じるだろう」という形で物語を進めていく、創作の新聞です。まずは世界が戦争へ滑り込んだ経緯を描くプロローグ（全4号）をお読みください。各号は実際に起きたことをベースに脚色したフィクションであり、実在の報道ではありません。</p>
+
+<div class="viewer-nav">
+<button type="button" id="btn-prev">← 前の号</button>
+<select id="issue-select" aria-label="号を選ぶ"></select>
+<button type="button" id="btn-next">次の号 →</button>
+<button type="button" id="btn-play">▶ 再生</button>
+<span class="progress" id="progress"></span>
+</div>
+
+<article class="paper" id="paper"><!-- JSで描画 --></article>
+</div>
+
+<footer>
+<div class="wrap">
+<p class="credit">著作権は andy に帰属します。無断転載を禁止します（リンクは自由です）。iframe等による埋め込み表示は、埋め込み先できちんと動作するか確認したうえで自由です（動作は保証しません）。プログラムの複製・転用も禁止します。｜© 2026 andy（わんこ堂）</p>
+<p class="credit">制作：andy（わんこ堂）× 熊八 🐾（Muse Spark）</p>
+<p class="pp-footer"><a class="pp-link" href="https://forms.gle/qwDBSCjG1rgiiRdT6" target="_blank" rel="noopener">お問い合わせ・ご意見</a></p>
+</div>
+</footer>
+
+<script src="ww3-fiction-data.js"></script>
+<script>
+(function(){
+var issues = window.WW3_ISSUES || [];
+var idx = issues.length - 1; // 初期表示は最新号（設計書 §5）
+var params = new URLSearchParams(location.search);
+var q = params.get("issue");
+if(q){ for(var i=0;i<issues.length;i++){ if(issues[i].id===q){ idx=i; break;}}}
+var paper = document.getElementById("paper");
+var sel = document.getElementById("issue-select");
+var prog = document.getElementById("progress");
+var btnPrev = document.getElementById("btn-prev");
+var btnNext = document.getElementById("btn-next");
+var btnPlay = document.getElementById("btn-play");
+var timer = null;
+
+issues.forEach(function(it,i){
+var o = document.createElement("option");
+o.value = i; o.textContent = it.displayNo + "：" + it.cover.headline;
+sel.appendChild(o);
+});
+
+function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function face(label, paras){
+if(!paras ||!paras.length) return "";
+var h = '<section class="face"><h3>' + esc(label) + '</h3>';
+paras.forEach(function(p){ h += "<p>" + esc(p) + "</p>";});
+return h + "</section>";
+}
+function render(){
+var it = issues[idx];
+if(!it){ paper.innerHTML = "<p>号データがありません。</p>"; return;}
+var h = "";
+h += '<div class="masthead"><div class="paper-name">' + esc(window.PAPER_NAME || "大戦新聞") + '<span class="sakusei">創作</span></div>';
+h += '<div class="paper-tag">第三次世界大戦を報じる架空の新聞<br>（実際に起きたことをベースに脚色したフィクションです）</div></div>';
+h += '<div class="issue-line"><span>' + esc(it.displayNo) + '</span><span>作中の日付：' + esc(it.inStoryDate) + (it.inStoryWareki? "（" + esc(it.inStoryWareki) + "）": "") + '</span></div>';
+if(it.kind === "extra"){ h += '<div class="extra-band">号　外</div>';}
+h += '<div class="kicker">' + esc(it.cover.kicker || "") + '</div>';
+h += '<div class="headline-row"><div class="headline-v">' + esc(it.cover.headline) + '</div>';
+h += '<div class="headline-lead"><span class="part-label">プロローグ第' + it.part + '部「' + esc(it.partTitle) + '」</span></div></div>';
+h += face("戦況", it.body.war);
+h += face("経済面", it.body.economy);
+h += face("食料・生活面", it.body.food);
+h += face("技術面", it.body.tech);
+if(it.fictionNote){ h += '<div class="fiction-note">※ ' + esc(it.fictionNote) + '</div>';}
+if(it.basedOn && it.basedOn.length){
+h += '<div class="source-line">素材メモ（この号が素材にした現実の出来事。ここから先の因果の結び付けは作中の創作です）：<br>' + it.basedOn.map(esc).join("／") + '</div>';
+}
+paper.innerHTML = h;
+sel.value = idx;
+prog.textContent = (idx + 1) + " / " + issues.length + " 号";
+btnPrev.disabled = idx <= 0;
+btnNext.disabled = idx >= issues.length - 1;
+var url = new URL(location.href); url.searchParams.set("issue", it.id);
+history.replaceState(null, "", url);
+}
+function stopPlay(){ if(timer){ clearInterval(timer); timer = null; btnPlay.textContent = "▶ 再生";}}
+btnPrev.addEventListener("click", function(){ stopPlay(); if(idx>0){ idx--; render();}});
+btnNext.addEventListener("click", function(){ stopPlay(); if(idx<issues.length-1){ idx++; render();}});
+sel.addEventListener("change", function(){ stopPlay(); idx = parseInt(sel.value, 10); render();});
+btnPlay.addEventListener("click", function(){
+if(timer){ stopPlay(); return;}
+btnPlay.textContent = "⏸ 停止";
+timer = setInterval(function(){
+if(idx >= issues.length - 1){ stopPlay(); return;}
+idx++; render();
+}, 6000);
+});
+render();
+
+// DEF/HUD テーマ切替（サイト共通の作法）
+var btns = document.querySelectorAll("[data-ido-theme]");
+function syncTheme(){
+var cur = document.documentElement.dataset.theme === "andy"? "andy": "kuma";
+btns.forEach(function(b){ b.setAttribute("aria-pressed", b.dataset.idoTheme === cur? "true": "false");});
+}
+btns.forEach(function(b){
+b.addEventListener("click", function(){
+var v = b.dataset.idoTheme;
+document.documentElement.dataset.theme = v;
+try{ localStorage.setItem("ido_theme_v1", v);}catch(e){}
+syncTheme();
+});
+});
+syncTheme();
+})();
+</script>
+</body>
+</html>
