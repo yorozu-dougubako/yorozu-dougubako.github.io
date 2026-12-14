@@ -45,6 +45,78 @@ html[data-theme="andy"]{color-scheme:dark;--bg:#04090f;--card:#081623;--ink:#d8f
 html[data-theme="andy"] body{background:#04090f}
 @media (max-width:640px){body{padding-top:118px}}
 </style>
+
+
+
+<style id="ww3-007-design">
+/* ===== 特別デザイン：クレイグ時代007のイメージ（銃口の円環／タキシードの黒と銀／機密ファイル） ===== */
+:root{--ww3-black:#07090c;--ww3-gun:#141a21;--ww3-silver:#c9d1d9;--ww3-gold:#c8a24a;--ww3-gold2:#e8c97a;--ww3-red:#b03a2e}
+html[data-theme="andy"]{--ww3-gold:#46d9ec;--ww3-gold2:#8ff2ff}
+body{background:
+ radial-gradient(900px 480px at 85% -80px,rgba(200,162,74,.16),transparent 60%),
+ radial-gradient(700px 500px at -10% 30%,rgba(90,110,135,.18),transparent 60%),
+ repeating-linear-gradient(115deg,rgba(255,255,255,.014) 0 2px,transparent 2px 7px),
+ linear-gradient(180deg,#0b0e13,#07090c 40%,#05070a)!important;color:#e8e2d4!important}
+a{color:var(--ww3-gold2)}
+.sitebar{background:#05070a!important;border-bottom:1px solid var(--ww3-gold)!important;box-shadow:0 10px 30px rgba(0,0,0,.55)}
+.sitebar .sb-name{letter-spacing:.14em;text-transform:uppercase}
+.sitebar a:hover{color:var(--ww3-gold2)!important}
+.sitebar .sb-in{max-width:980px;margin:0 auto;padding:8px 12px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.ido-theme-switch button[aria-pressed="true"]{background:linear-gradient(180deg,var(--ww3-gold2),var(--ww3-gold))!important;color:#111!important}
+/* --- 表紙：銃口の円環 --- */
+.ww3-hero{position:relative;overflow:hidden;margin:22px 0 6px;border:1px solid rgba(200,162,74,.55);background:linear-gradient(100deg,#05070a 0%,#0d1219 55%,#161d27 100%);box-shadow:0 24px 60px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.04);padding:34px 30px 30px;min-height:250px}
+.ww3-hero::before{content:"";position:absolute;inset:10px;border:1px solid rgba(201,209,217,.16);pointer-events:none}
+.ww3-hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:linear-gradient(90deg,var(--ww3-red),var(--ww3-gold),transparent 75%)}
+.ww3-hero-text{position:relative;z-index:2;max-width:62%}
+.ww3-file{margin:0 0 12px;font-size:12px;font-weight:800;letter-spacing:.34em;color:var(--ww3-gold2)}
+.ww3-hero-title{margin:0;font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:clamp(38px,7vw,64px);font-weight:900;line-height:1.12;letter-spacing:.12em;color:#f4efe2;text-shadow:0 3px 0 rgba(0,0,0,.7)}
+.ww3-hero-sub{margin:16px 0 0;font-size:13.5px;font-weight:700;letter-spacing:.08em;color:var(--ww3-silver)}
+.ww3-hero-sub::before{content:"";display:inline-block;width:34px;height:2px;background:var(--ww3-gold);vertical-align:middle;margin-right:12px}
+.ww3-barrel{position:absolute;z-index:1;right:-70px;top:50%;width:340px;height:340px;transform:translateY(-50%);border-radius:50%;
+ background:repeating-radial-gradient(circle at center,#d7dde4 0 3px,#5b6672 3px 7px,#11161d 7px 13px,#8b96a3 13px 16px,#05070a 16px 24px);
+ box-shadow:0 0 0 2px rgba(200,162,74,.5),0 30px 70px rgba(0,0,0,.75),inset 0 0 60px #000;opacity:.96}
+.ww3-barrel::before,.ww3-barrel::after{content:"";position:absolute;background:rgba(244,239,226,.55)}
+.ww3-barrel::before{left:50%;top:6%;bottom:6%;width:1px}
+.ww3-barrel::after{top:50%;left:6%;right:6%;height:1px}
+.ww3-barrel-core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-8deg);background:#05070a;color:#fff;border:2px solid var(--ww3-red);padding:5px 12px;font-size:17px;font-weight:900;letter-spacing:.42em;text-indent:.42em;box-shadow:0 8px 24px rgba(0,0,0,.8)}
+/* --- 前書き・導入 --- */
+.fiction-preface{border:1px solid var(--ww3-red)!important;border-left:8px solid var(--ww3-red)!important;background:linear-gradient(90deg,rgba(176,58,46,.24),rgba(5,7,10,.92) 55%)!important;color:#ffe9e4!important;border-radius:2px!important;box-shadow:0 16px 40px rgba(0,0,0,.5)}
+.intro{color:#b9c2cc!important}
+/* --- 操作系：黒い金属プレート --- */
+.viewer-nav button,.viewer-nav select{background:linear-gradient(180deg,#1a222d,#0a0f16)!important;color:#f0ead8!important;border:1px solid rgba(200,162,74,.55)!important;border-radius:2px!important;letter-spacing:.06em}
+.viewer-nav button:hover:not(:disabled){border-color:var(--ww3-gold2)!important;color:var(--ww3-gold2)!important}
+.viewer-nav .progress{color:var(--ww3-gold2)!important;font-weight:800;letter-spacing:.18em}
+/* --- 紙面：機密ファイルの中の新聞 --- */
+.paper{position:relative;background:linear-gradient(180deg,#fbf7ea,#f3ecd9)!important;border:1px solid #8f8468!important;border-radius:2px!important;box-shadow:0 34px 80px rgba(0,0,0,.72),0 0 0 6px rgba(200,162,74,.08)!important;padding:0 26px 24px!important;overflow:hidden}
+.paper::before{content:"";position:absolute;top:0;bottom:0;left:0;width:6px;background:repeating-linear-gradient(180deg,var(--ww3-gold) 0 14px,#111 14px 28px)}
+.masthead{margin:0 -26px;padding:26px 26px 18px!important;background:linear-gradient(100deg,#05070a,#141b25 70%,#1d2735);border-bottom:3px solid var(--ww3-gold)!important;color:#f4efe2}
+.masthead .paper-name{font-size:clamp(30px,5vw,44px);font-weight:900;line-height:1.15;letter-spacing:.3em!important;text-shadow:0 3px 0 #000}
+.masthead .paper-name .sakusei{font-size:15px;vertical-align:super;padding:2px 7px;margin-left:12px;color:#fff!important;border-color:var(--ww3-red)!important;background:rgba(176,58,46,.88);letter-spacing:.3em!important}
+.masthead .paper-tag{color:var(--ww3-silver)!important}
+.issue-line{letter-spacing:.1em;font-weight:700}
+.extra-band{background:linear-gradient(90deg,#7c241b,var(--ww3-red),#7c241b)!important;box-shadow:0 8px 22px rgba(176,58,46,.35)}
+.kicker{color:#7c241b!important;letter-spacing:.16em!important}
+.headline-v{color:#0b0e13;text-shadow:2px 2px 0 rgba(200,162,74,.35)}
+.face h3{background:#0b0e13;color:#f4efe2;padding:5px 12px 5px 14px!important;border-left:6px solid var(--ww3-gold)!important;letter-spacing:.28em!important}
+.fiction-note{border-color:var(--ww3-red)!important;background:rgba(176,58,46,.09)!important}
+/* --- 解説カード：機密ファイル --- */
+.card{background:linear-gradient(160deg,#121922,#090d13)!important;border:1px solid rgba(200,162,74,.5)!important;border-radius:2px!important;color:#e8e2d4;box-shadow:0 28px 70px rgba(0,0,0,.65)}
+.card h1{color:#f4efe2!important;letter-spacing:.14em}
+.card h2{color:var(--ww3-gold2)!important;border-left-color:var(--ww3-gold)!important;letter-spacing:.12em}
+footer{background:#05070a!important;border-top:1px solid var(--ww3-gold)}
+@media (max-width:640px){
+ .ww3-hero{padding:26px 20px 24px;min-height:215px}
+ .ww3-hero-text{max-width:80%}
+ .ww3-hero-title{font-size:36px;letter-spacing:.06em}
+ .ww3-file{letter-spacing:.18em}
+ .ww3-barrel{right:-175px;width:290px;height:290px;opacity:.62}
+ .ww3-barrel-core{display:none}
+ .masthead{flex-wrap:wrap}
+ .masthead .paper-tag{text-align:left!important}
+ .paper{padding:0 16px 20px!important}
+ .masthead{margin:0 -16px;padding:22px 16px 16px!important}
+}
+</style>
 </head>
 <body>
 
@@ -56,6 +128,14 @@ html[data-theme="andy"] body{background:#04090f}
 <div class="sitebar"><div class="sb-in"><span class="sb-name">第三次世界大戦新聞（フィクション）</span><span style="display:flex;align-items:center;gap:12px;"><a href="../">管理人達の日記</a><a href="index.html">ビューアへ</a><div class="ido-theme-switch" role="group" aria-label="表示モード切替"><button type="button" data-ido-theme="kuma" aria-pressed="true">DEF</button><button type="button" data-ido-theme="andy" aria-pressed="false">HUD</button></div></span></div></div>
 
 <div class="wrap">
+<section class="ww3-hero" aria-label="第三次世界大戦新聞の表紙">
+<div class="ww3-hero-text">
+<p class="ww3-file">FILE No.00-WW3 ／ 日記の中の別室</p>
+<p class="ww3-hero-title">第三次<br>世界大戦新聞</p>
+<p class="ww3-hero-sub">実際に起きたことをベースに脚色したフィクション</p>
+</div>
+<div class="ww3-barrel" aria-hidden="true"><span class="ww3-barrel-core">創作</span></div>
+</section>
 <div class="fiction-preface" role="note" style="border:3px solid #b03a2e;background:#fdf0ee;color:#5c1408;border-radius:8px;padding:12px 16px;margin:14px 0;font-weight:700;line-height:1.7">前書き：本コーナーは、事実（実際に起きたこと）をベースに脚色したフィクションです。実在の戦争・事件そのものの報道・記録ではありません。この前書きは全ページに明記しています。</div>
 <div class="card">
 <h1>このコーナーについて</h1>
