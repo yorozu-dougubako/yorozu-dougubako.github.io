@@ -1,0 +1,25 @@
+{
+ "name": "慣性モーメント 円盤・棒・球の求め方と回転エネルギー",
+ "short_name": "慣性モーメント 円盤・棒・球",
+ "lang": "ja",
+ "start_url": "./moment-of-inertia.html",
+ "scope": "./",
+ "id": "./moment-of-inertia.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

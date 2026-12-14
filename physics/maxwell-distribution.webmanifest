@@ -1,0 +1,25 @@
+{
+ "name": "マクスウェル分布 最確・平均・二乗平均速度の違い",
+ "short_name": "マクスウェル分布 最確・平均",
+ "lang": "ja",
+ "start_url": "./maxwell-distribution.html",
+ "scope": "./",
+ "id": "./maxwell-distribution.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

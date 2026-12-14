@@ -1,0 +1,25 @@
+{
+ "name": "シュレーディンガー方程式 波動関数と確率解釈の意味",
+ "short_name": "シュレーディンガー方程式 波",
+ "lang": "ja",
+ "start_url": "./schrodinger-equation.html",
+ "scope": "./",
+ "id": "./schrodinger-equation.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

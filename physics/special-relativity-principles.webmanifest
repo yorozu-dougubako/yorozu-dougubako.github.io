@@ -1,0 +1,25 @@
+{
+ "name": "特殊相対性理論の2つの原理 同時の相対性とは",
+ "short_name": "特殊相対性理論の2つの原理 ",
+ "lang": "ja",
+ "start_url": "./special-relativity-principles.html",
+ "scope": "./",
+ "id": "./special-relativity-principles.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

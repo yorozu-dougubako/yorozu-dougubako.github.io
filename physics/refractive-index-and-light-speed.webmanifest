@@ -1,0 +1,25 @@
+{
+ "name": "光の速さと屈折率 媒質中で遅くなる仕組み・例題",
+ "short_name": "光の速さと屈折率 媒質中で遅",
+ "lang": "ja",
+ "start_url": "./refractive-index-and-light-speed.html",
+ "scope": "./",
+ "id": "./refractive-index-and-light-speed.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

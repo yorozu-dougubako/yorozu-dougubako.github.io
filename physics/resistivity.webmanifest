@@ -1,0 +1,25 @@
+{
+ "name": "抵抗率 導線の抵抗の決まり方・公式と例題",
+ "short_name": "抵抗率 導線の抵抗の決まり方",
+ "lang": "ja",
+ "start_url": "./resistivity.html",
+ "scope": "./",
+ "id": "./resistivity.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

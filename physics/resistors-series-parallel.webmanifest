@@ -1,0 +1,25 @@
+{
+ "name": "抵抗の直列・並列合成 合成抵抗の求め方",
+ "short_name": "抵抗の直列・並列合成 合成抵",
+ "lang": "ja",
+ "start_url": "./resistors-series-parallel.html",
+ "scope": "./",
+ "id": "./resistors-series-parallel.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

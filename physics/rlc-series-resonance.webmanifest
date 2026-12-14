@@ -1,0 +1,25 @@
+{
+ "name": "RLC直列共振 共振周波数とQ値の計算",
+ "short_name": "RLC直列共振 共振周波数と",
+ "lang": "ja",
+ "start_url": "./rlc-series-resonance.html",
+ "scope": "./",
+ "id": "./rlc-series-resonance.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

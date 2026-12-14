@@ -1,0 +1,25 @@
+{
+ "name": "レイノルズ数 Re＝ρvL/ηと層流・乱流の判定",
+ "short_name": "レイノルズ数 Re＝ρvL/",
+ "lang": "ja",
+ "start_url": "./reynolds-number.html",
+ "scope": "./",
+ "id": "./reynolds-number.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
