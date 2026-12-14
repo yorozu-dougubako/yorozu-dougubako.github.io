@@ -1,0 +1,25 @@
+{
+ "name": "ベクトル解析（発散・回転） 計算機",
+ "short_name": "ベクトル解析（発散・回転） ",
+ "lang": "ja",
+ "start_url": "./calc-vector-calculus.html",
+ "scope": "./",
+ "id": "./calc-vector-calculus.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "name": "複素数の四則計算と共役を使った割り算",
+ "short_name": "複素数の四則計算と共役を使っ",
+ "lang": "ja",
+ "start_url": "./complex-numbers.html",
+ "scope": "./",
+ "id": "./complex-numbers.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
