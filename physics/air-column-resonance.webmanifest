@@ -1,0 +1,25 @@
+{
+ "name": "気柱の共鳴 開管・閉管の振動数の求め方",
+ "short_name": "気柱の共鳴 開管・閉管の振動",
+ "lang": "ja",
+ "start_url": "./air-column-resonance.html",
+ "scope": "./",
+ "id": "./air-column-resonance.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "name": "バンド理論 導体・半導体・絶縁体の違いと意味",
+ "short_name": "バンド理論 導体・半導体・絶",
+ "lang": "ja",
+ "start_url": "./band-theory.html",
+ "scope": "./",
+ "id": "./band-theory.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

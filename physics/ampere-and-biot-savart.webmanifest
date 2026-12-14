@@ -1,0 +1,25 @@
+{
+ "name": "アンペールの法則とビオ・サバールの法則 磁束密度の計算例題",
+ "short_name": "アンペールの法則とビオ・サバ",
+ "lang": "ja",
+ "start_url": "./ampere-and-biot-savart.html",
+ "scope": "./",
+ "id": "./ampere-and-biot-savart.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

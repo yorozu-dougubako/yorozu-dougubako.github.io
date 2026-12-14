@@ -1,0 +1,25 @@
+{
+ "name": "ブラックホールとシュワルツシルト半径の計算 地球は約9mm",
+ "short_name": "ブラックホールとシュワルツシ",
+ "lang": "ja",
+ "start_url": "./black-hole-schwarzschild.html",
+ "scope": "./",
+ "id": "./black-hole-schwarzschild.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

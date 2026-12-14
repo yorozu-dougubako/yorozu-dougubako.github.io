@@ -1,0 +1,25 @@
+{
+ "name": "黒体放射 ウィーンの変位則・公式の使い方",
+ "short_name": "黒体放射 ウィーンの変位則・",
+ "lang": "ja",
+ "start_url": "./blackbody-radiation.html",
+ "scope": "./",
+ "id": "./blackbody-radiation.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
