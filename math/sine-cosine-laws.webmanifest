@@ -1,0 +1,25 @@
+{
+ "name": "正弦定理・余弦定理の使い分けと例題・公式",
+ "short_name": "正弦定理・余弦定理の使い分け",
+ "lang": "ja",
+ "start_url": "./sine-cosine-laws.html",
+ "scope": "./",
+ "id": "./sine-cosine-laws.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

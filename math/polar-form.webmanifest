@@ -1,0 +1,25 @@
+{
+ "name": "複素数の極形式とド・モアブルの定理・n乗根",
+ "short_name": "複素数の極形式とド・モアブル",
+ "lang": "ja",
+ "start_url": "./polar-form.html",
+ "scope": "./",
+ "id": "./polar-form.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

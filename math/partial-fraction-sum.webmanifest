@@ -1,0 +1,25 @@
+{
+ "name": "部分分数分解で数列の和を求める方法・例題",
+ "short_name": "部分分数分解で数列の和を求め",
+ "lang": "ja",
+ "start_url": "./partial-fraction-sum.html",
+ "scope": "./",
+ "id": "./partial-fraction-sum.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

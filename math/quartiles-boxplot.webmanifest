@@ -1,0 +1,25 @@
+{
+ "name": "四分位数と箱ひげ図の作り方・代表値の読み方",
+ "short_name": "四分位数と箱ひげ図の作り方・",
+ "lang": "ja",
+ "start_url": "./quartiles-boxplot.html",
+ "scope": "./",
+ "id": "./quartiles-boxplot.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

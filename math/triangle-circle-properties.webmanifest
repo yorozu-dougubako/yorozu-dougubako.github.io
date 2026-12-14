@@ -1,0 +1,25 @@
+{
+ "name": "方べきの定理・チェバ・メネラウスの定理と例題",
+ "short_name": "方べきの定理・チェバ・メネラ",
+ "lang": "ja",
+ "start_url": "./triangle-circle-properties.html",
+ "scope": "./",
+ "id": "./triangle-circle-properties.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

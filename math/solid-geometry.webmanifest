@@ -1,0 +1,25 @@
+{
+ "name": "立体の表面積と体積の公式一覧と求め方・例題",
+ "short_name": "立体の表面積と体積の公式一覧",
+ "lang": "ja",
+ "start_url": "./solid-geometry.html",
+ "scope": "./",
+ "id": "./solid-geometry.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

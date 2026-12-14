@@ -1,0 +1,25 @@
+{
+ "name": "オイラーの多面体定理と空間図形の性質・例題",
+ "short_name": "オイラーの多面体定理と空間図",
+ "lang": "ja",
+ "start_url": "./polyhedra.html",
+ "scope": "./",
+ "id": "./polyhedra.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
