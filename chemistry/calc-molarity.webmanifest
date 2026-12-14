@@ -1,0 +1,25 @@
+{
+ "name": "溶液のモル濃度 計算機",
+ "short_name": "溶液のモル濃度 計算機",
+ "lang": "ja",
+ "start_url": "./calc-molarity.html",
+ "scope": "./",
+ "id": "./calc-molarity.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
