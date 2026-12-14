@@ -87,6 +87,18 @@ a{color:#d7dee6}
 .ww3-hero-title{margin:0;font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:clamp(30px,6.4vw,54px);font-weight:600;line-height:1.5;letter-spacing:.42em;text-indent:.42em;color:#f5f7f9}
 .ww3-hero-sub{margin:22px 0 0;font-size:12.5px;font-weight:600;letter-spacing:.3em;text-indent:.3em;color:var(--ww3-silver)}
 .ww3-hero-sub::before{content:"";display:block;width:7px;height:7px;border-radius:50%;background:var(--ww3-red);margin:0 auto 16px}
+/* --- ヒーロー画像を紙面直前（操作系の下）まで伸ばす --- */
+.ww3-hero-zone{position:relative;overflow:hidden;margin:0 -12px 6px;padding:0 12px 20px;background:#000}
+.ww3-hero-zone>.ww3-hero-img{position:absolute;left:0;top:-14%;width:100%;height:114%;max-width:100%;object-fit:cover;object-position:center center}
+.ww3-hero-zone::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,.16) 0%,rgba(0,0,0,0) 24%,rgba(0,0,0,.34) 46%,rgba(0,0,0,.68) 70%,rgba(0,0,0,.94) 100%);pointer-events:none}
+.ww3-hero-zone>.ww3-hero,.ww3-hero-zone>.fiction-preface,.ww3-hero-zone>.intro,.ww3-hero-zone>.viewer-nav{position:relative;z-index:2}
+.ww3-hero-zone>.ww3-hero{margin:0;background:transparent}
+.ww3-hero-zone>.ww3-hero::after{display:none}
+.ww3-hero-zone>.fiction-preface{background:rgba(10,5,6,.84)!important}
+.ww3-hero-zone>.intro{color:#c7d0d9!important;text-shadow:0 1px 8px rgba(0,0,0,.95)}
+.ww3-hero-zone>.viewer-nav{margin-bottom:0}
+.ww3-hero-zone .viewer-nav button,.ww3-hero-zone .viewer-nav select{background:rgba(0,0,0,.64)!important}
+
 /* --- 前書き（絶対に外さない） --- */
 .fiction-preface{border:1px solid #3a1114!important;border-left:3px solid var(--ww3-red)!important;background:#0a0506!important;color:#e8d9da!important;border-radius:0!important;box-shadow:none;font-weight:600!important}
 /* --- 操作系：細い銀の罫 --- */
@@ -137,8 +149,9 @@ footer{background:#000!important;border-top:1px solid #23282e}
 <div class="sitebar"><div class="sb-in"><span class="sb-name">第三次世界大戦新聞（フィクション）</span><span style="display:flex;align-items:center;gap:12px;"><a href="../">管理人達の日記</a><a href="https://yorozu-dougubako.github.io/">よろず道具箱</a></span></div></div>
 
 <div class="wrap">
-<section class="ww3-hero" aria-label="第三次世界大戦新聞の表紙">
+<div class="ww3-hero-zone">
 <img class="ww3-hero-img" src="ww3-hero.webp" alt="黒い背景で、磨かれたガラスを銃弾が貫通した跡" width="1920" height="1280" fetchpriority="high">
+<section class="ww3-hero" aria-label="第三次世界大戦新聞の表紙">
 <div class="ww3-hero-text">
 <p class="ww3-file">日記の中の別室</p>
 <p class="ww3-hero-title">第三次世界大戦新聞</p>
@@ -154,6 +167,8 @@ footer{background:#000!important;border-top:1px solid #23282e}
 <button type="button" id="btn-next">次の号 →</button>
 <button type="button" id="btn-play">▶ 再生</button>
 <span class="progress" id="progress"></span>
+</div>
+
 </div>
 
 <article class="paper" id="paper"><!-- JSで描画 --></article>
