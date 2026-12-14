@@ -1,0 +1,25 @@
+{
+ "name": "等式・不等式の証明と相加相乗平均 計算機",
+ "short_name": "等式・不等式の証明と相加相乗",
+ "lang": "ja",
+ "start_url": "./calc-inequality-proof.html",
+ "scope": "./",
+ "id": "./calc-inequality-proof.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
