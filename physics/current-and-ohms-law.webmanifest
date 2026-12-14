@@ -1,0 +1,25 @@
+{
+ "name": "電流とオームの法則 V＝IRの解き方",
+ "short_name": "電流とオームの法則 V＝IR",
+ "lang": "ja",
+ "start_url": "./current-and-ohms-law.html",
+ "scope": "./",
+ "id": "./current-and-ohms-law.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

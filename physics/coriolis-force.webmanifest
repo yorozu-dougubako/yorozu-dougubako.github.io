@@ -1,0 +1,25 @@
+{
+ "name": "コリオリ力とフーコー振り子 大きさの見積もりと意味",
+ "short_name": "コリオリ力とフーコー振り子 ",
+ "lang": "ja",
+ "start_url": "./coriolis-force.html",
+ "scope": "./",
+ "id": "./coriolis-force.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "name": "熱量と比熱・熱容量 Q＝mcΔTの計算例題",
+ "short_name": "熱量と比熱・熱容量 Q＝mc",
+ "lang": "ja",
+ "start_url": "./calorimetry-specific-heat.html",
+ "scope": "./",
+ "id": "./calorimetry-specific-heat.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
