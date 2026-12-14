@@ -32,7 +32,15 @@
     + ".yd-app-card p,.yd-app-card li{font-size:14.5px;line-height:1.7}"
     + ".yd-app-card ol{margin:8px 0;padding-left:22px}"
     + ".yd-app-close{font:inherit;font-weight:700;border:0;border-radius:999px;cursor:pointer;"
-    + "background:#12283f;color:#fff;padding:8px 22px;margin-top:12px}";
+    + "background:#12283f;color:#fff;padding:8px 22px;margin-top:12px}"
+    /* スマホ崩壊対策（2026-12-14 andy指摘）: 上部バーは折り返し、
+       子要素は縮ませない（サイト名の縦割れ・ボタンはみ出し防止） */
+    + ".yd-app-btn{flex:0 0 auto}"
+    + ".sitebar .sb-in,.sitenav .sn-in,.ido-sitebar,.yd-at-bar{flex-wrap:wrap}"
+    + ".sitebar .sb-in>*,.sitenav .sn-in>*,.ido-sitebar>*{flex:0 0 auto}"
+    + "@media(max-width:640px){.sitebar .sb-in{justify-content:flex-start;gap:6px 10px}"
+    + ".ido-sitebar{flex-direction:row;flex-wrap:wrap;align-items:center;gap:8px 10px}"
+    + ".yd-app-btn{margin-left:0;padding:2px 10px;font-size:12.5px}}";
 
   function guide() {
     var ua = navigator.userAgent || "";
@@ -103,7 +111,7 @@
     if (host) { host.appendChild(btn); }
     else {
       var bar = document.createElement("div");
-      bar.style.cssText = "background:#12283f;padding:7px 12px;display:flex;justify-content:flex-end";
+      bar.style.cssText = "background:#12283f;padding:7px 12px;display:flex;justify-content:flex-end;flex-wrap:wrap;gap:8px";
       bar.appendChild(btn);
       document.body.insertBefore(bar, document.body.firstChild);
     }
