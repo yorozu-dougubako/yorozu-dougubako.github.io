@@ -1,0 +1,25 @@
+{
+ "name": "格子エネルギーとボルン・ハーバーサイクル 計算機",
+ "short_name": "格子エネルギーとボルン・ハー",
+ "lang": "ja",
+ "start_url": "./calc-born-haber-cycle.html",
+ "scope": "./",
+ "id": "./calc-born-haber-cycle.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

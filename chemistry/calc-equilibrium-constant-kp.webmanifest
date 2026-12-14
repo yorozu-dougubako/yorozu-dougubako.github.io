@@ -1,0 +1,25 @@
+{
+ "name": "圧平衡定数 Kp 計算機",
+ "short_name": "圧平衡定数 Kp 計算機",
+ "lang": "ja",
+ "start_url": "./calc-equilibrium-constant-kp.html",
+ "scope": "./",
+ "id": "./calc-equilibrium-constant-kp.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

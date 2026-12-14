@@ -1,0 +1,25 @@
+{
+ "name": "原子の構造と電子配置の書き方・価電子の読み方",
+ "short_name": "原子の構造と電子配置の書き方",
+ "lang": "ja",
+ "start_url": "./atomic-structure-electron-configuration.html",
+ "scope": "./",
+ "id": "./atomic-structure-electron-configuration.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

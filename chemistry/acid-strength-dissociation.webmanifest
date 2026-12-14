@@ -1,0 +1,25 @@
+{
+ "name": "酸と塩基の強弱と電離度 α・Kaの公式と例題",
+ "short_name": "酸と塩基の強弱と電離度 α・",
+ "lang": "ja",
+ "start_url": "./acid-strength-dissociation.html",
+ "scope": "./",
+ "id": "./acid-strength-dissociation.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

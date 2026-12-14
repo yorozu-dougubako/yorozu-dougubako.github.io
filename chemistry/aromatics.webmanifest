@@ -1,0 +1,25 @@
+{
+ "name": "芳香族化合物とベンゼンの置換反応の例題",
+ "short_name": "芳香族化合物とベンゼンの置換",
+ "lang": "ja",
+ "start_url": "./aromatics.html",
+ "scope": "./",
+ "id": "./aromatics.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

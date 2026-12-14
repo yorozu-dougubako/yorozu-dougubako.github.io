@@ -1,0 +1,25 @@
+{
+ "name": "原子軌道と量子数の決まり方・電子配置の書き方",
+ "short_name": "原子軌道と量子数の決まり方・",
+ "lang": "ja",
+ "start_url": "./atomic-orbitals-quantum-numbers.html",
+ "scope": "./",
+ "id": "./atomic-orbitals-quantum-numbers.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
