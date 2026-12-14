@@ -1,0 +1,25 @@
+{
+ "name": "相加相乗平均の公式と不等式の証明・例題",
+ "short_name": "相加相乗平均の公式と不等式の",
+ "lang": "ja",
+ "start_url": "./inequality-proof.html",
+ "scope": "./",
+ "id": "./inequality-proof.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

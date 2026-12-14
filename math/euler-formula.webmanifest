@@ -1,0 +1,25 @@
+{
+ "name": "オイラーの公式の意味と複素指数関数の計算",
+ "short_name": "オイラーの公式の意味と複素指",
+ "lang": "ja",
+ "start_url": "./euler-formula.html",
+ "scope": "./",
+ "id": "./euler-formula.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

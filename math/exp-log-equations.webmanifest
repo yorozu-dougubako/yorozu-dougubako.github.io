@@ -1,0 +1,25 @@
+{
+ "name": "指数方程式・対数方程式の解き方と例題",
+ "short_name": "指数方程式・対数方程式の解き",
+ "lang": "ja",
+ "start_url": "./exp-log-equations.html",
+ "scope": "./",
+ "id": "./exp-log-equations.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

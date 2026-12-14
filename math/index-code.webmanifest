@@ -1,0 +1,25 @@
+{
+ "name": "数学の解き方を単元名から探す解説一覧",
+ "short_name": "数学の解き方を単元名から探す",
+ "lang": "ja",
+ "start_url": "./index-code.html",
+ "scope": "./",
+ "id": "./index-code.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

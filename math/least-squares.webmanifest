@@ -1,0 +1,25 @@
+{
+ "name": "最小二乗法とグラム・シュミットの直交化",
+ "short_name": "最小二乗法とグラム・シュミッ",
+ "lang": "ja",
+ "start_url": "./least-squares.html",
+ "scope": "./",
+ "id": "./least-squares.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "name": "ラプラス変換の公式と微分方程式の解き方",
+ "short_name": "ラプラス変換の公式と微分方程",
+ "lang": "ja",
+ "start_url": "./laplace-transform.html",
+ "scope": "./",
+ "id": "./laplace-transform.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

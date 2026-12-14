@@ -1,0 +1,25 @@
+{
+ "name": "ヤコビアンの意味と重積分の変数変換・例題",
+ "short_name": "ヤコビアンの意味と重積分の変",
+ "lang": "ja",
+ "start_url": "./jacobian.html",
+ "scope": "./",
+ "id": "./jacobian.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

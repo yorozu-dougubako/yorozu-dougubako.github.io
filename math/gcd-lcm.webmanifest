@@ -1,0 +1,25 @@
+{
+ "name": "最大公約数・最小公倍数の求め方と互除法",
+ "short_name": "最大公約数・最小公倍数の求め",
+ "lang": "ja",
+ "start_url": "./gcd-lcm.html",
+ "scope": "./",
+ "id": "./gcd-lcm.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "name": "ハノイの塔の最小手数と魔方陣の作り方",
+ "short_name": "ハノイの塔の最小手数と魔方陣",
+ "lang": "ja",
+ "start_url": "./math-puzzles.html",
+ "scope": "./",
+ "id": "./math-puzzles.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

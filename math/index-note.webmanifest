@@ -1,0 +1,25 @@
+{
+ "name": "単元別に学ぶ数学の解説・例題の入口",
+ "short_name": "単元別に学ぶ数学の解説・例題",
+ "lang": "ja",
+ "start_url": "./index-note.html",
+ "scope": "./",
+ "id": "./index-note.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
