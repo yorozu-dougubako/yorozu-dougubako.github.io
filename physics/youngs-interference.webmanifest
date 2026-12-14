@@ -1,0 +1,25 @@
+{
+ "name": "ヤングの干渉実験 明線の間隔から波長を求める方法",
+ "short_name": "ヤングの干渉実験 明線の間隔",
+ "lang": "ja",
+ "start_url": "./youngs-interference.html",
+ "scope": "./",
+ "id": "./youngs-interference.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "name": "波動方程式 記号の意味とダランベールの解",
+ "short_name": "波動方程式 記号の意味とダラ",
+ "lang": "ja",
+ "start_url": "./wave-equation.html",
+ "scope": "./",
+ "id": "./wave-equation.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

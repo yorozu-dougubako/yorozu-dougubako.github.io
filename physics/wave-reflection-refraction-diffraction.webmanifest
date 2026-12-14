@@ -1,0 +1,25 @@
+{
+ "name": "波の反射・屈折・回折 ホイヘンスの原理と位相の違い",
+ "short_name": "波の反射・屈折・回折 ホイヘ",
+ "lang": "ja",
+ "start_url": "./wave-reflection-refraction-diffraction.html",
+ "scope": "./",
+ "id": "./wave-reflection-refraction-diffraction.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

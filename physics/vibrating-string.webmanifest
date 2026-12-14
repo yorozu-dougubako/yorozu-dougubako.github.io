@@ -1,0 +1,25 @@
+{
+ "name": "弦の振動 波の速さと基本振動数の関係・例題",
+ "short_name": "弦の振動 波の速さと基本振動",
+ "lang": "ja",
+ "start_url": "./vibrating-string.html",
+ "scope": "./",
+ "id": "./vibrating-string.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "name": "仕事と仕事率 W＝Fs・P＝W/tの求め方",
+ "short_name": "仕事と仕事率 W＝Fs・P＝",
+ "lang": "ja",
+ "start_url": "./work-and-power.html",
+ "scope": "./",
+ "id": "./work-and-power.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
