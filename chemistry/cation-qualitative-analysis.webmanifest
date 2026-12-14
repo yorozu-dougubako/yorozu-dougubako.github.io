@@ -1,0 +1,25 @@
+{
+ "name": "陽イオンの定性分析：属ごとの沈殿と分離の流れ",
+ "short_name": "陽イオンの定性分析：属ごとの",
+ "lang": "ja",
+ "start_url": "./cation-qualitative-analysis.html",
+ "scope": "./",
+ "id": "./cation-qualitative-analysis.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

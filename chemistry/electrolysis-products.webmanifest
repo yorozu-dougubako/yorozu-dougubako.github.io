@@ -1,0 +1,25 @@
+{
+ "name": "電気分解の生成物の見分け方と電極反応式",
+ "short_name": "電気分解の生成物の見分け方と",
+ "lang": "ja",
+ "start_url": "./electrolysis-products.html",
+ "scope": "./",
+ "id": "./electrolysis-products.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

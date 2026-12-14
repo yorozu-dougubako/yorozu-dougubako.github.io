@@ -1,0 +1,25 @@
+{
+ "name": "平衡と工業：ハーバー・ボッシュ法の条件の理由",
+ "short_name": "平衡と工業：ハーバー・ボッシ",
+ "lang": "ja",
+ "start_url": "./equilibrium-industrial-use.html",
+ "scope": "./",
+ "id": "./equilibrium-industrial-use.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

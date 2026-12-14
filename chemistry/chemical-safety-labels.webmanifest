@@ -1,0 +1,25 @@
+{
+ "name": "化学物質の安全表示GHSの読み方と「混ぜるな危険」",
+ "short_name": "化学物質の安全表示GHSの読",
+ "lang": "ja",
+ "start_url": "./chemical-safety-labels.html",
+ "scope": "./",
+ "id": "./chemical-safety-labels.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

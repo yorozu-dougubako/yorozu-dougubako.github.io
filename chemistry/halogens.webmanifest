@@ -1,0 +1,25 @@
+{
+ "name": "ハロゲンの性質と酸化力の順序・置換反応の判定",
+ "short_name": "ハロゲンの性質と酸化力の順序",
+ "lang": "ja",
+ "start_url": "./halogens.html",
+ "scope": "./",
+ "id": "./halogens.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

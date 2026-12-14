@@ -1,0 +1,25 @@
+{
+ "name": "ヘスの法則の使い方：反応熱の求め方と例題",
+ "short_name": "ヘスの法則の使い方：反応熱の",
+ "lang": "ja",
+ "start_url": "./hesss-law.html",
+ "scope": "./",
+ "id": "./hesss-law.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

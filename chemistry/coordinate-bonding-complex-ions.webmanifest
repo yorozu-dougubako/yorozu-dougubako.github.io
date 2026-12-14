@@ -1,0 +1,25 @@
+{
+ "name": "配位結合と錯イオンの命名・配位数の求め方",
+ "short_name": "配位結合と錯イオンの命名・配",
+ "lang": "ja",
+ "start_url": "./coordinate-bonding-complex-ions.html",
+ "scope": "./",
+ "id": "./coordinate-bonding-complex-ions.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

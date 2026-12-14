@@ -1,0 +1,25 @@
+{
+ "name": "濃度の換算：モル濃度⇔質量％の公式と例題",
+ "short_name": "濃度の換算：モル濃度⇔質量％",
+ "lang": "ja",
+ "start_url": "./concentration-conversion.html",
+ "scope": "./",
+ "id": "./concentration-conversion.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
