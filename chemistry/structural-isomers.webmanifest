@@ -1,0 +1,25 @@
+{
+ "name": "構造異性体・立体異性体の数え方と分類",
+ "short_name": "構造異性体・立体異性体の数え",
+ "lang": "ja",
+ "start_url": "./structural-isomers.html",
+ "scope": "./",
+ "id": "./structural-isomers.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

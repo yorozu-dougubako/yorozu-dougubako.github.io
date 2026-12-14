@@ -1,0 +1,25 @@
+{
+ "name": "遷移元素の特徴と錯イオンの色・炎色反応の一覧",
+ "short_name": "遷移元素の特徴と錯イオンの色",
+ "lang": "ja",
+ "start_url": "./transition-metals.html",
+ "scope": "./",
+ "id": "./transition-metals.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

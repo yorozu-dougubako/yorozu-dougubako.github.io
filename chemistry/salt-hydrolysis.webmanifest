@@ -1,0 +1,25 @@
+{
+ "name": "塩の加水分解と液性：酸性・中性・塩基性の判定",
+ "short_name": "塩の加水分解と液性：酸性・中",
+ "lang": "ja",
+ "start_url": "./salt-hydrolysis.html",
+ "scope": "./",
+ "id": "./salt-hydrolysis.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

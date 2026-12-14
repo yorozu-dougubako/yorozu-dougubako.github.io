@@ -1,0 +1,25 @@
+{
+ "name": "リサイクルの3形態の違いとアルミの省エネの理由",
+ "short_name": "リサイクルの3形態の違いとア",
+ "lang": "ja",
+ "start_url": "./recycling-material-cycles.html",
+ "scope": "./",
+ "id": "./recycling-material-cycles.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
