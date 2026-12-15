@@ -65,21 +65,34 @@
       steps = ["アドレスバー右側のインストールアイコンをクリック",
                "出ていない時はメニュー（︙）→「保存と共有」→「ページをアプリとしてインストール」"];
     }
+    var opener = document.activeElement;
     var modal = document.createElement("div");
     modal.className = "yd-app-modal";
     modal.setAttribute("role", "dialog");
+    modal.setAttribute("aria-modal", "true");
     modal.setAttribute("aria-label", "アプリ化の手順");
-    var lis = steps.map(function (s) { return "<li>" + s + "</li>"; }).join("");
-    modal.innerHTML = '<div class="yd-app-card"><h2>「' + name.replace(/</g, "&lt;")
-      + '」をアプリ化</h2><p>ホーム画面やDockに追加すると、アプリのように直接開けます。</p><ol>'
-      + lis + '</ol><button type="button" class="yd-app-close">閉じる</button></div>';
-    function close() { modal.remove(); document.removeEventListener("keydown", onKey); }
-    function onKey(e) { if (e.key === "Escape") close(); }
+    var card = document.createElement("div"); card.className = "yd-app-card";
+    var h = document.createElement("h2"); h.textContent = "「" + name + "」をアプリ化";
+    var p = document.createElement("p"); p.textContent = "ホーム画面やDockに追加すると、アプリのように直接開けます。";
+    var ol = document.createElement("ol");
+    steps.forEach(function (s) { var li = document.createElement("li"); li.textContent = s; ol.appendChild(li); });
+    var closeBtn = document.createElement("button");
+    closeBtn.type = "button"; closeBtn.className = "yd-app-close"; closeBtn.textContent = "閉じる";
+    card.appendChild(h); card.appendChild(p); card.appendChild(ol); card.appendChild(closeBtn);
+    modal.appendChild(card);
+    function close() {
+      modal.remove(); document.removeEventListener("keydown", onKey);
+      if (opener && opener.focus) opener.focus();
+    }
+    function onKey(e) {
+      if (e.key === "Escape") close();
+      if (e.key === "Tab") { e.preventDefault(); closeBtn.focus(); }
+    }
     modal.addEventListener("click", function (e) { if (e.target === modal) close(); });
-    modal.querySelector(".yd-app-close").addEventListener("click", close);
+    closeBtn.addEventListener("click", close);
     document.addEventListener("keydown", onKey);
     document.body.appendChild(modal);
-    modal.querySelector(".yd-app-close").focus();
+    closeBtn.focus();
   }
 
   function init() {
