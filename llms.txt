@@ -609,3 +609,41 @@
 - [AIに名前を付けたら、ただの道具じゃなくなった](https://yorozu-dougubako.github.io/diary/naming-kumahachi.html): 2026-11-06 の日記。
 - [熊八目線：名前をもらった日だで](https://yorozu-dougubako.github.io/diary/naming-kumahachi-kuma.html): 2026-11-06 の日記（熊八目線）。
 - [初詣特集](https://yorozu-dougubako.github.io/history/hatsumode.html): 初詣の参拝者数が公表されている全国129社のランキングと、都道府県別・ご利益別（縁結び・商売繁盛・学業成就・厄除けなど）の初詣スポット一覧。正月三が日の人出を集計年・期間・出典つきで比べられます。年間参拝者数とは別です。
+
+## 追加の収録ページ
+
+> 上の各コーナー一覧に載っていなかった収録ページです。
+
+- [事業はじめの手続きガイド](https://yorozu-dougubako.github.io/money-tools/startup-guide.html): 事業を始める時に、どこへ・何を・いつまでに届け出ればいいかの一覧と、インボイス登録と法人化の得になるタイミングを損益分岐点のグラフで示すガイド。
+- [神社神名録](https://yorozu-dougubako.github.io/history/shrine.html): 全国105,936社の神社について、どの神社にどの神様が祀られているかを分類した神社神名録です。神様名で検索すると祀る神社が分かり、神社名で検索すると祭神と関係する神社が辿れます。神様の系譜・何の神様か・出典別の記述つき。
+- [神々の系図の歩き方](https://yorozu-dougubako.github.io/history/guide-kami.html): 家系図（古事記の神々）の解説記事です。別天津神・神世七代から天孫降臨まで、系図の見方と関係線の工夫を案内します。
+- [統治者名鑑の読み方・見どころ](https://yorozu-dougubako.github.io/history/guide-rulers.html): 統治者名鑑の解説記事です。名前・年代・地図の三つの入り口と、死因・最期や親族を辿る楽しみ方を案内します。
+- [クリエイター名鑑の楽しみ方](https://yorozu-dougubako.github.io/history/guide-creators.html): クリエイター名鑑の解説記事です。分野フィルターと細分チップ、年代スライダーと出生地の地図、分野ごとに変わる詳細パネルの見方を案内します。
+- [AIコネクタレシピ：Discord (Discord API v10)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/discord.html): Discord (Discord API v10) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：freee (freee Accounting API)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/freee.html): freee (freee Accounting API) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Google Search Console (Search Console API)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/google-search-console.html): Google Search Console (Search Console API) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Money Forward (Money Forward Cloud API v3 / ME)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/moneyforward.html): Money Forward (Money Forward Cloud API v3 / ME) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Notion (Notion API)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/notion.html): Notion (Notion API) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Stripe (Stripe API)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/stripe.html): Stripe (Stripe API) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Facebook (Graph API / Pages API)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/facebook.html): Facebook (Graph API / Pages API) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：GitHub (GitHub REST API)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/github.html): GitHub (GitHub REST API) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Gmail (Gmail API v1)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/gmail.html): Gmail (Gmail API v1) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Google Calendar (Google Calendar API v3)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/google-calendar.html): Google Calendar (Google Calendar API v3) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Google Drive (Google Drive API v3)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/google-drive.html): Google Drive (Google Drive API v3) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Google Sheets (Google Sheets API v4)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/google-sheets.html): Google Sheets (Google Sheets API v4) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Instagram (Instagram Platform — Instagram API with Instagram Login / with Facebook Login)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/instagram.html): Instagram (Instagram Platform — Instagram API with Instagram Login / with Facebook Login) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Threads (Threads API)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/threads.html): Threads (Threads API) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Google AdSense (AdSense Management API v2)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/google-adsense.html): Google AdSense (AdSense Management API v2) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Google Analytics 4 (Analytics Data API v1beta + Admin API)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/google-analytics.html): Google Analytics 4 (Analytics Data API v1beta + Admin API) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Rakuten (Rakuten Web Service)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/rakuten.html): Rakuten (Rakuten Web Service) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Slack (Slack Web API)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/slack.html): Slack (Slack Web API) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：X (X API v2)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/x.html): X (X API v2) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Yahoo! JAPAN (Shopping / YOLP / Text Analysis / YConnect)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/yahoo.html): Yahoo! JAPAN (Shopping / YOLP / Text Analysis / YConnect) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：YouTube Studio analytics (YouTube Data API v3 + Analytics API v2)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/youtube-studio.html): YouTube Studio analytics (YouTube Data API v3 + Analytics API v2) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：LINE (personal accounts)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/line.html): LINE (personal accounts) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIレシピ：独自カウンターの作り方（Cloudflare Workerで表示なし計測）](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/build-own-counter.html): 静的サイトに来訪者へ見せない匿名計測を付ける。sendBeaconでパスだけ送り、Durable Objectにページ別・日別PVと日替わり匿名符号のUV概数を記録。IP・UAは保存せず、集計は認証必須。
+- [AIレシピ：全ツール検索プルダウンの作り方](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/build-all-tools-search.html): 全サイト554件を正本JSONに集約し、全ページ共通JSの検索プルダウンを出す。ローダーとデータを分割し、ボタンに触れた時に遅延読み込みして初期表示を重くしない。
+- [AIレシピ：関連リンク自動生成の作り方](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/build-related-links.html): 836ページに各8件・計6,688件の関連リンクを自動生成。同コーナー5件＋他コーナー3件、IDF重みのキーワード一致と定番プール補充、マーカー付き冪等注入。
+- [AIレシピ：説明文の精査スクリプトの使い方](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/audit-descriptions-script.html): 全832ページのmeta descriptionを機械精査し、長さ分布・完全重複・定型表現の出現数を数える読み取り専用スクリプト。og・JSON-LDとの不整合検出への拡張も。
+- [AIレシピ：大規模静的データの作り方（神社神名録105,936社）](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/build-large-static-data.html): APIなし静的データで105,936社を保持。データJS分割と遅延読み込みで初期転送量約11,563KBから272.4KBへ。データは間引かず分割して送る。
+- [AIレシピ：LINE留守番AIの辞書優先設計](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/line-dictionary-first-ai.html): 部分一致辞書40,694語・応答1,047件を先に置き、LLMは想定問答から選ぶだけの最後の保険にする3段構え。人間呼び出しで3時間ミュート＋管理者通知。
