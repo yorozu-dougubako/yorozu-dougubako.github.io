@@ -14,6 +14,12 @@ html[data-yd-theme="shinto"]:not([data-theme="andy"]){
   --ido-amber:#b93a26; --ido-sky:#b93a26; --ido-ink:#26231f;
   --ido-muted:#6f6a60; --ido-line:#e3ded2; --ido-bg:#faf8f2;
   --ido-card:#ffffff; --ido-shadow:none; --ido-radius:4px;
+  --body:#26231f; --panel2:#f3efe4; --inset:#f3efe4;
+  --blue:#9c2f1d; --blue-d:#9c2f1d; --link:#9c2f1d; --cyan:#33582c;
+  --fn:#9c2f1d; --kw:#9c2f1d; --str:#33582c; --num:#966000;
+  --type:#2e2a24; --ui:#6f6a60; --uib:#f3efe4;
+  --marker:rgba(185,58,38,.16); --marker-b:rgba(185,58,38,.35);
+  --rule:#e3ded2; --grid:#e3ded2;
 }
 html[data-yd-theme="shinto"]:not([data-theme="andy"]) body{
   background:#faf8f2; color:#26231f; line-height:1.75;
@@ -123,6 +129,15 @@ html[data-yd-theme="shinto"]:not([data-theme="andy"]) .ido-theme-switch button[a
   background:#2e2a24; color:#faf8f2;
 }
 
+/* フッターと補助文字も地に合わせる（暗い帯のまま朱文字が乗るのを防ぐ） */
+html[data-yd-theme="shinto"]:not([data-theme="andy"]) footer{
+  background:#f3efe4; color:#4a463e; border-top:1px solid #e3ded2;
+}
+html[data-yd-theme="shinto"]:not([data-theme="andy"]) footer .note,
+html[data-yd-theme="shinto"]:not([data-theme="andy"]) footer .credit{color:#4a463e}
+html[data-yd-theme="shinto"]:not([data-theme="andy"]) .pp-link{color:inherit; opacity:1}
+html[data-yd-theme="shinto"]:not([data-theme="andy"]) .sub{color:#6f6a60}
+
 /* 全ツール検索（all-tools.js のUI） */
 html[data-yd-theme="shinto"]:not([data-theme="andy"]) .yd-at-bar{background:#faf8f2;
   border-bottom:1px solid #e3ded2}
@@ -142,6 +157,116 @@ html[data-yd-theme="shinto"]:not([data-theme="andy"]) .yd-at-corner{color:#9c2f1
 html[data-yd-theme="shinto"]:not([data-theme="andy"]) .yd-at-item{color:#26231f; border-radius:3px}
 html[data-yd-theme="shinto"]:not([data-theme="andy"]) .yd-at-close{background:#f3efe4; border-radius:3px}
 
+/* 共通HUD（切替が無かったページ用。build_theme.py が html に印を付ける） */
+html[data-yd-hud="shared"] .sitebar .sb-in,
+html[data-yd-hud="shared"] .sitenav .sn-in{flex-wrap:wrap}
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]){
+  color-scheme:dark;
+  --navy:#04101c; --navy2:#02070d; --navy-2:#071a2b;
+  --amber:#46d9ec; --amber-d:#8ff2ff;
+  --bg:#04090f; --paper:#04090f; --paper2:#071a2b;
+  --card:#081623; --panel:#081623; --panel2:#0a1e30; --inset:#02070d;
+  --surface:#0a1e30; --surface-2:#0d2a42;
+  --ink:#d8f1f6; --body:#d8f1f6; --ink2:#a9c9d9;
+  --ink-soft:#a9c9d9; --ink-faint:#a9c9d9;
+  --mut:#a9c9d9; --muted:#a9c9d9; --sub:#a9c9d9;
+  --line:rgba(110,205,230,.32); --soft:rgba(70,217,236,.10);
+  --chip:rgba(70,217,236,.14); --accent:#46d9ec;
+  --red:#ff8a7a; --red-soft:rgba(255,138,122,.45); --green:#3ddc97;
+  --blue:#46d9ec; --blue-d:#8ff2ff; --link:#ffcf4d;
+  --marker:rgba(70,217,236,.30); --marker-b:rgba(70,217,236,.45);
+  --rule:rgba(110,205,230,.32); --grid:rgba(110,205,230,.20);
+  --cyan:#46d9ec; --fn:#8ff2ff; --kw:#ff8a7a; --str:#3ddc97;
+  --num:#ffcf4d; --type:#8ff2ff; --ui:#a9c9d9; --uib:#0a1e30;
+  --ido-navy-950:#02070d; --ido-navy-900:#04101c; --ido-navy-800:#071a2b;
+  --ido-amber:#46d9ec; --ido-amber-2:#8ff2ff; --ido-sky:#46d9ec;
+  --ido-ink:#d8f1f6; --ido-muted:#a9c9d9;
+  --ido-line:rgba(110,205,230,.32); --ido-bg:#04090f;
+  --ido-card:#081623; --ido-shadow:none; --ido-radius:10px;
+  background:#04090f;
+}
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) body{
+  background:radial-gradient(900px 480px at 85% -120px,rgba(70,217,236,.13),rgba(70,217,236,0) 60%),
+    repeating-linear-gradient(0deg,rgba(140,230,255,.022) 0 1px,transparent 1px 4px),
+    linear-gradient(180deg,#030a12,#04090f);
+  background-color:#04090f; color:#d8f1f6;
+}
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) header{
+  background:transparent; color:#d8f1f6; box-shadow:none; text-shadow:none;
+}
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) header p{
+  color:#a9c9d9; opacity:1;
+}
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) .sitebar,
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) .ido-sitebar{
+  background:#02070d; border-bottom:1px solid rgba(110,205,230,.32);
+}
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) .sitebar a,
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) .sitebar .sb-name{
+  color:#ffffff;
+}
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) .sitenav{
+  background:#0a1e30; border-bottom:1px solid rgba(110,205,230,.32);
+}
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) .sitenav a{
+  color:#a9c9d9;
+}
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) .sitenav a.cur{
+  color:#8ff2ff;
+}
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) .card,
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) .tool,
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) .tool-card,
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) .entry,
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) .plan,
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) .example,
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) .summary-box,
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) .formula{
+  background:#081623; color:#d8f1f6; border-color:rgba(110,205,230,.32);
+}
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) a{color:#ffcf4d}
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) .sitebar a,
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) .sitenav a{
+  color:#ffffff;
+}
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) .sitenav a{color:#a9c9d9}
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) .sitenav a.cur{color:#8ff2ff}
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) code,
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) pre{
+  background:#0a1e30; color:#d8f1f6;
+}
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) th{
+  background:#0d2a42; color:#d8f1f6;
+}
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) th,
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) td{
+  border-color:rgba(110,205,230,.32);
+}
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) input,
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) select,
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) textarea{
+  background-color:#0a1a29; color:#d8f1f6; border-color:rgba(110,205,230,.42);
+}
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) .src,
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) .status,
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) footer{
+  color:#a9c9d9;
+}
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) hr{
+  border-color:rgba(110,205,230,.32);
+}
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) .yd-at-bar{
+  background:#02070d; border-bottom:1px solid rgba(110,205,230,.32);
+}
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) .yd-at-btn{
+  background:transparent; color:#d8f1f6; border:1px solid rgba(110,205,230,.42);
+}
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) .yd-at-panel{
+  background:#081623; color:#d8f1f6; border:1px solid rgba(110,205,230,.42);
+}
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) .yd-at-item{color:#d8f1f6}
+html[data-yd-hud="shared"][data-theme="andy"]:not([data-yd-theme="shinto"]) .yd-at-corner{color:#8ff2ff}
+
 /* テーマ切替トグル（yorozu-theme.js が置く） */
 .yd-theme-btn{font:inherit;font-size:12.5px;font-weight:800;line-height:1.25;
   cursor:pointer}
@@ -152,3 +277,222 @@ html[data-yd-theme="shinto"]:not([data-theme="andy"]) .yd-at-close{background:#f
 .yd-theme-fixed{position:fixed;right:10px;
   bottom:calc(10px + env(safe-area-inset-bottom));z-index:99998;
   box-shadow:0 4px 16px rgba(38,35,31,.25)}
+/* JSが生成するDEF/HUD/RED三択スイッチ（切替が無かったページ用） */
+.ido-theme-switch.yd-shared-switch{position:relative;z-index:1;
+  display:inline-flex;gap:4px;padding:4px;flex:none;vertical-align:middle;
+  border:1px solid rgba(128,128,128,.55);border-radius:999px;
+  background:rgba(128,128,128,.16)}
+.ido-theme-switch.yd-shared-switch button{border:0;border-radius:999px;
+  padding:6px 13px;background:transparent;box-shadow:none;color:inherit;
+  font:inherit;font-size:12.5px;font-weight:800;line-height:1.25;cursor:pointer}
+.ido-theme-switch.yd-shared-switch button[aria-pressed="true"]{
+  background:linear-gradient(180deg,#ffc44d,#e8a020);color:#14273c}
+html[data-theme="andy"] .ido-theme-switch.yd-shared-switch button[aria-pressed="true"]{
+  background:linear-gradient(180deg,#8ff2ff,#46d9ec);color:#03222e;
+  box-shadow:0 0 16px rgba(70,217,236,.55)}
+html[data-yd-theme="shinto"] .ido-theme-switch.yd-shared-switch button[aria-pressed="true"]{
+  background:#2e2a24;color:#faf8f2;box-shadow:none}
+.ido-theme-switch.yd-shared-switch.yd-theme-fixed{background:#ffffff;
+  color:#26231f}
+html[data-theme="andy"] .ido-theme-switch.yd-shared-switch.yd-theme-fixed{
+  background:#081623;color:#d8f1f6}
+html[data-yd-theme="shinto"] .ido-theme-switch.yd-shared-switch.yd-theme-fixed{
+  background:#ffffff;color:#26231f}
+/* 置き場所の地色に合わせる（暗いサイトバー上では白文字） */
+.sitebar .ido-theme-switch.yd-shared-switch,
+.ido-sitebar .ido-theme-switch.yd-shared-switch{color:#ffffff}
+.sitenav .ido-theme-switch.yd-shared-switch{color:#26231f}
+html[data-theme="andy"] .ido-theme-switch.yd-shared-switch{color:#d8f1f6}
+html[data-yd-theme="shinto"] .ido-theme-switch.yd-shared-switch{color:#4a463e}
+/* フッターの規約リンクは薄くしない（コントラスト確保） */
+html .pp-link{opacity:1}
+/* 切替ボタンの文字色は置き場所の地色に合わせる（淡いバーで白文字にしない） */
+html .ido-theme-switch button{color:inherit}
+html[data-theme="andy"] .ido-theme-switch button[aria-pressed="true"]{color:#03222e}
+html[data-yd-theme="shinto"] .ido-theme-switch button{color:#6f6a60}
+html[data-yd-theme="shinto"] .ido-theme-switch button[aria-pressed="true"]{color:#faf8f2}
+/* 選択中セグメントは地が透明化するページがあるため文字色をアクセントにする */
+.seg button.on{color:var(--accent,#0b5cad)}
+
+/* DEF: 補助文字と濃い琥珀を一段濃く（4.47:1→5.36:1、3.01:1→4.90:1） */
+html:not([data-theme="andy"]):not([data-yd-theme="shinto"]):not([data-yd-darkdef]){
+  --amber-d:#966000; --mut:#5b6470;
+}
+html:not([data-theme="andy"]):not([data-yd-theme="shinto"]) input::placeholder,
+html:not([data-theme="andy"]):not([data-yd-theme="shinto"]) textarea::placeholder{
+  color:#5b6470; opacity:1;
+}
+html[data-yd-theme="shinto"] input::placeholder,
+html[data-yd-theme="shinto"] textarea::placeholder{color:#6f6a60; opacity:1}
+/* 琥珀地の小バッジは白文字でなく濃い文字に */
+html:not([data-yd-theme="shinto"]) .cal-badge{color:#231a00}
+html:not([data-yd-theme="shinto"]) span[style*="background:var(--amber)"]{
+  color:#231a00 !important;
+}
+html[data-theme="andy"] .cal-badge{color:#03222e}
+
+/* HUD: プレースホルダと学年バッジ、見出しの沈みを直す */
+html[data-theme="andy"] input::placeholder,
+html[data-theme="andy"] textarea::placeholder{color:#a9c9d9; opacity:1}
+html[data-theme="andy"] .badge-lv{
+  background:#0d2a42; color:#8ff2ff; border:1px solid rgba(110,205,230,.42);
+}
+html[data-yd-hud="shared"][data-theme="andy"] h1,
+html[data-yd-hud="shared"][data-theme="andy"] h2,
+html[data-yd-hud="shared"][data-theme="andy"] h3,
+html[data-yd-hud="shared"][data-theme="andy"] h4,
+html[data-yd-hud="shared"][data-theme="andy"] .cal-title{color:#d8f1f6}
+html[data-yd-hud="shared"][data-theme="andy"] table.cal td{
+  background:#081623; color:#d8f1f6;
+}
+html[data-yd-hud="shared"][data-theme="andy"] table.cal td.has{background:#0d2a42}
+html[data-yd-hud="shared"][data-theme="andy"] table.cal td.selected{background:#0d2a42}
+html[data-yd-hud="shared"][data-theme="andy"] .warn,
+html[data-yd-hud="shared"][data-theme="andy"] #dropZone{
+  background:#0a1e30; color:#d8f1f6;
+}
+html[data-yd-hud="shared"][data-theme="andy"] div[style*="background:#fffaf0"],
+html[data-yd-hud="shared"][data-theme="andy"] div[style*="background:#fdf3e0"],
+html[data-yd-hud="shared"][data-theme="andy"] div[style*="background:#fffdf6"]{
+  background:#0a1e30 !important; color:#d8f1f6;
+}
+html[data-yd-hud="shared"][data-theme="andy"] button:not([data-ido-theme]):not(.yd-theme-btn){
+  color:#d8f1f6;
+}
+
+/* RED: 暗い帯前提の文字・カードを生成りの地に合わせる */
+html[data-yd-theme="shinto"] header h1,
+html[data-yd-theme="shinto"] header small{color:#26231f}
+html[data-yd-theme="shinto"] .sb-tool{color:#4a463e}
+html[data-yd-theme="shinto"] .date{color:#6f6a60}
+html[data-yd-theme="shinto"] th{color:#26231f}
+html[data-yd-theme="shinto"] .badge{color:#ffffff}
+html[data-yd-theme="shinto"] .badge-genre{color:#9c2f1d}
+html[data-yd-theme="shinto"] .badge-lv{color:#faf8f2}
+html[data-yd-theme="shinto"] .badge-calc{color:#33582c}
+html[data-yd-theme="shinto"] .linkcard{background:#f3efe4; color:#26231f}
+html[data-yd-theme="shinto"] .linkcard .lc-t{color:#9c2f1d}
+html[data-yd-theme="shinto"] .linkcard .lc-d{color:#6f6a60}
+html[data-yd-theme="shinto"] .pricebox{background:#f3efe4}
+html[data-yd-theme="shinto"] .btn.sub,
+html[data-yd-theme="shinto"] button.btn.sub{color:#ffffff}
+
+/* 第2弾（代表ページ再検査の結果） */
+html .pp-link{opacity:1 !important}
+html:not([data-yd-theme="shinto"]) .sitebar .ido-theme-switch button,
+html:not([data-yd-theme="shinto"]) .ido-sitebar .ido-theme-switch button{color:#e8f0f8}
+html:not([data-yd-theme="shinto"]) .sitenav .ido-theme-switch button{color:#33404f}
+html:not([data-theme="andy"]):not([data-yd-theme="shinto"])
+  .ido-theme-switch button[aria-pressed="true"]{color:#14273c}
+html[data-theme="andy"] .badge.badge-lv{background:#0d2a42; color:#8ff2ff}
+html[data-theme="andy"] .seg button.on{color:#8ff2ff}
+html[data-yd-theme="shinto"] .seg button.on{color:#f3efe4}
+html[data-yd-theme="shinto"] .pricebox .val,
+html[data-yd-theme="shinto"] .pricebox .pv,
+html[data-yd-theme="shinto"] .pricebox .yen{color:#9c2f1d}
+html[data-yd-theme="shinto"] .pricebox .sub,
+html[data-yd-theme="shinto"] .pricebox .pl,
+html[data-yd-theme="shinto"] .pricebox .lab,
+html[data-yd-theme="shinto"] .pricebox .per{color:#6f6a60}
+html:not([data-theme="andy"]):not([data-yd-theme="shinto"])
+  div[style*="color:#888"]{color:#5b6470 !important}
+html[data-yd-theme="shinto"] div[style*="color:#888"]{color:#6f6a60 !important}
+html[data-theme="andy"] div[style*="color:#888"]{color:#a9c9d9 !important}
+
+/* 第3弾（関連ツール欄の地色・価格ボックス・日付など） */
+html[data-theme="andy"] .ido-theme-switch button[aria-pressed="true"]{color:#03222e}
+html[data-yd-theme="shinto"] .seg button.on{color:#9c2f1d}
+html:not([data-theme="andy"]):not([data-yd-theme="shinto"])
+  nav[aria-label="関連ツール"]{background:#ffffff; color:#1d2733}
+html[data-yd-theme="shinto"] nav[aria-label="関連ツール"]{
+  background:#f3efe4; color:#26231f;
+}
+html[data-theme="andy"] nav[aria-label="関連ツール"]{color:#d8f1f6}
+html[data-yd-theme="shinto"] .prod .pricebox .val,
+html[data-yd-theme="shinto"] .prod .pricebox .prow .pv,
+html[data-yd-theme="shinto"] .prod .pricebox .yen{color:#9c2f1d}
+html[data-yd-theme="shinto"] .prod .pricebox .lab,
+html[data-yd-theme="shinto"] .prod .pricebox .sub,
+html[data-yd-theme="shinto"] .prod .pricebox .prow .pl,
+html[data-yd-theme="shinto"] .prod .pricebox .val .per{color:#6f6a60}
+html[data-yd-theme="shinto"] .date{color:#6f6a60 !important}
+html[data-yd-theme="shinto"] .sitebar,
+html[data-yd-theme="shinto"] .ido-sitebar{color:#26231f}
+
+/* 第4弾（セグメント選択・アプリ化ボタン・関連欄の背景画像・見出し） */
+.seg button.on{background:var(--accent,#12283f); color:#ffffff}
+html[data-theme="andy"] .seg button.on{color:#03222e}
+html[data-yd-theme="shinto"] .seg button.on{color:#ffffff}
+html[data-theme="andy"] .yd-app-btn{background:#0a1e30; color:#d8f1f6}
+nav[aria-label="関連ツール"]{background-image:none}
+html[data-yd-hud="shared"][data-theme="andy"] h1,
+html[data-yd-hud="shared"][data-theme="andy"] h2,
+html[data-yd-hud="shared"][data-theme="andy"] h3,
+html[data-yd-hud="shared"][data-theme="andy"] h4{color:#d8f1f6 !important}
+
+/* 第5弾（全件再検査の残りクラスタ） */
+nav[aria-label="関連ツール"]{
+  background-image:none !important; box-shadow:none !important;
+}
+html:not([data-theme="andy"]):not([data-yd-theme="shinto"])
+  nav[aria-label="関連ツール"]{background-color:#ffffff !important; color:#1d2733}
+html[data-yd-theme="shinto"] nav[aria-label="関連ツール"]{
+  background-color:#f3efe4 !important; color:#26231f;
+}
+html[data-theme="andy"] nav[aria-label="関連ツール"]{
+  background-color:#081623 !important; color:#d8f1f6;
+}
+html[data-yd-hud="shared"][data-theme="andy"] div[style*="background:#fffaf0"],
+html[data-yd-hud="shared"][data-theme="andy"] div[style*="background:#fdf3e0"],
+html[data-yd-hud="shared"][data-theme="andy"] div[style*="background:#fffdf6"]{
+  color:#d8f1f6 !important;
+}
+html[data-theme="andy"] .seg button.on{background:#46d9ec; color:#03222e}
+html[data-theme="andy"] .sitenav a{color:#a9c9d9}
+html[data-theme="andy"] .sitenav a.cur{color:#8ff2ff}
+html[data-theme="andy"] .ido-theme-switch{background:rgba(10,30,48,.85)}
+html[data-yd-theme="shinto"] footer.ido-site-footer,
+html[data-yd-theme="shinto"] footer.ido-site-footer p,
+html[data-yd-theme="shinto"] footer.ido-site-footer span{color:#4a463e}
+html[data-yd-theme="shinto"] .ido-sitebar small{color:#6f6a60}
+html[data-yd-theme="shinto"] .ido-category-nav a{color:#4a463e}
+html[data-yd-theme="shinto"] a.is-current{color:#ffffff}
+html:not([data-theme="andy"]):not([data-yd-theme="shinto"]) .ido-site-footer,
+html:not([data-theme="andy"]):not([data-yd-theme="shinto"]) .ido-toolnav-label{
+  color:#4c5e70;
+}
+html:not([data-theme="andy"]):not([data-yd-theme="shinto"]) .seg button{
+  color:#4c5e70;
+}
+html:not([data-theme="andy"]):not([data-yd-theme="shinto"]) .seg button.on{
+  color:#ffffff;
+}
+html:not([data-theme="andy"]):not([data-yd-theme="shinto"]) .st,
+html:not([data-theme="andy"]):not([data-yd-theme="shinto"]) .mstat .val{
+  color:var(--amber-d);
+}
+html:not([data-theme="andy"]):not([data-yd-theme="shinto"]) .rank-num.top{
+  color:#231a00;
+}
+
+/* 第6弾 */
+html:not([data-theme="andy"]):not([data-yd-theme="shinto"])
+  .ido-site-footer .pp-link{color:#4c5e70}
+html[data-yd-theme="shinto"] .ido-site-footer .pp-link{color:#4a463e}
+html[data-yd-theme="shinto"] footer p[style*="color:#fff"]{
+  color:#4a463e !important;
+}
+html[data-yd-theme="shinto"] .ido-category-nav a.is-current{
+  background:#b93a26; color:#ffffff;
+}
+html[data-theme="andy"] .an-t{color:#d8f1f6}
+html[data-theme="andy"] textarea{background-color:#0a1a29; color:#d8f1f6}
+html[data-theme="andy"] button.chip[aria-pressed="true"]{color:#03222e !important}
+html:not([data-theme="andy"]):not([data-yd-theme="shinto"])
+  .pp-footer:not(footer .pp-footer) .pp-link{color:#4c5e70}
+html[data-yd-theme="shinto"] .ido-toolnav a[aria-current="page"]{
+  background:#b93a26; color:#ffffff;
+}
+html[data-theme="andy"] textarea[style*="background:#fff"]{
+  background:#0a1a29 !important;
+}
