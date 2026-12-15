@@ -48,7 +48,7 @@ html[data-theme="andy"] header h1,html[data-theme="andy"] header p{text-shadow:n
 .card h2 a{color:var(--ink);text-decoration:none}
 .card h2 a:hover{color:var(--navy2);text-decoration:underline}
 .card p{margin:0 0 14px;font-size:14px;color:var(--ink)}
-.tools{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.tools{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr));gap:10px}
 .tool{display:block;border:1px solid var(--line);border-radius:10px;padding:10px 12px;text-decoration:none;color:var(--ink);background:#fbfcfd}
 .tool:hover{border-color:var(--amber);background:#fff8ea}
 .tname{display:block;font-weight:700;font-size:14.5px;margin-bottom:2px}
@@ -758,8 +758,8 @@ body.searching section.card.folded .fold-body{display:block}
   </section>
 
   <section class="card">
-    <h2><a href="https://yorozu-dougubako.github.io/ai-connector-recipes/">AIコネクタレシピ集</a></h2>
-    <p>AIエージェントが各種サービスへ接続するためのレシピ集です。APIホスト・認証方式・手順・既知の壁を、サービスごとにまとめています。</p>
+    <h2><a href="https://yorozu-dougubako.github.io/ai-connector-recipes/">AIレシピ集（作り方）</a></h2>
+    <p>このサイト自体の作り方の記録です。アクセスカウンター、全ツール検索、関連リンクの自動生成など、実際に使っている仕組みの作り方をまとめています。</p>
     <div class="tools">
       <a class="tool" href="https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/build-own-counter.html" data-kw="AIレシピ：独自カウンターの作り方（Cloudflare Workerで表示なし計測） AI レシピ 作り方 独自カウンターの作り方（Cloudflare Workerで表示なし計測） Cloudflare Worker Durable Object sendBeacon アクセス解析 カウンター 匿名 AIレシピ"><span class="tname">AIレシピ：独自カウンターの作り方（Cloudflare Workerで表示なし計測）</span><span class="tdesc">静的サイトに来訪者へ見せない匿名計測を付ける。sendBeaconでパスだけ送り、Durable Objectにページ別・日別PVと日替わり匿名符号のUV概数を記録。IP・UAは保存せず、集計は認証必須。</span></a>
       <a class="tool" href="https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/build-all-tools-search.html" data-kw="AIレシピ：全ツール検索プルダウンの作り方 AI レシピ 作り方 全ツール検索プルダウンの作り方 全ツール検索 プルダウン 共通JS 遅延読み込み 正本JSON 冪等注入 AIレシピ"><span class="tname">AIレシピ：全ツール検索プルダウンの作り方</span><span class="tdesc">全サイト554件を正本JSONに集約し、全ページ共通JSの検索プルダウンを出す。ローダーとデータを分割し、ボタンに触れた時に遅延読み込みして初期表示を重くしない。</span></a>
@@ -783,7 +783,7 @@ body.searching section.card.folded .fold-body{display:block}
   </section>
 
 </div>
-<section class="card explain-box">
+<section class="card explain-box" style="max-width:832px;margin:0 auto 18px">
     <h2>このツールの解説</h2>
     <p>よろず道具箱は、移動・お金・占い・保険・歴史の個人ツールサイトと、数学・物理・化学・情報の学習コーナーへの総合入口です。上の検索欄にキーワードを入れると、全サイトのツールを横断して探せます。どのツールも無料・登録不要で、計算や占いはブラウザの中で完結します。</p>
     <p>移動シミュレーターは、電車・新幹線、高速道路、カーシェア、ガソリン代など、移動にかかるお金の試算集です。お金計算ツール集は、帳簿や請求書の作成、通信費・光熱費の比較、奨学金や引っ越しの試算を集めています。</p>
