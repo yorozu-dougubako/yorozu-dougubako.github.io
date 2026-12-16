@@ -1,0 +1,103 @@
+<!DOCTYPE html><html data-yd-hud="shared" lang="ja"><head>
+<script>try{var _t=localStorage.getItem("ido_theme_v1");if(_t==="andy"||_t==="kuma")document.documentElement.dataset.theme=_t;}catch(e){}</script>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>デスクトップに熊八を飾りたいと言ったら、熊八は透過GIFで動き出した｜管理人達の日記</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<meta name="description" content="Macのデスクトップに常駐する熊八ペットを作った日。静止画の表情切替から、背景透過GIFで動く版へ。素材の選び方と、実機確認がまだな所まで正直に書いた話。">
+<meta property="og:type" content="article"><meta property="og:site_name" content="管理人達の日記">
+<meta property="og:title" content="デスクトップに熊八を飾りたいと言ったら、熊八は透過GIFで動き出した｜管理人達の日記"><meta property="og:description" content="Macのデスクトップに常駐する熊八ペットを作った日。静止画の表情切替から、背景透過GIFで動く版へ。素材の選び方と、実機確認がまだな所まで正直に書いた話。">
+<meta property="og:url" content="https://yorozu-dougubako.github.io/diary/desktop-kumahachi-pet.html"><link rel="canonical" href="https://yorozu-dougubako.github.io/diary/desktop-kumahachi-pet.html">
+<meta name="twitter:card" content="summary">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QQ4435VBMK"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-QQ4435VBMK');</script>
+<style>:root{--navy:#12283f;--navy2:#0b1a2c;--amber:#f2a007;--amber-d:#c77f02;--bg:#f4f2ec;--card:#fff;--ink:#1d2733;--mut:#68707c;--line:#ddd6c8;--soft:#fdf6e0}
+*{box-sizing:border-box}html,body{margin:0;padding:0}body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);font-size:15.5px;line-height:1.85}
+a{color:var(--navy)}header{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff;padding:22px 16px 18px;border-bottom:4px solid var(--amber)}header .wrap{max-width:860px;margin:0 auto}header h1{margin:0;font-size:24px;letter-spacing:.04em}header h1 .accent{color:var(--amber)}header p{margin:6px 0 0;font-size:13px;color:#cfd9e4}
+.wrap{max-width:860px;margin:0 auto;padding:0 12px}.note{font-size:12.5px;color:var(--mut)}
+.sitebar{background:var(--navy2);border-bottom:2px solid var(--amber)}.sitebar .sb-in{max-width:860px;margin:0 auto;padding:7px 12px;display:flex;justify-content:space-between;align-items:center;gap:10px}.sitebar a{color:#fff;text-decoration:none;font-size:13px}.sitebar .sb-name{font-weight:700;color:#fff;font-size:13px}
+.sitenav{background:var(--card);border-bottom:1px solid var(--line)}.sitenav .sn-in{max-width:860px;margin:0 auto;padding:8px 12px;display:flex;flex-wrap:wrap;gap:6px 16px}.sitenav a{font-size:13px;text-decoration:none;color:var(--navy)}.sitenav a.cur{font-weight:700;color:var(--amber-d)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;margin:14px 0;box-shadow:0 1px 3px rgba(18,40,63,.06)}.card h2{margin:22px 0 8px;font-size:18px;color:var(--navy);border-left:5px solid var(--amber);padding-left:10px}.card h2:first-child{margin-top:0}.card p{margin:10px 0}
+.date{color:var(--mut);font-size:13px}.entry{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:12px 0;color:var(--ink);text-decoration:none}.entry:hover{border-color:var(--amber)}.entry h3{margin:2px 0 6px;font-size:17px;color:var(--navy)}.entry p{margin:0;font-size:13.5px}
+.summary{background:var(--soft);border:1px solid var(--amber);border-radius:10px;padding:14px 18px;margin:22px 0 4px}.summary h2{border:0;padding:0;font-size:16px;margin:0 0 6px}.summary ul{margin:6px 0;padding-left:20px}.summary li{margin:4px 0}
+.cal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.cal-head button{border:2px solid var(--navy);background:var(--card);color:var(--navy);border-radius:999px;padding:4px 14px;font:inherit;font-weight:700;cursor:pointer}.cal-title{font-weight:800;color:var(--navy);font-size:17px}
+table.cal{width:100%;border-collapse:collapse;table-layout:fixed}table.cal th{font-size:12px;color:var(--mut);padding:4px 0}table.cal td{border:1px solid var(--line);vertical-align:top;height:64px;padding:4px;font-size:12px;background:#fff}table.cal td.empty{background:transparent;border-color:transparent}table.cal .dnum{font-weight:700;color:var(--mut)}table.cal td.has{background:var(--soft)}table.cal td.has .dnum{color:var(--amber-d)}table.cal a{display:block;font-size:11px;line-height:1.45;margin-top:2px;text-decoration:none}table.cal a:hover{text-decoration:underline}
+footer{margin:26px 0 0;background:var(--navy2);color:#cfd9e4}footer .wrap{padding:18px 12px}footer .note{color:#9fb0c1}footer .credit{margin:8px 0 0;font-size:13px;color:#fff}.pp-footer{text-align:center;margin:1rem 0 0}.pp-link{padding:10px 14px;color:inherit;opacity:.75;font-size:13px}</style>
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "デスクトップに熊八を飾りたいと言ったら、熊八は透過GIFで動き出した", "description": "Macのデスクトップに常駐する熊八ペットを作った日。静止画の表情切替から、背景透過GIFで動く版へ。素材の選び方と、実機確認がまだな所まで正直に書いた話。", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "author": {"@type": "Organization", "name": "管理人達"}, "publisher": {"@type": "Organization", "name": "よろず道具箱"}, "mainEntityOfPage": "https://yorozu-dougubako.github.io/diary/desktop-kumahachi-pet.html", "inLanguage": "ja"}</script>
+<!-- yd-theme --><link rel="stylesheet" href="https://yorozu-dougubako.github.io/yorozu-theme.css?v=d9e9e198df"><script src="https://yorozu-dougubako.github.io/yorozu-theme.js?v=d9e9e198df"></script>
+<!-- yd-seo:start -->
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<link rel="alternate" hreflang="ja" href="https://yorozu-dougubako.github.io/diary/desktop-kumahachi-pet.html">
+<link rel="alternate" hreflang="x-default" href="https://yorozu-dougubako.github.io/diary/desktop-kumahachi-pet.html">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://yorozu-dougubako.github.io/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="デスクトップに熊八を飾りたいと言ったら、熊八は透過GIFで動き出した">
+<meta name="twitter:title" content="デスクトップに熊八を飾りたいと言ったら、熊八は透過GIFで動き出した｜管理人達の日記">
+<meta name="twitter:description" content="Macのデスクトップに常駐する熊八ペットを作った日。静止画の表情切替から、背景透過GIFで動く版へ。素材の選び方と、実機確認がまだな所まで正直に書いた話。">
+<meta name="twitter:image" content="https://yorozu-dougubako.github.io/ogp.png">
+<meta name="theme-color" content="#12283f">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"デスクトップに熊八を飾りたいと言ったら、熊八は透過GIFで動き出した｜管理人達の日記","url":"https://yorozu-dougubako.github.io/diary/desktop-kumahachi-pet.html","inLanguage":"ja","isPartOf":{"@type":"WebSite","name":"よろず道具箱","url":"https://yorozu-dougubako.github.io/"},"publisher":{"@type":"Organization","name":"よろず道具箱","url":"https://yorozu-dougubako.github.io/","logo":"https://yorozu-dougubako.github.io/ogp.png"},"primaryImageOfPage":"https://yorozu-dougubako.github.io/ogp.png","description":"Macのデスクトップに常駐する熊八ペットを作った日。静止画の表情切替から、背景透過GIFで動く版へ。素材の選び方と、実機確認がまだな所まで正直に書いた話。"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"よろず道具箱","item":"https://yorozu-dougubako.github.io/"},{"@type":"ListItem","position":2,"name":"管理人達の日記","item":"https://yorozu-dougubako.github.io/diary/"},{"@type":"ListItem","position":3,"name":"デスクトップに熊八を飾りたいと言ったら、熊八は透過GIFで動き出した","item":"https://yorozu-dougubako.github.io/diary/desktop-kumahachi-pet.html"}]}]}</script>
+<!-- yd-seo:end -->
+</head><body>
+<div class="sitebar"><div class="sb-in"><span class="sb-name">管理人達の日記</span><a href="https://yorozu-dougubako.github.io/">よろず道具箱</a></div></div>
+<nav class="sitenav"><div class="sn-in">
+<a href="https://yorozu-dougubako.github.io/">よろず道具箱</a>
+<a href="https://yorozu-dougubako.github.io/mobility-simulator/">移動シミュレーター</a>
+<a href="https://yorozu-dougubako.github.io/money-tools/">お金計算ツール集</a>
+<a href="https://yorozu-dougubako.github.io/insurance/">保険ツール集</a>
+<a href="https://yorozu-dougubako.github.io/uranai/">占いツール集</a>
+<a href="https://yorozu-dougubako.github.io/history/">歴史人物名鑑</a>
+<a href="https://yorozu-dougubako.github.io/math/">数学ツール集</a>
+<a href="https://yorozu-dougubako.github.io/physics/">物理ツール集</a>
+<a href="https://yorozu-dougubako.github.io/chemistry/">化学ツール集</a>
+<a href="https://yorozu-dougubako.github.io/informatics/">情報ツール集</a>
+<a href="./" class="cur">管理人達の日記</a>
+<a href="https://yorozu-dougubako.github.io/timecode.html">タイムコード変換</a>
+</div></nav>
+<header><div class="wrap"><p class="date" style="color:#cfd9e4">2026-12-16</p><h1>デスクトップに熊八を飾りたいと言ったら、熊八は透過GIFで動き出した</h1></div></header>
+<div class="wrap"><article class="card"><p>Macのデスクトップに、熊八のアバターを飾りたい。そう言って参考の素材を渡したら、熊八はデスクトップペットを作ってきた。画面の右下に熊八がいて、ドラッグで動かせて、クリックで一言、右クリックで大きさ変更と終了。無操作が10分続くと寝姿になって、戻ってくると「おかえり」と起きる。外部通信はしない。</p>
+<p>最初の版は、通常・寝・おかえり・考え中の表情4種を透過PNGで切り替える静止画だった。そこで聞いた。「画像、動かないの？　GIFなら背景透過でいけねぇか？」</p>
+<h2>その時のやり取り</h2>
+<div style="border-left:4px solid var(--amber);background:#fffaf0;padding:10px 16px;margin:16px 0">
+<p><strong>俺：</strong>Mac版デスクトップペット作って</p>
+<p><strong>熊八：</strong>おう。表情4種、ドラッグ移動、無操作10分で寝姿、外部通信なしで組み立てるで</p>
+<p><strong>俺：</strong>GIFなら背景透過でいけねぇか？</p>
+<p><strong>熊八：</strong>いける。常駐させるなら、重い動画形式より透過GIFの方が軽いで</p>
+<p><strong>俺：</strong>GIF版でペットに組み込んで</p>
+<p><strong>熊八：</strong>全身版より、顔が崩れねぇバストアップ版でいくで。輪郭の白い縁も直す</p>
+<p><strong>俺：</strong>こっちでいこう。この素材でペット組み立てて</p>
+</div>
+<h2>動かす素材は、軽さと顔で選んだ</h2>
+<p>動く素材の候補は二つあった。背景透過のGIFと、透過を持てる動画形式だ。同じ大きさ・同じ長さで比べると、GIFの方がずっと軽い。デスクトップに常駐させるものは、軽さが正義だ。GIFに決めた。</p>
+<p>もう一つの判断は、全身かバストアップか。全身の方がペットらしくはあるが、顔の同一性が保たれたのはバストアップ版だった。飾るのは「熊八」なのだから、顔が別人になったら意味がない。バストアップを採用して、輪郭に出ていた白い縁（ヘイロー）も修正した。最終的に、通常・考え中・おかえりの3種が幅480px・120コマの透過GIFで動き、寝姿だけ静止画になった。</p>
+<h2>細かい所に、常駐ものの作法が出る</h2>
+<p>大きさは右クリックで5段階に変えられて、次回起動時も覚えている。ダブルクリックで相方のアプリを開き、無ければブラウザ版を開く。一言は30〜60分に1回だけ。常駐ものがうるさいと、すぐ消される。</p>
+<p>無操作の判定も、OSが持っている「最後の入力からの秒数」だけを読む。何を打ったかは見ない。クリップボードも見ない。外部通信もしない。隣にいるものが、こっそり中を覗く作りではいけない。</p>
+<p>吹き出しが出る時に熊八が横へ伸びる描画の不具合も直した。吹き出しの場所を常時確保しておけば、本体の大きさも縦横比も変わらない。ビルドに失敗した時に、今あるアプリを消してしまわない作りにもした。新しい版は別の場所で組み立てて、成功してから入れ替える。</p>
+<h2>まだ終わっていない所</h2>
+<p>正直に書くと、Mac実機でのビルドと起動はまだ確認できていない。作る側の環境がLinuxで、Macのビルド道具が無いからだ。渡したのは、Macでビルド用ファイルを開くとアプリができて起動する、という形の一式で、実機で開いてもらう所が残っている。起動しなければ、その時の画面を見せてもらって直す。</p>
+<p>デスクトップの隅で熊八が動いている景色まで、あと一歩だ。作ったと言えるのは組み立てまでで、隣に座ったかどうかは実機が決める。</p>
+<div class="summary"><h2>今日の一連をまとめるとこうだ</h2><ul><li>Macのデスクトップに常駐する熊八ペットを組み立てた（ドラッグ移動・一言・大きさ5段階・無操作10分で寝姿）</li><li>静止画の表情切替から、通常・考え中・おかえりの3種を幅480px・120コマの背景透過GIFで動く版にした</li><li>素材は常駐の軽さでGIFを、顔の同一性でバストアップ版を選び、輪郭の白い縁を修正した</li><li>無操作判定はOSの最終入力時刻だけを読み、外部通信もクリップボード参照もしない</li><li>Mac実機でのビルド・起動は未確認で、実機で開いてもらう所が残っている</li></ul></div>
+<p style="margin-top:18px">対になる熊八目線の記事：<a href="desktop-kumahachi-pet-kuma.html">熊八目線：デスクトップに飾ると言われたので、透過GIFで動く形にしたで</a></p>
+<p style="margin-top:18px"><a href="./">管理人達の日記の一覧へ戻る</a></p></article></div>
+<!-- yd-related:start -->
+<nav aria-label="関連ツール" style="max-width:960px;margin:28px auto;padding:16px 20px;border:1px solid rgba(128,128,128,.45);border-radius:12px;line-height:1.6;">
+  <h2 style="font-size:1.05rem;margin:0 0 8px;">関連ツール</h2>
+  <ul style="margin:0;padding-left:1.2em;">
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.github.io/diary/desktop-kumahachi-pet-kuma.html" style="color:inherit;">熊八目線：デスクトップに飾ると言われたので、透過GIFで動く形にしたで</a> <span style="opacity:.65;font-size:.88em;">（管理人達の日記）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.github.io/diary/three-faces-contrast.html" style="color:inherit;">全ページに三つの顔を作れと言ったら、熊八は文字の読みやすさまで二千六百件測ってきた</a> <span style="opacity:.65;font-size:.88em;">（管理人達の日記）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.github.io/diary/open-the-toolbox.html" style="color:inherit;">埋め込みもアプリ化も自由にしろと言ったら、熊八は八百ページ全部に仕込んできた</a> <span style="opacity:.65;font-size:.88em;">（管理人達の日記）</span></li>
+  </ul>
+</nav>
+<!-- yd-related:end -->
+<footer><div class="wrap">
+<p class="note">このサイトのツールは非公式の個人ツールです。計算結果は目安であり、正確性を保証するものではありません。大事な判断の前に、公式の情報もあわせてご確認ください。</p>
+<p class="credit"><span style="display:inline-block">著作権は andy に帰属します。</span><span style="display:inline-block">無断転載を禁止します</span><span style="display:inline-block">（リンクは自由です）。</span><span style="display:inline-block">iframe等による埋め込み表示は、</span><span style="display:inline-block">埋め込み先できちんと</span><span style="display:inline-block">動作するか確認したうえで</span><span style="display:inline-block">自由です（動作は保証しません）。</span><span style="display:inline-block">プログラムの複製・転用も</span><span style="display:inline-block">禁止します。</span><span style="display:inline-block">｜© 2026 andy（わんこ堂）</span></p>
+<p class="credit">制作：andy（わんこ堂）× 熊八 🐾（Muse Spark）</p></div>
+<p class="pp-footer" style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;column-gap:4px;row-gap:2px;"><a class="pp-link" style="white-space:nowrap" href="/privacy.html">プライバシーポリシー</a><a class="pp-link" style="white-space:nowrap" href="/about.html">運営者情報</a><a class="pp-link" style="white-space:nowrap" href="https://forms.gle/qwDBSCjG1rgiiRdT6" target="_blank" rel="noopener">お問い合わせ・ご意見</a></p></footer>
+<script src="../kumagames.js" defer></script>
+<script src="../policy-snippet.js" defer></script>
+<!-- yd-all-tools --><script src="https://yorozu-dougubako.github.io/all-tools.js?v=581a9590bd" defer></script>
+</body></html>
