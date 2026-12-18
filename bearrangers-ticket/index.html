@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="apple-mobile-web-app-title" content="チケットもぎり">
-<meta name="mogiri-entrance-version" content="26">
+<meta name="mogiri-entrance-version" content="27">
 <title>BEARrangers チケットもぎり</title>
 <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
 <link rel="shortcut icon" type="image/png" href="favicon.png">
@@ -24,7 +24,7 @@
   #cam.open { display: block; }
   #camVideo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; background: #000; }
   /* ガイド枠はチケットのシリアル枠（実測 約2.44:1）に合わせる */
-  #camGuide { position: absolute; left: 50%; width: 88%; max-width: 620px; top: 33%;
+  #camGuide { position: absolute; left: 50%; width: 88%; max-width: 620px; top: 25%;
     transform: translate(-50%, -50%);
     box-sizing: border-box; aspect-ratio: 600/246; border: 1.5px dashed rgba(255,255,255,.9);
     box-shadow: 0 0 0 9999px rgba(0,0,0,.55); pointer-events: none; }
@@ -43,7 +43,7 @@
   #camGuide .br { right: -3px; bottom: -3px; border-left: 0; border-top: 0; }
   #camGuide.scanning { border-color: #7dff9a; animation: camPulse 1s ease-in-out infinite; }
   @keyframes camPulse { 0%,100% { border-color: rgba(125,255,154,.45); } 50% { border-color: rgba(125,255,154,1); } }
-  #camLabel { position: absolute; left: 0; right: 0; top: calc(33% - min(150px, 18vw + 34px)); text-align: center;
+  #camLabel { position: absolute; left: 0; right: 0; top: calc(25% - min(150px, 18vw + 34px)); text-align: center;
     font-size: 17px; font-weight: 700; letter-spacing: .14em; text-shadow: 0 1px 8px #000; pointer-events: none; }
   #camStatus { position: absolute; left: 16px; right: 16px; bottom: 170px; text-align: center;
     font-size: 15px; text-shadow: 0 1px 8px #000; white-space: pre-wrap; }
@@ -68,7 +68,7 @@
 </style>
 </head>
 <body>
-<iframe id="app" src="https://script.google.com/a/~/macros/s/AKfycbzIe8s1coeAvwuh9XgHIX9d4uBWs0GFcp-CIXvipikHW0SZxLz6NM7hE9c-uk9mDvZD5g/exec?v=26"
+<iframe id="app" src="https://script.google.com/a/~/macros/s/AKfycbzIe8s1coeAvwuh9XgHIX9d4uBWs0GFcp-CIXvipikHW0SZxLz6NM7hE9c-uk9mDvZD5g/exec?v=27"
         title="BEARrangers チケットもぎり"
         allow="camera; clipboard-write"
         allowfullscreen></iframe>
