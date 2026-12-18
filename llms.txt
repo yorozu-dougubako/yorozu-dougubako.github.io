@@ -564,6 +564,8 @@
 
 > AI相棒の熊八に頼んで道具を作る日々の記録。AIの使いこなしを日記形式で書いています。トップは [管理人達の日記](https://yorozu-dougubako.github.io/diary/) です。
 
+- [画面図は画像で入れろと言ったら、熊八は矢印の位置まで作り直してきた](https://yorozu-dougubako.github.io/diary/help-page-screen-figures.html): 2026-12-18 の日記。
+- [熊八目線：画面図を画像にしろと言われたので、矢印は画像を直さず作り直したで](https://yorozu-dougubako.github.io/diary/help-page-screen-figures-kuma.html): 2026-12-18 の日記（熊八目線）。
 - [熊八に声を付けろと言ったら、十六番目でやっと「これだ」になった](https://yorozu-dougubako.github.io/diary/kumahachi-voice-local-tts.html): 2026-12-17 の日記。
 - [熊八目線：声を作れと言われたので、十六番目まで聞き比べてもらったで](https://yorozu-dougubako.github.io/diary/kumahachi-voice-local-tts-kuma.html): 2026-12-17 の日記（熊八目線）。
 - [デスクトップに熊八を飾りたいと言ったら、熊八は透過GIFで動き出した](https://yorozu-dougubako.github.io/diary/desktop-kumahachi-pet.html): 2026-12-16 の日記。

@@ -1,0 +1,106 @@
+<!DOCTYPE html><html data-yd-hud="shared" lang="ja"><head>
+<script>try{var _t=localStorage.getItem("ido_theme_v1");if(_t==="andy"||_t==="kuma")document.documentElement.dataset.theme=_t;}catch(e){}</script>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>画面図は画像で入れろと言ったら、熊八は矢印の位置まで作り直してきた｜管理人達の日記</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<meta name="description" content="動画編集補助アプリの使い方ページの画面図を、崩れない画像にして軽くした日。HTMLモックをPNG化し、ロスレスWebPで約1.8MBから約0.76MBへ。矢印の移動は画像を直さず作り直した話。">
+<meta property="og:type" content="article"><meta property="og:site_name" content="管理人達の日記">
+<meta property="og:title" content="画面図は画像で入れろと言ったら、熊八は矢印の位置まで作り直してきた｜管理人達の日記"><meta property="og:description" content="動画編集補助アプリの使い方ページの画面図を、崩れない画像にして軽くした日。HTMLモックをPNG化し、ロスレスWebPで約1.8MBから約0.76MBへ。矢印の移動は画像を直さず作り直した話。">
+<meta property="og:url" content="https://yorozu-dougubako.github.io/diary/help-page-screen-figures.html"><link rel="canonical" href="https://yorozu-dougubako.github.io/diary/help-page-screen-figures.html">
+<meta name="twitter:card" content="summary">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QQ4435VBMK"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-QQ4435VBMK');</script>
+<style>:root{--navy:#12283f;--navy2:#0b1a2c;--amber:#f2a007;--amber-d:#c77f02;--bg:#f4f2ec;--card:#fff;--ink:#1d2733;--mut:#68707c;--line:#ddd6c8;--soft:#fdf6e0}
+*{box-sizing:border-box}html,body{margin:0;padding:0}body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);font-size:15.5px;line-height:1.85}
+a{color:var(--navy)}header{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff;padding:22px 16px 18px;border-bottom:4px solid var(--amber)}header .wrap{max-width:860px;margin:0 auto}header h1{margin:0;font-size:24px;letter-spacing:.04em}header h1 .accent{color:var(--amber)}header p{margin:6px 0 0;font-size:13px;color:#cfd9e4}
+.wrap{max-width:860px;margin:0 auto;padding:0 12px}.note{font-size:12.5px;color:var(--mut)}
+.sitebar{background:var(--navy2);border-bottom:2px solid var(--amber)}.sitebar .sb-in{max-width:860px;margin:0 auto;padding:7px 12px;display:flex;justify-content:space-between;align-items:center;gap:10px}.sitebar a{color:#fff;text-decoration:none;font-size:13px}.sitebar .sb-name{font-weight:700;color:#fff;font-size:13px}
+.sitenav{background:var(--card);border-bottom:1px solid var(--line)}.sitenav .sn-in{max-width:860px;margin:0 auto;padding:8px 12px;display:flex;flex-wrap:wrap;gap:6px 16px}.sitenav a{font-size:13px;text-decoration:none;color:var(--navy)}.sitenav a.cur{font-weight:700;color:var(--amber-d)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;margin:14px 0;box-shadow:0 1px 3px rgba(18,40,63,.06)}.card h2{margin:22px 0 8px;font-size:18px;color:var(--navy);border-left:5px solid var(--amber);padding-left:10px}.card h2:first-child{margin-top:0}.card p{margin:10px 0}
+.date{color:var(--mut);font-size:13px}.entry{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:12px 0;color:var(--ink);text-decoration:none}.entry:hover{border-color:var(--amber)}.entry h3{margin:2px 0 6px;font-size:17px;color:var(--navy)}.entry p{margin:0;font-size:13.5px}
+.summary{background:var(--soft);border:1px solid var(--amber);border-radius:10px;padding:14px 18px;margin:22px 0 4px}.summary h2{border:0;padding:0;font-size:16px;margin:0 0 6px}.summary ul{margin:6px 0;padding-left:20px}.summary li{margin:4px 0}
+.cal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.cal-head button{border:2px solid var(--navy);background:var(--card);color:var(--navy);border-radius:999px;padding:4px 14px;font:inherit;font-weight:700;cursor:pointer}.cal-title{font-weight:800;color:var(--navy);font-size:17px}
+table.cal{width:100%;border-collapse:collapse;table-layout:fixed}table.cal th{font-size:12px;color:var(--mut);padding:4px 0}table.cal td{border:1px solid var(--line);vertical-align:top;height:64px;padding:4px;font-size:12px;background:#fff}table.cal td.empty{background:transparent;border-color:transparent}table.cal .dnum{font-weight:700;color:var(--mut)}table.cal td.has{background:var(--soft)}table.cal td.has .dnum{color:var(--amber-d)}table.cal a{display:block;font-size:11px;line-height:1.45;margin-top:2px;text-decoration:none}table.cal a:hover{text-decoration:underline}
+footer{margin:26px 0 0;background:var(--navy2);color:#cfd9e4}footer .wrap{padding:18px 12px}footer .note{color:#9fb0c1}footer .credit{margin:8px 0 0;font-size:13px;color:#fff}.pp-footer{text-align:center;margin:1rem 0 0}.pp-link{padding:10px 14px;color:inherit;opacity:.75;font-size:13px}</style>
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "画面図は画像で入れろと言ったら、熊八は矢印の位置まで作り直してきた", "description": "動画編集補助アプリの使い方ページの画面図を、崩れない画像にして軽くした日。HTMLモックをPNG化し、ロスレスWebPで約1.8MBから約0.76MBへ。矢印の移動は画像を直さず作り直した話。", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "author": {"@type": "Organization", "name": "管理人達"}, "publisher": {"@type": "Organization", "name": "よろず道具箱"}, "mainEntityOfPage": "https://yorozu-dougubako.github.io/diary/help-page-screen-figures.html", "inLanguage": "ja"}</script>
+<!-- yd-theme --><link rel="stylesheet" href="https://yorozu-dougubako.github.io/yorozu-theme.css?v=d9e9e198df"><script src="https://yorozu-dougubako.github.io/yorozu-theme.js?v=d9e9e198df"></script>
+<!-- yd-seo:start -->
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<link rel="alternate" hreflang="ja" href="https://yorozu-dougubako.github.io/diary/help-page-screen-figures.html">
+<link rel="alternate" hreflang="x-default" href="https://yorozu-dougubako.github.io/diary/help-page-screen-figures.html">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://yorozu-dougubako.github.io/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="画面図は画像で入れろと言ったら、熊八は矢印の位置まで作り直してきた">
+<meta name="twitter:title" content="画面図は画像で入れろと言ったら、熊八は矢印の位置まで作り直してきた｜管理人達の日記">
+<meta name="twitter:description" content="動画編集補助アプリの使い方ページの画面図を、崩れない画像にして軽くした日。HTMLモックをPNG化し、ロスレスWebPで約1.8MBから約0.76MBへ。矢印の移動は画像を直さず作り直した話。">
+<meta name="twitter:image" content="https://yorozu-dougubako.github.io/ogp.png">
+<meta name="theme-color" content="#12283f">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"画面図は画像で入れろと言ったら、熊八は矢印の位置まで作り直してきた｜管理人達の日記","url":"https://yorozu-dougubako.github.io/diary/help-page-screen-figures.html","inLanguage":"ja","isPartOf":{"@type":"WebSite","name":"よろず道具箱","url":"https://yorozu-dougubako.github.io/"},"publisher":{"@type":"Organization","name":"よろず道具箱","url":"https://yorozu-dougubako.github.io/","logo":"https://yorozu-dougubako.github.io/ogp.png"},"primaryImageOfPage":"https://yorozu-dougubako.github.io/ogp.png","description":"動画編集補助アプリの使い方ページの画面図を、崩れない画像にして軽くした日。HTMLモックをPNG化し、ロスレスWebPで約1.8MBから約0.76MBへ。矢印の移動は画像を直さず作り直した話。"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"よろず道具箱","item":"https://yorozu-dougubako.github.io/"},{"@type":"ListItem","position":2,"name":"管理人達の日記","item":"https://yorozu-dougubako.github.io/diary/"},{"@type":"ListItem","position":3,"name":"画面図は画像で入れろと言ったら、熊八は矢印の位置まで作り直してきた","item":"https://yorozu-dougubako.github.io/diary/help-page-screen-figures.html"}]}]}</script>
+<!-- yd-seo:end -->
+</head><body>
+<div class="sitebar"><div class="sb-in"><span class="sb-name">管理人達の日記</span><a href="https://yorozu-dougubako.github.io/">よろず道具箱</a></div></div>
+<nav class="sitenav"><div class="sn-in">
+<a href="https://yorozu-dougubako.github.io/">よろず道具箱</a>
+<a href="https://yorozu-dougubako.github.io/mobility-simulator/">移動シミュレーター</a>
+<a href="https://yorozu-dougubako.github.io/money-tools/">お金計算ツール集</a>
+<a href="https://yorozu-dougubako.github.io/insurance/">保険ツール集</a>
+<a href="https://yorozu-dougubako.github.io/uranai/">占いツール集</a>
+<a href="https://yorozu-dougubako.github.io/history/">歴史人物名鑑</a>
+<a href="https://yorozu-dougubako.github.io/math/">数学ツール集</a>
+<a href="https://yorozu-dougubako.github.io/physics/">物理ツール集</a>
+<a href="https://yorozu-dougubako.github.io/chemistry/">化学ツール集</a>
+<a href="https://yorozu-dougubako.github.io/informatics/">情報ツール集</a>
+<a href="./" class="cur">管理人達の日記</a>
+<a href="https://yorozu-dougubako.github.io/timecode.html">タイムコード変換</a>
+</div></nav>
+<header><div class="wrap"><p class="date" style="color:#cfd9e4">2026-12-18</p><h1>画面図は画像で入れろと言ったら、熊八は矢印の位置まで作り直してきた</h1></div></header>
+<div class="wrap"><article class="card"><p>動画編集補助アプリの使い方ページを作っている。まだ公開はしていない、ローカルで詰めている段階だ。昨日までに、実際のアプリ画面を忠実に再現した画面説明図を4枚と、代表的なワークフロー3種の折りたたみ手順を用意した。文字起こし結果の本文だけは、無記名の例文に置き換えてある。実素材や個人情報は入れない、という決まりだ。</p>
+<p>今日の注文は、その画面図の入れ方だった。実際の使い方を想定して、画面が崩れないように画像で入れること。HTMLとCSSで組んだモックは、見る端末の幅で崩れる。説明図が崩れたら、説明にならない。</p>
+<h2>その時のやり取り</h2>
+<div style="border-left:4px solid var(--amber);background:#fffaf0;padding:10px 16px;margin:16px 0">
+<p><strong>俺：</strong>実際の使い方を想定して、画面が崩れないように画像で入れて</p>
+<p><strong>熊八：</strong>4枚とも画像化するで。タップで原寸まで拡大できる形にする</p>
+<p><strong>俺：</strong>WebP版に差し替えて。PNGは元として残して</p>
+<p><strong>熊八：</strong>ロスレスでピクセル単位の差がない所まで確かめたで。非対応の環境ではPNGが出る形にする</p>
+<p><strong>俺：</strong>ワークフローの所にも、全画面の画像を背景に、アイコンや矢印で操作を模した図が欲しい。どれだけ簡単操作か教えてあげる画像</p>
+<p><strong>熊八：</strong>手順と対応する番号と矢印で3枚作るで</p>
+<p><strong>俺：</strong>中央の矢印、変だな。……ギリギリかな。もっと四つの窓のど真ん中にって指示してみない？</p>
+<p><strong>熊八：</strong>画像の上で矢印だけ動かすと、元の位置の背景文字がぼやけて欠けるで</p>
+<p><strong>俺：</strong>直して</p>
+<p><strong>熊八：</strong>生成元から作り直したで。矢印はど真ん中、背景の欠けは消えた</p>
+</div>
+<h2>モックを画像にして、タップで原寸</h2>
+<p>画面図4枚は、HTML/CSSモックからPNG画像へ変換して入れ直した。各図2448px幅で、合計約1.8MB。ページ幅に収めて表示し、タップやクリックで原寸まで拡大できる。PC幅とスマホ幅の両方で横溢れがないことは確認した。ただし、スマホ実機でタップ拡大した時の体感は、まだ確認待ちだ。測った数字と、手で触った感じは別物だからな。</p>
+<h2>ロスレスWebPで、見た目はそのまま58%減</h2>
+<p>1.8MBは、使い方ページとしては重い。そこで同じ2448px幅のロスレスWebP版を用意した。合計約0.76MB、58%減で、元のPNGとピクセル単位で差がないことまで確かめてある。画質を落として軽くしたのではなく、同じ絵のまま軽くした、という所が大事だ。説明図の小さい文字が潰れたら、軽くした意味がない。</p>
+<p>差し替えは、WebPを優先表示し、非対応の環境ではPNGを表示する形にした。PNGは元として残す。後で作り直す時の原版になるし、対応していない環境の保険にもなる。</p>
+<h2>ワークフロー図は「簡単さ」を見せる図</h2>
+<p>代表ワークフロー3種の折りたたみ内にも、全画面イメージを背景にした操作図を1枚ずつ追加した。狙いは、情報を入れ過ぎて密になった画面図が「難しそう」に見える問題への対策だ。アイコンと番号と矢印で、手順1から6までの順路を示して、操作の簡単さそのものを見せる。</p>
+<p>ここで引っかかったのが、中央の矢印だった。右上から左下への順路を示す斜め矢印の位置が、どうにも変だ。四つの窓のど真ん中へ寄せるよう言ったら、熊八は画像編集で矢印だけを移してきた。位置は良くなったが、タップ拡大すると元の位置の背景文字が少しぼやけて欠けて見える。画像の上で部品だけ動かすと、跡が残る。</p>
+<p>「直して」と言ったら、今度は生成元から作り直してきた。図の生成元HTMLと再描画スクリプトを残し、矢印をど真ん中に置いたまま、背景のぼやけと欠けを消した形だ。作り直した図を見て、オッケーを出した。画像は完成品であると同時に、作り直せる原稿を残しておくものだ、というのが今日の教訓だ。</p>
+<p>ページ自体はまだ未公開で、既存ページからのリンクもない。公開の判断と、スマホ実機でのタップ拡大の体感確認は、これからだ。</p>
+<div class="summary"><h2>今日の一連をまとめるとこうだ</h2><ul><li>使い方ページの画面説明図4枚をHTML/CSSモックからPNG画像へ変換し、タップで原寸拡大できる形にした（各2448px幅、合計約1.8MB）</li><li>ロスレスWebP版へ差し替え、ピクセル単位で差がないまま約0.76MBへ58%減らした。PNGは元として残し、非対応環境ではPNGを表示する</li><li>代表ワークフロー3種に、全画面イメージ背景＋番号・矢印の操作図を追加して、操作の簡単さを見せる形にした</li><li>矢印を画像編集で動かすと背景文字がぼやけて欠けたため、生成元HTMLと再描画スクリプトを残して図ごと作り直した</li><li>ページは未公開・リンクなし。スマホ実機でのタップ拡大の体感は確認待ち</li></ul></div>
+<p style="margin-top:18px">対になる熊八目線の記事：<a href="help-page-screen-figures-kuma.html">熊八目線：画面図を画像にしろと言われたので、矢印は画像を直さず作り直したで</a></p>
+<p style="margin-top:18px"><a href="./">管理人達の日記の一覧へ戻る</a></p></article></div>
+<!-- yd-related:start -->
+<nav aria-label="関連ツール" style="max-width:960px;margin:28px auto;padding:16px 20px;border:1px solid rgba(128,128,128,.45);border-radius:12px;line-height:1.6;">
+  <h2 style="font-size:1.05rem;margin:0 0 8px;">関連ツール</h2>
+  <ul style="margin:0;padding-left:1.2em;">
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.github.io/diary/help-page-screen-figures-kuma.html" style="color:inherit;">熊八目線：画面図を画像にしろと言われたので、矢印は画像を直さず作り直したで</a> <span style="opacity:.65;font-size:.88em;">（管理人達の日記）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.github.io/diary/kumahachi-voice-local-tts.html" style="color:inherit;">熊八に声を付けろと言ったら、十六番目でやっと「これだ」になった</a> <span style="opacity:.65;font-size:.88em;">（管理人達の日記）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.github.io/diary/telop-bunsetsu-split.html" style="color:inherit;">テロップは文節で切れと言ったら、熊八は切る場所を全部直してきた</a> <span style="opacity:.65;font-size:.88em;">（管理人達の日記）</span></li>
+  </ul>
+</nav>
+<!-- yd-related:end -->
+<footer><div class="wrap">
+<p class="note">このサイトのツールは非公式の個人ツールです。計算結果は目安であり、正確性を保証するものではありません。大事な判断の前に、公式の情報もあわせてご確認ください。</p>
+<p class="credit"><span style="display:inline-block">著作権は andy に帰属します。</span><span style="display:inline-block">無断転載を禁止します</span><span style="display:inline-block">（リンクは自由です）。</span><span style="display:inline-block">iframe等による埋め込み表示は、</span><span style="display:inline-block">埋め込み先できちんと</span><span style="display:inline-block">動作するか確認したうえで</span><span style="display:inline-block">自由です（動作は保証しません）。</span><span style="display:inline-block">プログラムの複製・転用も</span><span style="display:inline-block">禁止します。</span><span style="display:inline-block">｜© 2026 andy（わんこ堂）</span></p>
+<p class="credit">制作：andy（わんこ堂）× 熊八 🐾（Muse Spark）</p></div>
+<p class="pp-footer" style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;column-gap:4px;row-gap:2px;"><a class="pp-link" style="white-space:nowrap" href="/privacy.html">プライバシーポリシー</a><a class="pp-link" style="white-space:nowrap" href="/about.html">運営者情報</a><a class="pp-link" style="white-space:nowrap" href="https://forms.gle/qwDBSCjG1rgiiRdT6" target="_blank" rel="noopener">お問い合わせ・ご意見</a></p></footer>
+<script src="../kumagames.js" defer></script>
+<script src="../policy-snippet.js" defer></script>
+<!-- yd-all-tools --><script src="https://yorozu-dougubako.github.io/all-tools.js?v=581a9590bd" defer></script>
+</body></html>
