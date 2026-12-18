@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="apple-mobile-web-app-title" content="チケットもぎり">
-<meta name="mogiri-entrance-version" content="22">
+<meta name="mogiri-entrance-version" content="23">
 <title>BEARrangers チケットもぎり</title>
 <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
 <link rel="shortcut icon" type="image/png" href="favicon.png">
@@ -52,7 +52,7 @@
   #camBar button, #camBar label { flex: 1; font-size: 18px; font-weight: 700; padding: 18px 8px;
     border-radius: 4px; cursor: pointer; letter-spacing: .06em; text-align: center; }
   #camShot { background: #fff; color: #000; border: 1px solid #fff; }
-  #camClose, #camPhotoLabel { background: rgba(0,0,0,.55); color: #fff; border: 1px solid rgba(255,255,255,.8); }
+  #camClose, #camPhotoLabel, #camFlip { background: rgba(0,0,0,.55); color: #fff; border: 1px solid rgba(255,255,255,.8); }
   #camPhoto { display: none; }
   button:disabled { opacity: .45; }
   #camFab { position: fixed; right: 14px; bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 15;
@@ -61,10 +61,14 @@
     background: rgba(0,0,0,.72); color: #fff; border: 1.5px solid rgba(255,255,255,.9);
     box-shadow: 0 4px 18px rgba(0,0,0,.6); }
   #camFab:active { background: #fff; color: #000; }
+  #cam.flipped #camVideo { transform: rotate(180deg); }
+  #cam.flipped #camGuide { transform: translate(-50%, -50%) rotate(180deg); }
+  #cam.flipped #camLabel { transform: rotate(180deg); }
+  #camFlip.on { background: #fff; color: #000; }
 </style>
 </head>
 <body>
-<iframe id="app" src="https://script.google.com/a/~/macros/s/AKfycbzIe8s1coeAvwuh9XgHIX9d4uBWs0GFcp-CIXvipikHW0SZxLz6NM7hE9c-uk9mDvZD5g/exec?v=22"
+<iframe id="app" src="https://script.google.com/a/~/macros/s/AKfycbzIe8s1coeAvwuh9XgHIX9d4uBWs0GFcp-CIXvipikHW0SZxLz6NM7hE9c-uk9mDvZD5g/exec?v=23"
         title="BEARrangers チケットもぎり"
         allow="camera; clipboard-write"
         allowfullscreen></iframe>
@@ -78,6 +82,7 @@
   <div id="camStatus"></div>
   <div id="camBar">
     <button id="camClose" type="button">閉じる</button>
+    <button id="camFlip" type="button">上下反転</button>
     <label id="camPhotoLabel" for="camPhoto">撮影データ</label>
     <button id="camShot" type="button">読み取る</button>
   </div>
@@ -341,7 +346,12 @@
     sw = Math.min(sw, vw - sx); sh = Math.min(sh, vh - sy);
     var c = document.createElement('canvas');
     c.width = Math.round(sw); c.height = Math.round(sh);
-    c.getContext('2d').drawImage(video, sx, sy, sw, sh, 0, 0, c.width, c.height);
+    var ctx = c.getContext('2d');
+    if (cam.classList.contains('flipped')) {
+      /* 対面スキャン用：逆さまの映像を180度回してからOCRへ渡す */
+      ctx.translate(c.width, c.height); ctx.rotate(Math.PI);
+    }
+    ctx.drawImage(video, sx, sy, sw, sh, 0, 0, c.width, c.height);
     return c;
   }
   function startAuto() {
@@ -432,6 +442,11 @@
     if (notify) replyToApp({ type: 'mogiri:ocr-cancel' });
   }
   document.getElementById('camClose').addEventListener('click', function () { closeCamera(true); });
+  document.getElementById('camFlip').addEventListener('click', function () {
+    cam.classList.toggle('flipped');
+    this.classList.toggle('on', cam.classList.contains('flipped'));
+    stopAuto(); startAuto();
+  });
   /* postMessage往復に依存しない確実な起動経路：入口側の常時ボタン */
   document.getElementById('camFab').addEventListener('click', function () { openCamera(); });
 
