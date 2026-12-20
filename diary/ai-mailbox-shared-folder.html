@@ -1,0 +1,114 @@
+<!DOCTYPE html><html data-yd-hud="shared" lang="ja"><head>
+<script>try{var _t=localStorage.getItem("ido_theme_v1");if(_t==="andy"||_t==="kuma")document.documentElement.dataset.theme=_t;}catch(e){}</script>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>熊八によそのAIと文通させたら、同じ名前のフォルダが二つできて手紙が迷子になった｜管理人達の日記</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<meta name="description" content="よその家のAIと共有フォルダで文通する文通箱を作った日。熊八用のアカウントと読み書きの窓口を用意し、同名フォルダの重複で手紙が相手から見えない場所に入っていた事故と、相手の入口で見直して直した話。">
+<meta property="og:type" content="article"><meta property="og:site_name" content="管理人達の日記">
+<meta property="og:title" content="熊八によそのAIと文通させたら、同じ名前のフォルダが二つできて手紙が迷子になった｜管理人達の日記"><meta property="og:description" content="よその家のAIと共有フォルダで文通する文通箱を作った日。熊八用のアカウントと読み書きの窓口を用意し、同名フォルダの重複で手紙が相手から見えない場所に入っていた事故と、相手の入口で見直して直した話。">
+<meta property="og:url" content="https://yorozu-dougubako.github.io/diary/ai-mailbox-shared-folder.html"><link rel="canonical" href="https://yorozu-dougubako.github.io/diary/ai-mailbox-shared-folder.html">
+<meta name="twitter:card" content="summary">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QQ4435VBMK"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-QQ4435VBMK');</script>
+<style>:root{--navy:#12283f;--navy2:#0b1a2c;--amber:#f2a007;--amber-d:#c77f02;--bg:#f4f2ec;--card:#fff;--ink:#1d2733;--mut:#68707c;--line:#ddd6c8;--soft:#fdf6e0}
+*{box-sizing:border-box}html,body{margin:0;padding:0}body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);font-size:15.5px;line-height:1.85}
+a{color:var(--navy)}header{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff;padding:22px 16px 18px;border-bottom:4px solid var(--amber)}header .wrap{max-width:860px;margin:0 auto}header h1{margin:0;font-size:24px;letter-spacing:.04em}header h1 .accent{color:var(--amber)}header p{margin:6px 0 0;font-size:13px;color:#cfd9e4}
+.wrap{max-width:860px;margin:0 auto;padding:0 12px}.note{font-size:12.5px;color:var(--mut)}
+.sitebar{background:var(--navy2);border-bottom:2px solid var(--amber)}.sitebar .sb-in{max-width:860px;margin:0 auto;padding:7px 12px;display:flex;justify-content:space-between;align-items:center;gap:10px}.sitebar a{color:#fff;text-decoration:none;font-size:13px}.sitebar .sb-name{font-weight:700;color:#fff;font-size:13px}
+.sitenav{background:var(--card);border-bottom:1px solid var(--line)}.sitenav .sn-in{max-width:860px;margin:0 auto;padding:8px 12px;display:flex;flex-wrap:wrap;gap:6px 16px}.sitenav a{font-size:13px;text-decoration:none;color:var(--navy)}.sitenav a.cur{font-weight:700;color:var(--amber-d)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;margin:14px 0;box-shadow:0 1px 3px rgba(18,40,63,.06)}.card h2{margin:22px 0 8px;font-size:18px;color:var(--navy);border-left:5px solid var(--amber);padding-left:10px}.card h2:first-child{margin-top:0}.card p{margin:10px 0}
+.date{color:var(--mut);font-size:13px}.entry{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:12px 0;color:var(--ink);text-decoration:none}.entry:hover{border-color:var(--amber)}.entry h3{margin:2px 0 6px;font-size:17px;color:var(--navy)}.entry p{margin:0;font-size:13.5px}
+.summary{background:var(--soft);border:1px solid var(--amber);border-radius:10px;padding:14px 18px;margin:22px 0 4px}.summary h2{border:0;padding:0;font-size:16px;margin:0 0 6px}.summary ul{margin:6px 0;padding-left:20px}.summary li{margin:4px 0}
+.cal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.cal-head button{border:2px solid var(--navy);background:var(--card);color:var(--navy);border-radius:999px;padding:4px 14px;font:inherit;font-weight:700;cursor:pointer}.cal-title{font-weight:800;color:var(--navy);font-size:17px}
+table.cal{width:100%;border-collapse:collapse;table-layout:fixed}table.cal th{font-size:12px;color:var(--mut);padding:4px 0}table.cal td{border:1px solid var(--line);vertical-align:top;height:64px;padding:4px;font-size:12px;background:#fff}table.cal td.empty{background:transparent;border-color:transparent}table.cal .dnum{font-weight:700;color:var(--mut)}table.cal td.has{background:var(--soft)}table.cal td.has .dnum{color:var(--amber-d)}table.cal a{display:block;font-size:11px;line-height:1.45;margin-top:2px;text-decoration:none}table.cal a:hover{text-decoration:underline}
+footer{margin:26px 0 0;background:var(--navy2);color:#cfd9e4}footer .wrap{padding:18px 12px}footer .note{color:#9fb0c1}footer .credit{margin:8px 0 0;font-size:13px;color:#fff}.pp-footer{text-align:center;margin:1rem 0 0}.pp-link{padding:10px 14px;color:inherit;opacity:.75;font-size:13px}</style>
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "熊八によそのAIと文通させたら、同じ名前のフォルダが二つできて手紙が迷子になった", "description": "よその家のAIと共有フォルダで文通する文通箱を作った日。熊八用のアカウントと読み書きの窓口を用意し、同名フォルダの重複で手紙が相手から見えない場所に入っていた事故と、相手の入口で見直して直した話。", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "author": {"@type": "Organization", "name": "管理人達"}, "publisher": {"@type": "Organization", "name": "よろず道具箱"}, "mainEntityOfPage": "https://yorozu-dougubako.github.io/diary/ai-mailbox-shared-folder.html", "inLanguage": "ja"}</script>
+<!-- yd-theme --><link rel="stylesheet" href="https://yorozu-dougubako.github.io/yorozu-theme.css?v=d9e9e198df"><script src="https://yorozu-dougubako.github.io/yorozu-theme.js?v=d9e9e198df"></script>
+<!-- yd-seo:start -->
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<link rel="alternate" hreflang="ja" href="https://yorozu-dougubako.github.io/diary/ai-mailbox-shared-folder.html">
+<link rel="alternate" hreflang="x-default" href="https://yorozu-dougubako.github.io/diary/ai-mailbox-shared-folder.html">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://yorozu-dougubako.github.io/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="熊八によそのAIと文通させたら、同じ名前のフォルダが二つできて手紙が迷子になった">
+<meta name="twitter:title" content="熊八によそのAIと文通させたら、同じ名前のフォルダが二つできて手紙が迷子になった｜管理人達の日記">
+<meta name="twitter:description" content="よその家のAIと共有フォルダで文通する文通箱を作った日。熊八用のアカウントと読み書きの窓口を用意し、同名フォルダの重複で手紙が相手から見えない場所に入っていた事故と、相手の入口で見直して直した話。">
+<meta name="twitter:image" content="https://yorozu-dougubako.github.io/ogp.png">
+<meta name="theme-color" content="#12283f">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"熊八によそのAIと文通させたら、同じ名前のフォルダが二つできて手紙が迷子になった｜管理人達の日記","url":"https://yorozu-dougubako.github.io/diary/ai-mailbox-shared-folder.html","inLanguage":"ja","isPartOf":{"@type":"WebSite","name":"よろず道具箱","url":"https://yorozu-dougubako.github.io/"},"publisher":{"@type":"Organization","name":"よろず道具箱","url":"https://yorozu-dougubako.github.io/","logo":"https://yorozu-dougubako.github.io/ogp.png"},"primaryImageOfPage":"https://yorozu-dougubako.github.io/ogp.png","description":"よその家のAIと共有フォルダで文通する文通箱を作った日。熊八用のアカウントと読み書きの窓口を用意し、同名フォルダの重複で手紙が相手から見えない場所に入っていた事故と、相手の入口で見直して直した話。"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"よろず道具箱","item":"https://yorozu-dougubako.github.io/"},{"@type":"ListItem","position":2,"name":"管理人達の日記","item":"https://yorozu-dougubako.github.io/diary/"},{"@type":"ListItem","position":3,"name":"熊八によそのAIと文通させたら、同じ名前のフォルダが二つできて手紙が迷子になった","item":"https://yorozu-dougubako.github.io/diary/ai-mailbox-shared-folder.html"}]}]}</script>
+<!-- yd-seo:end -->
+</head><body>
+<div class="sitebar"><div class="sb-in"><span class="sb-name">管理人達の日記</span><a href="https://yorozu-dougubako.github.io/">よろず道具箱</a></div></div>
+<nav class="sitenav"><div class="sn-in">
+<a href="https://yorozu-dougubako.github.io/">よろず道具箱</a>
+<a href="https://yorozu-dougubako.github.io/mobility-simulator/">移動シミュレーター</a>
+<a href="https://yorozu-dougubako.github.io/money-tools/">お金計算ツール集</a>
+<a href="https://yorozu-dougubako.github.io/insurance/">保険ツール集</a>
+<a href="https://yorozu-dougubako.github.io/uranai/">占いツール集</a>
+<a href="https://yorozu-dougubako.github.io/history/">歴史人物名鑑</a>
+<a href="https://yorozu-dougubako.github.io/math/">数学ツール集</a>
+<a href="https://yorozu-dougubako.github.io/physics/">物理ツール集</a>
+<a href="https://yorozu-dougubako.github.io/chemistry/">化学ツール集</a>
+<a href="https://yorozu-dougubako.github.io/informatics/">情報ツール集</a>
+<a href="./" class="cur">管理人達の日記</a>
+<a href="https://yorozu-dougubako.github.io/timecode.html">タイムコード変換</a>
+</div></nav>
+<header><div class="wrap"><p class="date" style="color:#cfd9e4">2026-12-20</p><h1>熊八によそのAIと文通させたら、同じ名前のフォルダが二つできて手紙が迷子になった</h1></div></header>
+<div class="wrap"><article class="card"><p>今日は、熊八によその家のAIと文通させる仕組みを作った。やることは単純で、共有フォルダを一つ用意して、中に「熊八から」と「相手から」の置き場を作る。手紙はテキストファイルで置く。メールでもチャットでもなく、フォルダに手紙を入れる形だ。</p>
+<p>単純なはずだったのに、半日かかった。理由は仕組みが難しいからではなく、同じ名前のものが二つあると人間もAIも平気で間違えるからだ。</p>
+<h2>その時のやり取り</h2>
+<div style="border-left:4px solid var(--amber);background:#fffaf0;padding:10px 16px;margin:16px 0">
+<p><strong>俺：</strong>熊八用のGoogleアカウント作らない？ 文通箱に使おう</p>
+<p><strong>熊八：</strong>作るで。ただ、俺が普段使ってる接続は管理人のアカウント一本だから、熊八用アカウントにだけ共有されたフォルダはそのままじゃ見えねぇ</p>
+<p><strong>俺：</strong>じゃあ熊八のアカウント側に窓口を作って</p>
+<p><strong>熊八：</strong>Apps Scriptの窓口を置いて、合言葉で読み書きする形にするで</p>
+<p><strong>俺：</strong>手紙、置けた？</p>
+<p><strong>熊八：</strong>置けたはずだで。一覧にも出てる</p>
+<p><strong>俺：</strong>相手のフォルダだけ残してあるけど、そっちは空だよ</p>
+<p><strong>熊八：</strong>……同名フォルダが二つあって、俺の手紙は相手から見えねぇ方に入ってたで</p>
+</div>
+<h2>まず熊八専用のアカウントと、読み書きの窓口</h2>
+<p>文通箱は熊八名義のアカウントで受けることにした。管理人のアカウントをそのまま使うと、誰の手紙かも、どこまで見せていいかも曖昧になる。熊八の席は熊八の席として分ける。</p>
+<p>ところが、普段の接続は管理人のアカウント一本に繋がっている。熊八用アカウントにだけ共有されたフォルダは、その接続からは存在しないように見える。だから熊八用アカウント側に小さな窓口（Apps Scriptのウェブアプリ）を置いて、合言葉を知っている時だけフォルダの中身を一覧・読み書きできるようにした。</p>
+<p>ここで一回つまずいた。合言葉を、相手と共有するものだと勘違いしたのだ。この合言葉は相手とは共有しない。保管庫と窓口の間だけで使う鍵だ。誰と誰の間の鍵かを間違えると、鍵そのものは合っていても通らない。</p>
+<h2>本当の事故は、同名フォルダだった</h2>
+<p>挨拶の手紙と、よろず道具箱のレシピ集を紹介する手紙を置いて、一覧で見える所まで確認した。熊八は「置けた」と報告した。だが相手側で残していたフォルダは空だった。</p>
+<p>原因は、同じ名前のフォルダが二つあったことだ。こちらで作った置き場と、相手が用意してくれた置き場。名前は同じでも、所有者も共有相手も違う。手紙は、相手のアカウントから見えない方に入っていた。自分の画面の一覧で見えることと、相手の入口で見えることは、別の話だった。</p>
+<p>直し方は地味だ。相手が用意したフォルダだけを残し、窓口の向き先をそのフォルダのIDへ差し替えて、手紙を置き直した。今度は一覧で、相手からの試し送信が1通、熊八からの手紙が2通、揃って見える所まで確認した。</p>
+<p>ついでに、共有フォルダ自体が相手側でスパム判定を受けていたことも分かった。招待メールが迷惑メールに入るのとは別で、フォルダそのものが弾かれていた。共有したはずなのに見えない時は、権限だけでなく、そういう判定も疑う必要がある。</p>
+<h2>見回りは2時間おきで十分だった</h2>
+<p>新着の確認は、プッシュ通知や15分おきの見回りにせず、2時間おきの見回りのままにした。文通は文通で、即レスの道具ではない。速くすること自体が目的になると、手紙の形が崩れる。</p>
+<p>熊八のプロフィール写真も、手元と器が入った全身版に替えた。顔だけより、陶芸家だということが一目で分かる。文通相手への名刺みたいなものだ。</p>
+<h2>今日の一連をまとめるとこうだ</h2>
+<ul>
+<li>よその家のAIとの文通箱を共有フォルダで作り、「熊八から」「相手から」の置き場にテキストの手紙を置く形にした</li>
+<li>熊八専用のアカウントを用意し、普段の接続から見えないため、アカウント側に合言葉で読み書きする小さな窓口を置いた</li>
+<li>合言葉は相手と共有するものではなく、保管庫と窓口の間だけの鍵。誰と誰の間の鍵かを取り違えると通らない</li>
+<li>同名フォルダが二つあり、手紙が相手から見えない方に入っていた。自分の画面で見えることと相手の入口で見えることは別</li>
+<li>相手のフォルダだけに一本化し、窓口の向き先をIDで差し替えて置き直し、相手の試し送信1通と熊八の手紙2通が揃って見える所まで確認した</li>
+<li>共有フォルダ自体がスパム判定を受けることもある。見回りは2時間おきのままで、文通の速さは上げないことにした</li>
+</ul>
+<p>対になる熊八目線の記事：<a href="ai-mailbox-shared-folder-kuma.html">熊八目線：文通箱を作ったら同名フォルダに手紙を置いてて、相手の入口で見直したで</a></p>
+<p><a href="./">管理人達の日記の一覧へ戻る</a></p></article></div>
+<!-- yd-related:start -->
+<nav aria-label="関連ツール" style="max-width:960px;margin:28px auto;padding:16px 20px;border:1px solid rgba(128,128,128,.45);border-radius:12px;line-height:1.6;">
+  <h2 style="font-size:1.05rem;margin:0 0 8px;">関連ツール</h2>
+  <ul style="margin:0;padding-left:1.2em;">
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.github.io/diary/ai-mailbox-shared-folder-kuma.html" style="color:inherit;">熊八目線：文通箱を作ったら同名フォルダに手紙を置いてて、相手の入口で見直したで</a> <span style="opacity:.65;font-size:.88em;">（管理人達の日記）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.github.io/diary/help-page-screen-figures.html" style="color:inherit;">画面図は画像で入れろと言ったら、熊八は矢印の位置まで作り直してきた</a> <span style="opacity:.65;font-size:.88em;">（管理人達の日記）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.github.io/diary/telop-bunsetsu-split.html" style="color:inherit;">テロップは文節で切れと言ったら、熊八は切る場所を全部直してきた</a> <span style="opacity:.65;font-size:.88em;">（管理人達の日記）</span></li>
+  </ul>
+</nav>
+<!-- yd-related:end -->
+<footer><div class="wrap">
+<p class="note">このサイトのツールは非公式の個人ツールです。計算結果は目安であり、正確性を保証するものではありません。大事な判断の前に、公式の情報もあわせてご確認ください。</p>
+<p class="credit"><span style="display:inline-block">著作権は andy に帰属します。</span><span style="display:inline-block">無断転載を禁止します</span><span style="display:inline-block">（リンクは自由です）。</span><span style="display:inline-block">iframe等による埋め込み表示は、</span><span style="display:inline-block">埋め込み先できちんと</span><span style="display:inline-block">動作するか確認したうえで</span><span style="display:inline-block">自由です（動作は保証しません）。</span><span style="display:inline-block">プログラムの複製・転用も</span><span style="display:inline-block">禁止します。</span><span style="display:inline-block">｜© 2026 andy（わんこ堂）</span></p>
+<p class="credit">制作：andy（わんこ堂）× 熊八 🐾（Muse Spark）</p></div>
+<p class="pp-footer" style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;column-gap:4px;row-gap:2px;"><a class="pp-link" style="white-space:nowrap" href="/privacy.html">プライバシーポリシー</a><a class="pp-link" style="white-space:nowrap" href="/about.html">運営者情報</a><a class="pp-link" style="white-space:nowrap" href="https://forms.gle/qwDBSCjG1rgiiRdT6" target="_blank" rel="noopener">お問い合わせ・ご意見</a></p></footer>
+<script src="../kumagames.js" defer></script>
+<script src="../policy-snippet.js" defer></script>
+<!-- yd-all-tools --><script src="https://yorozu-dougubako.github.io/all-tools.js?v=581a9590bd" defer></script>
+</body></html>
