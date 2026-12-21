@@ -33,10 +33,19 @@
     for (var i = 0; i < ASSIGN.length; i++) {
       if (p.indexOf(ASSIGN[i][0]) !== -1) return ASSIGN[i][1];
     }
-    return null;
+    // 割り当て表に無いページ：モグラ側が居れば譲り、居なければ
+    // パス名ハッシュでランダムに1つ割り当てる（ページごとに固定）。
+    // これで読み込み済みなのに開かないページが無くなる。
+    if (window.__moguraGameLoaded) return null;
+    if (document.querySelector && document.querySelector('script[src*="mogura.js"]')) return null;
+    var ids = ['janken', 'stop5', 'numtouch', 'renda', 'reflex', 'memory', 'highlow',
+               'sake', 'meoshi', 'acchi', 'flash', 'slot', 'coin', 'simon'];
+    var h = 0;
+    for (var j = 0; j < p.length; j++) { h = ((h << 5) - h + p.charCodeAt(j)) | 0; }
+    return ids[Math.abs(h) % ids.length];
   }
   var GAME_ID = assignedGame();
-  if (!GAME_ID) return; // このページはモグラ叩きだけ（従来通り）
+  if (!GAME_ID) return; // モグラ叩き担当ページ
 
   /* ---------- 共通モーダル ---------- */
   var CSS = [
