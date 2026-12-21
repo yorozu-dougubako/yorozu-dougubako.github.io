@@ -156,7 +156,7 @@
     var els = document.querySelectorAll('p,div,footer,span,li');
     for (var i = 0; i < els.length; i++) {
       var t = els[i].textContent || '';
-      if (t.indexOf('熊八') !== -1 && t.indexOf('Muse Spark') !== -1 && t.indexOf('🐾') !== -1) {
+      if (t.indexOf('制作') !== -1 && t.indexOf('熊八') !== -1 && t.indexOf('🐾') !== -1) {
         if (!best || t.length < best.textContent.length) best = els[i];
       }
     }
