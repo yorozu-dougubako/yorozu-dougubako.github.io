@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fbf9f8">
+<meta name="color-scheme" content="light only">
+<title>自動文字起こしテロップ工房｜使い方・サポート｜よろず道具箱</title>
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="description" content="自動文字起こしテロップ工房の使い方とサポート。すべての処理がMacの中で完結するから速く、どこでも編集を続けられて、素材が外へ出ることもありません。まずは素材1分まで、無料で全部の機能を試せます。議事録用¥2,600／フル機能¥4,300の買い切り。※初回は認識モデルのダウンロードで接続します。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="よろず道具箱">
+<meta property="og:title" content="自動文字起こしテロップ工房｜使い方・サポート">
+<meta property="og:description" content="すべての処理がMacの中で完結するから速く、どこでも編集を続けられて、素材が外へ出ることもありません。まずは素材1分まで、無料で全部の機能を試せます。">
+<meta property="og:url" content="https://yorozu-dougubako.github.io/telop-kobo/">
+<link rel="canonical" href="https://yorozu-dougubako.github.io/telop-kobo/">
+<meta property="og:image" content="https://yorozu-dougubako.github.io/telop-kobo/icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="telop-kobo.css?v=20261218-workflow-figs">
+</head>
+<body>
+<div class="sitebar"><div class="sb-in"><a class="sb-name" href="index.html">自動文字起こしテロップ工房</a><a href="https://yorozu-dougubako.github.io/">よろず道具箱</a></div></div>
+<header>
+  <div class="wrap hero">
+    <img class="appicon" src="icon-page-512.png" alt="自動文字起こしテロップ工房 アイコン">
+    <div>
+      <h1>自動文字起こしテロップ工房</h1>
+      <p class="tagline">すべての処理がMacの中で完結するから速く、どこでも編集を続けられて、素材が外へ出ることもありません。</p>
+      <p class="note">※エンジンによっては初回利用時に認識モデルのダウンロードでHugging Faceへ接続します。ダウンロード後はMacの中で処理し、素材や文字起こし結果を外部サーバーへ送る作りではありません。</p>
+      <p class="price"><span class="badge badge-kinari">まずは素材1分まで、無料で全部の機能を試せます</span><span class="badge badge-shu">議事録用 ¥2,600／フル機能 ¥4,300・買い切り（月額料金はありません）</span></p>
+    </div>
+  </div>
+</header>
+<nav class="pagenav"><div class="wrap">
+  <a href="index.html" aria-current="page">使い方</a>
+  <a href="support.html">サポート・よくある質問</a>
+  <a href="support.html#contact">お問い合わせ</a>
+</div></nav>
+<main><div class="wrap">
+
+<p class="lead">動画や音声の素材を入れると、複数の文字起こしエンジンがMacの中で認識し、候補を並べて比べながらテロップ文を決めていく道具です。素材が外部サーバーへ送られることはありません。</p>
+
+<div class="telop-sample"><div class="t">テロップは、こう出ます</div><div class="cap">既定スタイル：太め白文字＋赤アウトライン（フォント・色・位置は変更できます）</div></div>
+
+<h2>使い方の流れ</h2>
+<div class="steps">
+  <div class="step"><span class="no">工程1</span><h3>読み込み</h3><p>動画・音声ファイルを読み込みます。用途はメニューバーの「表示」＞「用途」で「動画のテロップを作る」と「録音を文字起こしする」を切り替え、それぞれの用途の画面が表示されます。議事録用だけを購入済みの場合は「用途」欄は表示されず、会議側の画面に固定されます。未購入の無料試用とフル機能購入済みの場合は切り替えられます。話者ごとに分かれた素材はトラックとして並べられます。テロップ側ではプロジェクト解像度とフレームレートもここで決めます。会議側では解像度・フレームレート設定は表示されません。フレームレートは23.98p／24p／25p／29.97p／30p／50p／59.94p／60p／90p／100p／120pと「素材に合わせる」から選べ、既定は29.97pです。解像度は既定が素材に合わせる形で、1080p HD（1920×1080、1440×1080、1280×1080）、720p HD（1280×720、960×720）、NTSC SD（720×480 DV、720×480 DV Anamorphic、720×486、720×486 Anamorphic）、2K（2048×1024、2048×1080、2048×1152、2048×1536、2048×1556）、4K（3840×2160、4096×2048、4096×2160、4096×2304、4096×3112）、5K（5120×2160、5120×2560、5120×2700、5760×2880）、8K（7680×3840、7680×4320、8192×4320）、縦（720×1280、1080×1920、2160×3840）、スクエア（720×720、1080×1080）、カスタムから選べます）。</p></div>
+  <div class="step"><span class="no">工程2</span><h3>認識</h3><p>エンジンを選んで処理します。時刻の刻みは全エンジン共通の仕組みで揃えるため、候補同士を同じ区間で比べられます。</p></div>
+  <div class="step"><span class="no">工程3</span><h3>比較モード</h3><p>区間ごとに各エンジンの候補が並びます。全一致は確定、多数派は仮採用、割れた区間は未確定として色で示されます。候補を押せばその文が採用されます。</p></div>
+  <div class="step"><span class="no">工程4</span><h3>全文編集</h3><p>採用文を通して読み、直します。行の増減も区間へ反映されます。</p></div>
+  <div class="step"><span class="no">工程5</span><h3>リタイミング</h3><p>区間の開始・終了時刻を調整します。プレビューでテロップの見え方を確認しながら合わせられます。±1フレームと吸着は工程1で決めたフレームレートに追従します。会議側の「確認・修正」ではプレビューは表示されず、「区間の位置」で選択区間の強調表示と開始・終了タイミングを確認します。吸着や開始・終了ポイントの調整は表示されず、畳める範囲内に残るボタンは区間全体の左右移動とループ再生だけです。</p></div>
+  <div class="step"><span class="no">工程6</span><h3>書き出し</h3><p>Final Cut Pro向け（FCPXML）やSRT、EDLなどへ書き出します。素材込みタイムラインの書き出しも選べます。FCPXMLのシーケンス寸法とフレームレートは工程1で決めた設定になり、EDLのタイムコードもそのフレームレートで刻みます（29.97p／59.94pはドロップフレーム）。素材と解像度が違っても、プレビューではFCP側で自動縮小／拡大されて収まった見え方で確認できます。縦型動画（9:16等）も、既定では素材に合わせた縦型基準で表示されます。会議側（録音を文字起こしする）では書き出し形式は会議録TXTとWord用RTFだけで、FCP／EDL／SRTは表示されません。テロップ側では従来通り5形式から選べます。会議録TXT／Word用RTFでは、「時刻を付ける」「話者名を付ける」のチェックボックスで、時刻と話者名をそれぞれ付け外しできます。両方付ける、片方だけ付ける、両方外してただの文章にする、の4通りから選べます。時刻を付ける場合、開始時刻は録音開始からの経過時刻と実時刻（概算）を切り替えられ、ICレコーダーやTeamsのようにファイル名へ録音開始日時が入る録音では、その日時を実時刻の基準に使えます。基準がずれていたら録音開始日時を手で直せます。実時刻は基準日時の取り方でずれる場合があるため、書き出しファイルの見出しにも「実時刻（概算）」と残ります。</p></div>
+</div>
+
+<h3>画面イメージ</h3>
+<p>左パネルの工程、中央の各工程画面、工程3・5の右パネル「スタイル」まで、実際の画面構成に寄せて描いています。下の図は説明用に描いた画面イメージで、実際の画面とは細部が異なります。文字起こし結果の本文は、実素材ではなく無記名の例文に置き換えています。画像はタップ／クリックで拡大表示できます。</p>
+<figure class="mockfig"><a class="mockzoom" href="screen-step2-recognition.webp"><picture><source srcset="screen-step2-recognition.webp" type="image/webp"><img class="mockimg" src="screen-step2-recognition.png" alt="工程2・認識の画面イメージ。左に工程とトラック、中央に分割方法、話者分離、処理順に並んだエンジン一覧と認識中ポップアップがあります" loading="lazy"></picture></a><figcaption>工程2・認識の画面イメージ。左パネル、分割方法、話者分離、処理順のエンジン一覧、認識中ポップアップ（画面イメージ図。実際の画面とは細部が異なります）。画像をタップ／クリックで拡大表示できます</figcaption></figure><figure class="mockfig"><a class="mockzoom" href="screen-step3-compare.webp"><picture><source srcset="screen-step3-compare.webp" type="image/webp"><img class="mockimg" src="screen-step3-compare.png" alt="工程3・比較モードの画面イメージ。プレビュー、全体シーク、採用列とエンジン候補列、右のスタイルパネルがあります" loading="lazy"></picture></a><figcaption>工程3・比較モードの画面イメージ。採用列の判定バッジと候補列、選択枠は朱、未確定は黄色の薄重ねと破線（画面イメージ図。実際の画面とは細部が異なります）。画像をタップ／クリックで拡大表示できます</figcaption></figure><figure class="mockfig"><a class="mockzoom" href="screen-step5-retiming.webp"><picture><source srcset="screen-step5-retiming.webp" type="image/webp"><img class="mockimg" src="screen-step5-retiming.png" alt="工程5・リタイミングの画面イメージ。プレビュー、全体シーク、操作ボタン、タイミング微調整、区間一覧、右のスタイルパネルがあります" loading="lazy"></picture></a><figcaption>工程5・リタイミングの画面イメージ。プレビュー比例表示、タイミング微調整の区間帯、選択行は生成り地に朱枠（画面イメージ図。実際の画面とは細部が異なります）。画像をタップ／クリックで拡大表示できます</figcaption></figure><figure class="mockfig"><a class="mockzoom" href="screen-step6-export.webp"><picture><source srcset="screen-step6-export.webp" type="image/webp"><img class="mockimg" src="screen-step6-export.png" alt="工程6・書き出しの画面イメージ。書き出し形式の選択、形式ごとの説明カード、書き出す範囲、書き出すボタンがあります" loading="lazy"></picture></a><figcaption>工程6・書き出しの画面イメージ。形式選択と説明カード、書き出す範囲（画面イメージ図。実際の画面とは細部が異なります）。画像をタップ／クリックで拡大表示できます</figcaption></figure>
+<h2>代表的なワークフロー</h2>
+<p>よくある編集の進め方を3種類にまとめました。題名を押すと手順が開きます。</p>
+
+<details class="fold workflow">
+<summary>1人喋りの動画にテロップを付ける（基本形）</summary>
+<p class="wf-lead">解説・実況・挨拶など、話者が1人の素材向けです。まずこれで全体の流れを掴めます。</p>
+<figure class="mockfig"><a class="mockzoom" href="workflow-1-basic.webp?v=20261218-rebuilt"><picture><source srcset="workflow-1-basic.webp?v=20261218-rebuilt" type="image/webp"><img class="mockimg" src="workflow-1-basic.png?v=20261218-rebuilt" alt="1人喋りの操作図。1読み込みで素材を入れる、2選んだエンジンで処理するボタンを押す、3黄色い未確定区間だけ候補を押す、4全文編集へ進む、5プレビューで時刻を合わせる、6形式を選んで書き出す、という流れを全画面イメージの上に矢印と番号で示しています" loading="lazy"></picture></a><figcaption>操作図：認識は押すだけ、直すのは黄色い所だけ。番号は下の手順と対応しています（画面イメージ図。実際の画面とは細部が異なります）。画像をタップ／クリックで拡大表示できます</figcaption></figure>
+<ol>
+<li><strong>読み込み（工程1）</strong>：動画または音声ファイルを読み込みます。音声はWAV／MP3／M4A／AAC／FLAC／AIFF／CAFのほか、スマホ・ICレコーダー・Web会議で出るAMR・Ogg／Opus等のマイナー形式も受け付けます。WMAやDSS／DS2等のメーカー独自形式はそのままでは読めないため、WAV／MP3／M4Aへ変換してから読み込んでください。無料範囲は素材1分まで全部の機能を試せます。</li>
+<li><strong>認識する（工程2）</strong>：常時布陣のAppleの音声認識＋Cohereで処理します。時刻の刻みは全エンジン共通の仕組みで揃うため、候補同士を同じ区間で比べられます。</li>
+<li><strong>割れた所だけ直す（工程3・比較モード）</strong>：全一致の区間は確定、多数派は仮採用として進みます。候補が割れて未確定（黄色）になった区間だけ開き、合っている候補を押して採用します。どれも違う時はその場で文を書き直せます。人間が押した文は常に優先されます。</li>
+<li><strong>通して読む（工程4・全文編集）</strong>：採用文を一続きで読み、言い回しや固有名詞の表記を整えます。行を増減しても区間へ反映されます。</li>
+<li><strong>時刻を合わせる（工程5・リタイミング）</strong>：プレビューで見え方を確認しながら、区間の開始・終了を声に合わせます。波形の水色の再生ヘッドをドラッグすると再生位置を指定でき、該当する区間も選択されます。波形・区間帯をクリックやドラッグで触るとタイミング微調整の枠全体が朱枠で囲われ、その間はスペースキーで再生・一時停止できます。長すぎる区間は分割、細切れは結合できます。</li>
+<li><strong>書き出す（工程6）</strong>：Final Cut Proで続けるならFCPXML、字幕ファイルとして渡すならSRTを選びます。書き出し前に確定・仮採用・未確定の件数を確認し、未確定が残っていたら先に潰すのが目安です。</li>
+</ol>
+<p class="wf-tip">目安：未確定が数件なら候補を押すだけで終わります。割れが多発する素材は、区間を選んで増援エンジン（Qwen3／Whisper）を呼ぶと判断材料が増えます。</p>
+</details>
+
+<details class="fold workflow">
+<summary>対談・複数人を、トラックを分けて編集する</summary>
+<p class="wf-lead">対談、座談会、複数人の掛け合い向けです。話者ごとに分けると、色分けや出し分けの調整が楽になります。</p>
+<figure class="mockfig"><a class="mockzoom" href="workflow-2-dialogue.webp?v=20261218-rebuilt"><picture><source srcset="workflow-2-dialogue.webp?v=20261218-rebuilt" type="image/webp"><img class="mockimg" src="workflow-2-dialogue.png?v=20261218-rebuilt" alt="対談・複数人の操作図。1話者分離でトラックに分ける、2トラックごとに認識する、3未確定だけ決める、4右パネルのスタイルで話者ごとに色分けする、5迷う区間は字幕スキップ、6トラック分けのまま書き出す、という流れを全画面イメージの上に矢印と番号で示しています" loading="lazy"></picture></a><figcaption>操作図：分けて、色分け、迷ったら字幕スキップ。番号は下の手順と対応しています（画面イメージ図。実際の画面とは細部が異なります）。画像をタップ／クリックで拡大表示できます</figcaption></figure>
+<ol>
+<li><strong>トラックを用意する（工程1）</strong>：話者ごとに分かれて収録した素材は、そのままトラックとして並べます。1本の素材しかない場合は、工程2の話者分離で人数を指定して、話者ごとに分けてトラックへ振り分けられます。マルチチャンネル収録ができない環境向けの入口です。</li>
+<li><strong>認識する（工程2）</strong>：トラックごとに常時布陣で処理します。話者分離は、喋っている人数（1〜8人、既定2人）を指定して実行します。人数の自動判定はありません。分け方が合わない時は人数を変えてやり直せます。左パネルのトラック一覧では、鉛筆ボタンから仮のトラック名を付けられます。付けた名前は比較モード・リタイミングの区間行チップ全部へその場で反映され、保存されます。テロップ側ではファイルの種類で色分けされ、動画トラックは藍、音声トラックは青緑です（音声はmp3でもwavでも同じ色です）。区間行チップ左端のA1・V1は、選択中の区間・複数選択中の区間・絞り込み中のトラックで色が反転します。議事録側の工程1では開始オフセットと自動同期は表示されません。空欄にすると名前なしに戻ります。</li>
+<li><strong>比較モードで決める（工程3）</strong>：基本形と同じく、未確定の区間だけ候補を押して決めます。被って話している所は候補が割れやすいので、そこだけ増援を呼ぶと判断しやすくなります。</li>
+<li><strong>トラックごとにスタイルを付ける（工程3・5）</strong>：右パネル「スタイル」で話者ごとに文字色や位置を変えると、誰の発言か一目で分かります。既定は太め白文字＋赤アウトラインです。</li>
+<li><strong>確認用に字幕スキップで調整する</strong>：入れるか迷う区間は消さずに字幕スキップを付け、書き出して確認に回します。「やっぱり入れたい」と言われたらスキップを外すだけで戻せます。逆に外す指示が来たらスキップを付けるだけです。</li>
+<li><strong>書き出す（工程6）</strong>：FCPXMLならトラックの分け方を保ったままFinal Cut Proへ渡せます。EDLではレーン分けで書き出せます。</li>
+</ol>
+<p class="wf-tip">目安：確認の往復が多い仕事ほど、削除より字幕スキップで残しておく方が直しが速くなります。</p>
+</details>
+
+<details class="fold workflow">
+<summary>音楽シーンや雑音が多い素材を掃除する</summary>
+<p class="wf-lead">音楽だけの場面、環境音、効果音が多い素材向けです。声でない音を話し声と誤認識したテロップをまとめて片付けます。</p>
+<figure class="mockfig"><a class="mockzoom" href="workflow-3-cleanup.webp?v=20261218-rebuilt"><picture><source srcset="workflow-3-cleanup.webp?v=20261218-rebuilt" type="image/webp"><img class="mockimg" src="workflow-3-cleanup.png?v=20261218-rebuilt" alt="音楽シーンや雑音が多い素材の操作図。1まず全体を認識する、2 Shiftと下矢印で要らない区間を選んでCommand Deleteで一掃する、3迷う区間は字幕スキップ、4聞き取りにくい区間だけ増援を呼ぶ、5残りを整える、6件数を見て書き出す、という流れを全画面イメージの上に矢印と番号で示しています" loading="lazy"></picture></a><figcaption>操作図：要らない区間はまとめて一掃、迷う区間は残して出さない。番号は下の手順と対応しています（画面イメージ図。実際の画面とは細部が異なります）。画像をタップ／クリックで拡大表示できます</figcaption></figure>
+<ol>
+<li><strong>まず全体を認識する（工程1〜2）</strong>：常時布陣で処理し、比較モード（工程3）まで進めます。音楽シーンでは、歌詞でもない短い区間が大量に並ぶことがあります。</li>
+<li><strong>幻聴テロップを一掃する</strong>：要らない区間の先頭を選び、Shift+↓で範囲を伸ばして複数選択し、⌘Deleteでまとめて削除します。消しすぎたら⌘Zで1操作分まとめて戻せます。文字入力中は削除キーが発動しないため、文の編集中に誤って消えることはありません。</li>
+<li><strong>残すか迷う区間は字幕スキップ</strong>：後で入れる可能性がある区間は削除せず字幕スキップを付けます。複数選択のまま付け外しもできます。「声でないものは削除、置いてあるけど出さないものはスキップ」と分けると、確認後の直しが楽になります。</li>
+<li><strong>聞き取りにくい区間だけ増援を呼ぶ</strong>：雑音に埋もれて候補が割れる区間は、選択して区間指定で再認識します。Qwen3／Whisper、最終確認にKotoba-Whisper、任意ダウンロードのReazonSpeech／SenseVoiceも選べます。素材全体を回し直すより速く、既に決めた区間は上書きされません。</li>
+<li><strong>全文編集とリタイミング（工程4〜5）</strong>：掃除が終わったら通して読み、残った区間の時刻をプレビューで合わせます。</li>
+<li><strong>書き出す（工程6）</strong>：未確定と字幕スキップの件数を確認してから書き出します。スキップした区間は出力されませんが、データには残るので後から復活できます。</li>
+</ol>
+<p class="wf-tip">目安：削除は「二度と要らないもの」、字幕スキップは「判断を後回しにするもの」。この線引きで迷いが減ります。</p>
+</details>
+
+<h2>エンジンの布陣</h2>
+<table>
+<tr><th>役割</th><th>エンジン</th><th>備考</th></tr>
+<tr><td>常時</td><td>Appleの音声認識、Cohere</td><td>まずこの2つで認識します</td></tr>
+<tr><td>候補が割れた時</td><td>Qwen3、Whisper</td><td>選択区間だけ呼ぶこともできます</td></tr>
+<tr><td>最終確認</td><td>Kotoba-Whisper</td><td>日本語向けの蒸留モデルです</td></tr>
+<tr><td>任意ダウンロード</td><td>ReazonSpeech、SenseVoice</td><td>必要な時に取得して追加できます</td></tr>
+</table>
+<p>エンジンごとに得意な素材が違うため、候補を並べて比べる形にしています。モデルは初回にHugging Faceからダウンロードする場合があり、以降はMacの中で処理します。素材や文字起こし結果を外部サーバーへ送る作りではありません。</p>
+
+<h2>字幕スキップと削除の使い分け</h2>
+<div class="card">
+<p><strong>字幕スキップ</strong>は、区間を残したまま字幕を出さない指定です。後から「やっぱりここ入れたい」と言われたら、スキップを外すだけで戻せます。</p>
+<p><strong>削除</strong>は、音を話し声と誤認識した区間など、そもそも要らない枠を消す操作です。削除は⌘Zで戻せます。</p>
+<p>一旦全部作ってスキップで調整し、確認後に直す、という進め方ができます。</p>
+</div>
+
+<h2>無料範囲と購入</h2>
+<p>まずは素材1分まで、無料で全部の機能を試せます。無料範囲は素材冒頭0:00〜1:00で、開始時刻が1分未満の区間が書き出し対象になり、1分をまたぐ区間は1分で切って書き出します。開始時刻が1分以降の区間は、購入するまで書き出しに含まれません。</p>
+<p>購入は買い切りの二段階課金で、月額料金はありません。議事録用¥2,600（機能制限あり）は会議録TXT／Word用RTFを素材の全範囲書き出せます。テロップ編集補助¥4,300（フル機能）は議事録用も含め、全形式を全範囲書き出せます。議事録用を購入済みの方は、差額¥1,700の追加購入でフル機能へ移れます。価格はApp Storeの表示をご覧ください。</p>
+
+<p style="margin-top:22px"><a class="btn" href="support.html">サポート・よくある質問へ</a></p>
+
+</div></main>
+<footer>
+  <div class="wrap">
+    <p class="note">自動文字起こしテロップ工房は、よろず道具箱のMac向けアプリです。認識結果の正確さを保証するものではありません。書き出し前に内容をご確認ください。</p>
+    <p class="note">Final Cut Pro、MacはApple Inc.の商標です。その他記載の製品名・エンジン名は各社の商標または登録商標です。本アプリは各社との提携・承認を示すものではありません。</p>
+    <p class="credit"><span style="display:inline-block">著作権は andy に帰属します。</span><span style="display:inline-block">無断転載を禁止します</span><span style="display:inline-block">（リンクは自由です）。</span><span style="display:inline-block">iframe等による埋め込み表示は、</span><span style="display:inline-block">埋め込み先できちんと</span><span style="display:inline-block">動作するか確認したうえで</span><span style="display:inline-block">自由です（動作は保証しません）。</span><span style="display:inline-block">プログラムの複製・転用も</span><span style="display:inline-block">禁止します。</span><span style="display:inline-block">｜© 2026 andy</span></p>
+    <p class="credit">制作：andy × 熊八 🐾</p>
+    <p class="pp-footer" style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;column-gap:4px;row-gap:2px;"><a class="pp-link" style="white-space:nowrap" href="https://yorozu-dougubako.github.io/privacy.html">プライバシーポリシー</a><a class="pp-link" style="white-space:nowrap" href="https://yorozu-dougubako.github.io/about.html">運営者情報</a><a class="pp-link" style="white-space:nowrap" href="https://forms.gle/qwDBSCjG1rgiiRdT6" target="_blank" rel="noopener">お問い合わせ・ご意見</a></p>
+  </div>
+</footer>
+</body>
+</html>

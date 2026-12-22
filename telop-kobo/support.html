@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fbf9f8">
+<meta name="color-scheme" content="light only">
+<title>サポート・よくある質問｜自動文字起こしテロップ工房｜よろず道具箱</title>
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="description" content="自動文字起こしテロップ工房のサポートとよくある質問。モデルダウンロード、処理速度、書き出し形式、購入の復元、対応Mac、お問い合わせ先。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="よろず道具箱">
+<meta property="og:title" content="サポート・よくある質問｜自動文字起こしテロップ工房">
+<meta property="og:description" content="モデルダウンロード、処理速度、書き出し形式、購入の復元、対応Mac、お問い合わせ先。">
+<meta property="og:url" content="https://yorozu-dougubako.github.io/telop-kobo/support.html">
+<link rel="canonical" href="https://yorozu-dougubako.github.io/telop-kobo/support.html">
+<meta property="og:image" content="https://yorozu-dougubako.github.io/telop-kobo/icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="telop-kobo.css?v=20261217-icontextbg">
+</head>
+<body>
+<div class="sitebar"><div class="sb-in"><a class="sb-name" href="index.html">自動文字起こしテロップ工房</a><a href="https://yorozu-dougubako.github.io/">よろず道具箱</a></div></div>
+<header>
+  <div class="wrap hero">
+    <img class="appicon" src="icon-page-512.png" alt="自動文字起こしテロップ工房 アイコン">
+    <div>
+      <h1>サポート・よくある質問</h1>
+      <p class="tagline">困った時は、まずこちらをご覧ください。解決しない場合はお問い合わせへどうぞ。</p>
+    </div>
+  </div>
+</header>
+<nav class="pagenav"><div class="wrap">
+  <a href="index.html">使い方</a>
+  <a href="support.html" aria-current="page">サポート・よくある質問</a>
+  <a href="support.html#contact">お問い合わせ</a>
+</div></nav>
+<main><div class="wrap">
+
+<h2>よくある質問</h2>
+
+<details class="fold"><summary>モデルダウンロードが終わりません</summary>
+<p>エンジンのモデルは初回使用時にHugging Faceからダウンロードする場合があります。回線状況によって時間がかかる場合があります。途中で止まった場合は、工程2認識のエンジン行から再取得を試してください。ダウンロード中はMacをスリープさせないでください。</p>
+</details>
+
+<details class="fold"><summary>処理が遅いです</summary>
+<p>処理はすべてMacの中で行うため、速度はMacの性能と素材の長さ、選んだエンジンで変わります。大きなモデルほど時間がかかります。まずは常時の2エンジンで処理し、候補が割れた区間だけ追加のエンジンを呼ぶ進め方が速く済みます。</p>
+</details>
+
+<details class="fold"><summary>書き出し形式は何がありますか</summary>
+<p>テロップ側ではFinal Cut Pro向け（FCPXML）、SRT、EDL、会議録TXT、Word用RTFの5形式へ書き出せます。会議側（録音を文字起こしする）では会議録TXTとWord用RTFだけで、FCP／EDL／SRTは表示されません。素材込みタイムラインの書き出しでは、素材は参照として入るため、編集ソフト側で再リンクが必要な場合があります。用途はメニューバーの「表示」＞「用途」で「動画のテロップを作る」と「録音を文字起こしする」を切り替えます。議事録用だけを購入済みの場合は「用途」欄は表示されず、会議側の画面に固定されます（差額の追加購入の案内は工程6の書き出しの所にある「アップグレードする」タブ一箇所だけに表示され、フル機能になると切り替えられます）。未購入の場合は工程1・2・6に「無料範囲と購入」が表示されます。未購入の無料試用とフル機能購入済みの場合は切り替えられます。工程1の名前はどちらも「読み込み」です。会議録では「時刻を付ける」「話者名を付ける」のチェックボックスで、時刻と話者名をそれぞれ付け外しできます。両方付ける、片方だけ付ける、両方外してただの文章にする、の4通りから選べます。時刻を付ける場合、開始時刻は録音開始からの経過時刻と実時刻（概算）を切り替えられます。時刻を外すと、時刻の出し方の設定は使われません。実時刻は、BWF（業務用WAV）の録音開始時刻、ファイル名／フォルダ名の録音開始日時、メタデータの作成日時、ファイル作成日時の順に基準を取ります。ICレコーダーやTeamsのようにファイル名へ録音開始日時が入る録音では、その日時を使います。Zoomの録音フォルダ名先頭の日時も読み取ります。基準日時の取り方でずれる場合があるため、画面でも書き出しファイルの見出しでも「実時刻（概算）」と明記します。メタデータやファイルの作成日時はコピーした日時や録音終了・変換時刻の場合があるため、ずれていたら工程6で録音開始日時を手で直してください。時刻データが無い素材で実時刻を選ぼうとすると、ポップアップで案内して経過時刻へ戻します。そのポップアップから録音開始日時を手で指定すれば実時刻で出せます。日付をまたぐ発言には日付も付けます。</p>
+</details>
+
+<details class="fold"><summary>購入を復元したいです</summary>
+<p>購入はApp Storeのアカウントに紐付きます。同じApple AccountでサインインしたMacでは、アプリ内の購入案内から復元できます。復元では議事録用・フル機能・フル機能への追加の3商品の権利をまとめて確認します。買い切りのため、月額料金はかかりません。課金はStoreKit（Appleの仕組み）で処理され、開発者が支払い情報を直接受け取ることはありません。</p>
+</details>
+
+<details class="fold"><summary>無料でどこまで試せますか</summary>
+<p>まずは素材1分まで、無料で全部の機能を試せます。無料範囲は素材冒頭0:00〜1:00で、開始時刻が1分未満の区間が書き出し対象になり、1分をまたぐ区間は1分で切って書き出します。開始時刻が1分以降の区間は、購入するまで書き出しに含まれません。</p><p>購入は買い切りの二段階課金です。議事録用¥2,600（機能制限あり）は会議録TXT／Word用RTFを全範囲書き出せます。テロップ編集補助¥4,300（フル機能）は議事録用も含め全形式を全範囲書き出せます。議事録用を購入済みの方は差額¥1,700の追加購入でフル機能へ移れます。価格はApp Storeの表示をご覧ください。</p>
+</details>
+
+<details class="fold"><summary>素材は外部へ送られますか</summary>
+<p>素材や文字起こし結果、編集内容は外部サーバーへ送られません。すべての処理がMacの中で完結します。編集データはお使いのMac内に保存されます。</p><p>例外として、エンジンによっては初回利用時に認識モデルをHugging Faceからダウンロードするため、その取得先へ接続します。この接続ではダウンロードに必要な範囲でIPアドレス等の通信情報が伝わる場合がありますが、素材や結果は送りません。お問い合わせはGoogleフォームで受け付け、入力された内容は問い合わせ対応のために使います。</p>
+</details>
+
+<details class="fold"><summary>対応Macを教えてください</summary>
+<p>Apple Silicon搭載Macでの使用を想定しています。モデルを複数使うため、空き容量とメモリに余裕がある環境をおすすめします。詳しい動作環境はApp Storeの掲載情報をご覧ください。</p>
+</details>
+
+<details class="fold"><summary>どんな音声ファイルを取り込めますか</summary>
+<p>WAV／MP3／M4A／AAC／FLAC／AIFF／CAFのほか、スマホ・ICレコーダー・Web会議の書き出しで出るAMR・3GA・M4B・AU・AC-3・Ogg／Opus等のマイナー形式も受け付けます。形式によっては、認識の時にMacの中で読み替えて処理します。その場合、プレビュー再生や波形が出ないことがあります。</p>
+<p>WMA、DSS／DS2／MSV等のICレコーダーのメーカー独自形式、保護付きの音声、MIDIはそのままでは取り込めません。放り込むと理由と案内が表示されます。レコーダー付属ソフト等でWAV／MP3／M4Aへ変換してから読み込んでください。これから録る場合は、録音モードをMP3にできる機種ならMP3がおすすめです。</p>
+</details>
+
+<h2 id="contact">お問い合わせ</h2>
+<div class="card">
+<p>解決しない場合は、お問い合わせフォームからご連絡ください。次の情報を添えていただくと、確認が早くなります。</p>
+<ul>
+<li>アプリのバージョンとmacOSのバージョン</li>
+<li>使っていたエンジンと、素材の長さ・形式</li>
+<li>表示されたエラーメッセージ（あればそのまま）</li>
+<li>どの工程で、どの操作をした時に起きたか</li>
+</ul>
+<p class="note">素材そのものやテロップ本文は送らないでください。確認に必要な範囲の情報だけで大丈夫です。</p>
+<p><a class="btn" href="https://forms.gle/qwDBSCjG1rgiiRdT6" target="_blank" rel="noopener">お問い合わせフォームへ</a></p>
+</div>
+
+<p style="margin-top:22px"><a href="index.html">使い方へ戻る</a></p>
+
+</div></main>
+<footer>
+  <div class="wrap">
+    <p class="note">自動文字起こしテロップ工房は、よろず道具箱のMac向けアプリです。認識結果の正確さを保証するものではありません。書き出し前に内容をご確認ください。</p>
+    <p class="note">Final Cut Pro、MacはApple Inc.の商標です。その他記載の製品名・エンジン名は各社の商標または登録商標です。本アプリは各社との提携・承認を示すものではありません。</p>
+    <p class="credit"><span style="display:inline-block">著作権は andy に帰属します。</span><span style="display:inline-block">無断転載を禁止します</span><span style="display:inline-block">（リンクは自由です）。</span><span style="display:inline-block">iframe等による埋め込み表示は、</span><span style="display:inline-block">埋め込み先できちんと</span><span style="display:inline-block">動作するか確認したうえで</span><span style="display:inline-block">自由です（動作は保証しません）。</span><span style="display:inline-block">プログラムの複製・転用も</span><span style="display:inline-block">禁止します。</span><span style="display:inline-block">｜© 2026 andy</span></p>
+    <p class="credit">制作：andy × 熊八 🐾</p>
+    <p class="pp-footer" style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;column-gap:4px;row-gap:2px;"><a class="pp-link" style="white-space:nowrap" href="https://yorozu-dougubako.github.io/privacy.html">プライバシーポリシー</a><a class="pp-link" style="white-space:nowrap" href="https://yorozu-dougubako.github.io/about.html">運営者情報</a><a class="pp-link" style="white-space:nowrap" href="https://forms.gle/qwDBSCjG1rgiiRdT6" target="_blank" rel="noopener">お問い合わせ・ご意見</a></p>
+  </div>
+</footer>
+</body>
+</html>

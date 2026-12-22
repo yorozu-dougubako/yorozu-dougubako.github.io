@@ -1,0 +1,89 @@
+/* 自動文字起こしテロップ工房 サポート・使い方ページ
+   アプリと揃えた配色：朱 #c43624 / 生成り / 黒。選択＝朱の太枠、既定スタイル＝太め白文字＋赤アウトライン */
+:root{
+  /* アクセントは朱系のみで統一（他色相は使わない） */
+  --shu:#c43624; --shu-d:#9d2c1f; --shu-l:#f0b8ac; --shu-xl:#ffc9bc;
+  --shu-line:#ecc9c0; --shu-sel:#f3c6bb; --shu-sel-d:#6e2a20;
+  /* 背景はアイコンの「文」の文字色で統一（andy指示2026-12-17）。
+     icon-page-512.pngの文字中心部の最頻値・中央値を実測：#fbf9f8（RGB 251,249,248） */
+  --kinari:#fbf9f8; --card:#ffffff;
+  --ink:#1d1a17; --mut:#6f675e; --line:#ddd0b8; --dark:#14100e; --soft:#f5efec;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+/* 背景はアイコンの文字色 #fbf9f8 で固定（andy指示2026-12-17）。端末がダークモードでもライト配色のまま表示する */
+:root{color-scheme:light only}
+body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;background:var(--kinari);color:var(--ink);font-size:15px;line-height:1.75}
+a{color:var(--shu-d)}
+a:hover{color:var(--shu)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--shu);outline-offset:2px;border-radius:4px}
+img{max-width:100%}
+ul{padding-left:1.4em}
+::selection{background:var(--shu-sel)}
+.wrap{max-width:920px;margin:0 auto;padding:0 14px}
+.sitebar{background:var(--dark);border-bottom:3px solid var(--shu)}
+.sitebar .sb-in{max-width:920px;margin:0 auto;padding:7px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.sitebar a{color:#fff;text-decoration:none;font-size:13px}
+.sitebar a:hover{color:var(--shu-l)}
+.sitebar .sb-name{font-weight:700;letter-spacing:.03em}
+/* ヘッダーもアイコンの文字色基調（andy指示2026-12-17）。暗色は細いsitebarとフッターの締まりだけに残す */
+header{background:linear-gradient(135deg,#fdfcfb,var(--kinari));color:var(--ink);padding:30px 0 26px;border-bottom:5px solid var(--shu)}
+header .hero{display:flex;gap:20px;align-items:center}
+/* アイコン周りの白枠・影は付けない（andy指示2026-12-17）。画像は余白を切り詰めたicon-page-512.png */
+header img.appicon{width:96px;height:96px;border-radius:12px;flex:none}
+header h1{margin:0;font-size:27px;letter-spacing:.03em}
+header .tagline{margin:8px 0 0;font-size:14.5px;color:#5d5348}
+header .price{margin:12px 0 0;display:flex;gap:8px;flex-wrap:wrap}
+.badge{display:inline-block;font-size:12.5px;font-weight:700;border-radius:999px;padding:3px 12px;line-height:1.7}
+.badge-shu{background:var(--shu);color:#fff}
+.badge-kinari{background:var(--kinari);color:var(--shu-d);border:1px solid var(--shu-line)}
+nav.pagenav{background:var(--soft);border-bottom:1px solid var(--line)}
+nav.pagenav .wrap{display:flex;gap:4px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+nav.pagenav a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:700;padding:6px 14px;border-radius:999px;border:2px solid transparent}
+nav.pagenav a:hover{border-color:var(--line)}
+nav.pagenav a[aria-current="page"]{border-color:var(--shu);color:var(--shu-d);background:var(--soft)}
+main{padding:22px 0 10px}
+main h2{font-size:20px;margin:30px 0 10px;padding-left:12px;border-left:6px solid var(--shu)}
+main h2:first-child{margin-top:6px}
+main h3{font-size:16px;margin:20px 0 6px}
+.lead{font-size:15.5px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0;box-shadow:0 1px 3px rgba(20,16,14,.06)}
+.card h3{margin-top:0}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+@media(max-width:640px){.steps{grid-template-columns:1fr}header .hero{flex-direction:column;align-items:flex-start}}
+.step{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.step .no{display:inline-block;background:var(--shu);color:#fff;font-weight:800;border-radius:8px;padding:1px 10px;font-size:13px}
+.step h3{margin:8px 0 4px;font-size:15.5px}
+.step p{margin:0;font-size:13.5px}
+.telop-sample{background:#222;border-radius:12px;padding:26px 16px;text-align:center;margin:14px 0}
+.telop-sample .t{font-size:24px;font-weight:800;color:#fff;letter-spacing:.04em;
+  text-shadow:2px 0 0 var(--shu),-2px 0 0 var(--shu),0 2px 0 var(--shu),0 -2px 0 var(--shu),2px 2px 0 var(--shu),-2px -2px 0 var(--shu),2px -2px 0 var(--shu),-2px 2px 0 var(--shu)}
+.telop-sample .cap{color:var(--shu-l);margin-top:10px;font-size:12.5px}
+table{border-collapse:collapse;width:100%;margin:12px 0;background:#fff}
+th,td{border:1px solid var(--line);padding:8px 10px;font-size:13.5px;text-align:left;vertical-align:top}
+th{background:var(--soft)}
+details.fold{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}
+details.fold summary{font-weight:700;cursor:pointer}
+details.fold p{margin:8px 0 2px;font-size:14px}
+details.workflow summary{font-size:15.5px;color:var(--shu-d)}
+details.workflow .wf-lead{color:var(--mut)}
+details.workflow ol{margin:10px 0;padding-left:1.6em;font-size:14px}
+details.workflow li{margin:8px 0}
+details.workflow .wf-tip{background:var(--soft);border-left:4px solid var(--shu);border-radius:6px;padding:8px 12px}
+.note{font-size:12.5px;color:var(--mut)}
+.caution{background:var(--soft);border:1px solid var(--shu-line);border-radius:12px;padding:14px 16px;margin:14px 0;font-size:14px}
+.btn{display:inline-block;background:var(--shu);color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:10px 22px}
+.btn:hover{background:var(--shu-d)}
+footer{margin:30px 0 0;background:var(--dark);color:#d8ccc4}
+footer .wrap{padding-top:18px;padding-bottom:18px}
+footer .note{color:#a99a90}
+footer .credit{margin:8px 0 0;font-size:13px;color:#fff}
+.pp-footer a{color:var(--shu-l)}
+
+/* 画面イメージ図は画像（実画面再現モックをレンダリングしたPNG）。
+   ページ幅に収めて表示し、タップ／クリックで原寸拡大（andy指示2026-12-18）。
+   文字起こし本文は無記名の例文に置き換え済み */
+figure.mockfig{margin:16px 0}
+figure.mockfig figcaption{font-size:12.5px;color:var(--mut);margin-top:6px;text-align:center}
+a.mockzoom{display:block;cursor:zoom-in}
+img.mockimg{display:block;width:100%;height:auto;border:1px solid #2c2f36;border-radius:12px;box-shadow:0 2px 10px rgba(20,16,14,.18);background:#17191f}
