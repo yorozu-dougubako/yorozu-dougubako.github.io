@@ -7,8 +7,8 @@
 try{
  if(location.hostname==="yorozu-dougubako.github.io"&&!navigator.doNotTrack){
   var ydHit=JSON.stringify({p:location.pathname});
-  if(navigator.sendBeacon){navigator.sendBeacon("https://yorozu-counter.wankodo01.workers.dev/hit",new Blob([ydHit],{type:"application/json"}));}
-  else{fetch("https://yorozu-counter.wankodo01.workers.dev/hit",{method:"POST",headers:{"Content-Type":"application/json"},body:ydHit,keepalive:true}).catch(function(){});}
+  if(navigator.sendBeacon){navigator.sendBeacon("https://yorozu-counter.wankodo01.workers.dev/hit",new Blob([ydHit],{type:"text/plain"}));}
+  else{fetch("https://yorozu-counter.wankodo01.workers.dev/hit",{method:"POST",headers:{"Content-Type":"text/plain"},body:ydHit,keepalive:true}).catch(function(){});}
  }
 }catch(e){}
 var TOOLS=null,COUNT=569,DATA_URL="https://yorozu-dougubako.github.io/all-tools-data.js?v=d6921e5071",loading=false,loadFailed=false;
