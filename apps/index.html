@@ -60,9 +60,6 @@ h2{margin:0;font-size:30px;letter-spacing:.14em;text-indent:.14em;font-weight:70
 .dots{position:fixed;bottom:22px;left:0;right:0;display:flex;gap:10px;justify-content:center;z-index:5;pointer-events:none}
 .dots span{width:8px;height:8px;border-radius:50%;background:var(--line);transition:background .2s}
 .dots span.on{background:var(--shu)}
-.shot{width:min(880px,58vw);max-width:100%;border-radius:10px;border:1px solid var(--line);box-shadow:0 18px 44px rgba(42,33,24,.22)}
-.wide{max-width:1240px;display:flex;align-items:center;gap:56px;text-align:left}
-.wide .txt{flex:0 0 340px;text-align:center}
 .credit{font-size:12px;color:var(--mut);margin:6px 0;font-family:"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.9}
 .credit a{color:var(--mut)}
 @media(max-width:640px){h1{font-size:32px}h2{font-size:23px}.appicon{width:104px;height:104px}}
@@ -73,9 +70,6 @@ h2{margin:0;font-size:30px;letter-spacing:.14em;text-indent:.14em;font-weight:70
   .panel{flex:none;width:100%;min-height:calc(100svh - 41px);padding:48px 24px 64px}
   .hint{display:none}
   .dots{display:none}
-  .wide{flex-direction:column;gap:28px}
-  .wide .txt{flex:none}
-  .shot{width:100%}
 }
 </style>
 </head>
@@ -94,16 +88,13 @@ h2{margin:0;font-size:30px;letter-spacing:.14em;text-indent:.14em;font-weight:70
   </section>
 
   <section class="panel">
-    <div class="inner wide">
-      <div class="txt">
+    <div class="inner">
       <p class="en">Telop</p>
       <p class="no">( 01 )</p>
       <img class="appicon" src="icon-telop-512.png" alt="自動文字起こしテロップ工房 アイコン">
       <h2>自動文字起こし<br>テロップ工房</h2>
       <p class="desc">動画のテロップ作成と会議録音の文字起こし。複数の音声認識エンジンが候補を出し、割れた区間だけあなたが決めます。</p>
       <a class="status" href="../telop-kobo/">説明・使い方を見る</a>
-      </div>
-      <img class="shot" src="telop-screen.webp" alt="自動文字起こしテロップ工房の比較画面">
     </div>
   </section>
 
