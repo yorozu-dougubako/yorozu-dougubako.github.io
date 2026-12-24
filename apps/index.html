@@ -22,11 +22,11 @@
 *{box-sizing:border-box}
 html,body{margin:0;padding:0;height:100%}
 body{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;color:var(--ink);line-height:1.9;overflow:hidden;background:var(--kinari)}
-body::before{content:"";position:fixed;inset:0;z-index:-1;
+body::before{content:"";position:fixed;top:0;left:0;width:100vw;height:100lvh;z-index:-1;
 background:
  radial-gradient(circle at 20% 10%,rgba(185,138,62,.10),transparent 40%),
  radial-gradient(circle at 85% 30%,rgba(196,54,36,.06),transparent 45%),
- url("washi.webp?v=4") center/cover no-repeat,
+ url("washi.webp?v=5") center/cover no-repeat,
  var(--kinari)}
 a{color:var(--shu-d)}
 .sitebar{background:#1d1712;border-bottom:3px solid var(--shu);position:relative;z-index:5}
@@ -34,7 +34,7 @@ a{color:var(--shu-d)}
 .sitebar a{color:#f3e9d7;text-decoration:none;font-size:13px;letter-spacing:.12em}
 .sitebar a:hover{color:#f0b8ac}
 .sitebar .sb-name{font-weight:700}
-.track{display:flex;height:calc(100dvh - 41px);overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.track{display:flex;height:calc(100svh - 41px);overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
 .track::-webkit-scrollbar{display:none}
 .panel{flex:0 0 100vw;scroll-snap-align:start;display:flex;align-items:center;justify-content:center;padding:32px 24px;position:relative}
 .panel .inner{max-width:620px;text-align:center}
@@ -64,7 +64,7 @@ h2{margin:0;font-size:30px;letter-spacing:.14em;text-indent:.14em;font-weight:70
 @media(max-width:760px){
   body{overflow:auto}
   .track{flex-direction:column;height:auto;overflow-x:hidden;overflow-y:visible;scroll-snap-type:none}
-  .panel{flex:none;width:100%;min-height:calc(100dvh - 41px);padding:48px 24px 64px}
+  .panel{flex:none;width:100%;min-height:calc(100svh - 41px);padding:48px 24px 64px}
   .hint{display:none}
   .dots{display:none}
 }
