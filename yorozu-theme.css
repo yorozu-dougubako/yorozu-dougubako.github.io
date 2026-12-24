@@ -313,6 +313,17 @@ html[data-yd-theme="shinto"] .ido-theme-switch button{color:#6f6a60}
 html[data-yd-theme="shinto"] .ido-theme-switch button[aria-pressed="true"]{color:#faf8f2}
 /* 選択中セグメントは地が透明化するページがあるため文字色をアクセントにする */
 .seg button.on{color:var(--accent,#0b5cad)}
+/* 狭い画面ではヘッダー右上の絶対配置トグルを通常配置へ落とし、
+   中央タイトルに被らないようにする（総合トップ、REDで顕著）。
+   サイトバー内のトグルは折り返しを許して窮屈な重なりを防ぐ。 */
+@media (max-width:640px){
+  header .ido-theme-switch.hdr-switch{
+    position:static; width:max-content; max-width:100%;
+    margin:0 0 16px auto;
+  }
+  .sitebar .sb-in,.ido-sitebar .sb-in{flex-wrap:wrap}
+  .sitenav .sn-in{flex-wrap:wrap}
+}
 
 /* DEF: 補助文字と濃い琥珀を一段濃く（4.47:1→5.36:1、3.01:1→4.90:1） */
 html:not([data-theme="andy"]):not([data-yd-theme="shinto"]):not([data-yd-darkdef]){
