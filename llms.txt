@@ -4,654 +4,654 @@
 
 ## 移動シミュレーター
 
-> 電車・高速道路・レンタカー・引っ越しなど、移動の料金と時間を計算する無料ツール集。 詳細な一覧は [移動シミュレーターのllms.txt](https://yorozu-dougubako.github.io/mobility-simulator/llms.txt) にあります。
+> 電車・高速道路・レンタカー・引っ越しなど、移動の料金と時間を計算する無料ツール集。 詳細な一覧は [移動シミュレーターのllms.txt](https://yorozu-dougubako.com/mobility-simulator/llms.txt) にあります。
 
-- [移動シミュレーター｜車系ツール](https://yorozu-dougubako.github.io/mobility-simulator/car.html): 車での移動にかかる料金を試算するツール集です。カーシェア、高速道路、ガソリン代、EV電気代、駐車場、タクシー、マイカー比較、レンタカーの8本を用意しています。
-- [移動シミュレーター｜EV電気代計算シミュレーター](https://yorozu-dougubako.github.io/mobility-simulator/ev.html): EV電気代計算シミュレーター。走行距離・電費・電気の単価を入れるだけで、往復の電気代、使用電力量、1人あたり、通勤の月額・年額、ガソリン車との差額まで無料で試算できます。
-- [移動シミュレーター｜ガソリン代計算シミュレーター](https://yorozu-dougubako.github.io/mobility-simulator/gasoline.html): ガソリン代計算シミュレーター。走行距離・燃費・ガソリン単価を入れるだけで、往復のガソリン代、使用量、1人あたり、通勤の月額・年額まで無料で試算できます。
-- [移動シミュレーター｜高速料金シミュレーター](https://yorozu-dougubako.github.io/mobility-simulator/highway.html): 高速道路の通行料金を無料で試算。全231路線・1,862か所のIC・出入口から入口と出口を選ぶだけで、ETC割引・深夜割引・休日割引を自動判定して計算します。首都高など別体系にも対応。
-- [移動シミュレーター](https://yorozu-dougubako.github.io/mobility-simulator/): 移動にかかる料金を無料で試算できるツール集。タイムズカー・高速道路（全231路線）・電車（全598路線）に加え、ガソリン代・EV電気代・駐車場・タクシー・定期代・マイカー比較・レンタカーまで。行程カゴで1日の移動合計と割り勘が出せます。
-- [移動シミュレーター｜免許更新の予約空きまとめ](https://yorozu-dougubako.github.io/mobility-simulator/menkyo.html): 警視庁の運転免許更新予約サイトで、複数会場の空き状況カレンダーを1つの表にまとめて見るためのブックマークレットです。実際の予約サイトでカレンダー表示に使われるデータ（カレンダーAPI）から、全17会場分を読み取ってまとめます。
-- [移動シミュレーター｜マイカー維持費 vs カーシェア比較シミュレーター](https://yorozu-dougubako.github.io/mobility-simulator/owncar.html): マイカー維持費 vs カーシェア比較シミュレーター。車両価格・税金・保険・車検・駐車場代などの維持費と、カーシェアの利用料金を比べて、年額・月額と損益分岐（月に何回までならカーシェアが安いか）まで無料で試算できます。
-- [移動シミュレーター｜駐車場料金計算シミュレーター](https://yorozu-dougubako.github.io/mobility-simulator/parking.html): 駐車場の料金体系（基本料金・無料時間・最大料金）を入れるだけで、駐車料金を試算できる無料ツール。周辺の駐車場を地図で探せる試作機能つき。行程カゴ対応。
-- [移動シミュレーター｜定期代お得度チェックシミュレーター](https://yorozu-dougubako.github.io/mobility-simulator/pass.html): 片道運賃と定期代を入れるだけで、定期券と都度払いのどちらがお得か、月に何日乗れば元が取れるかを試算できる無料ツール。1か月・3か月・6か月定期の比較対応。
-- [移動シミュレーター｜電車系ツール](https://yorozu-dougubako.github.io/mobility-simulator/rail.html): 電車での移動に役立つツール集です。電車・新幹線の運賃シミュレーターと、定期代のお得度チェックの2本を用意しています。
-- [移動シミュレーター｜レンタカー料金シミュレーター（会社別・全部入り総額）](https://yorozu-dougubako.github.io/mobility-simulator/rental.html): レンタカー料金シミュレーター。トヨタ・ニッポン・オリックス・タイムズ・ニコニコの5社から会社とクラスを選び、割引・補償・オプションまで全部入りの支払総額を試算できます。各社の公式料金表に基づく計算です。
-- [移動シミュレーター｜タクシー料金計算シミュレーター](https://yorozu-dougubako.github.io/mobility-simulator/taxi.html): タクシー運賃を地区別の運賃表（初乗り・加算）から試算できる無料ツール。全国79地区のプリセット、深夜割増・低速時間の換算・迎車料金・割り勘対応。行程カゴ対応。
-- [移動シミュレーター｜タイムズカー料金シミュレーター](https://yorozu-dougubako.github.io/mobility-simulator/timescar.html): タイムズカーの利用料金を無料で試算。時間料金・最大時間料金・ナイトパックを自動で比べて最安の組み合わせを計算します。車両クラス、安心補償、給油・洗車、ステージ割引、チケットにも対応。
-- [移動シミュレーター｜電車・新幹線シミュレーター](https://yorozu-dougubako.github.io/mobility-simulator/train.html): 電車・新幹線の運賃を無料で試算。全598路線を収録し、在来線・有料特急・新幹線の運賃計算、駅の時刻表、発車までのカウントダウン表示に対応。私鉄・地下鉄・ケーブルカー・ロープウェイも収録。
+- [移動シミュレーター｜車系ツール](https://yorozu-dougubako.com/mobility-simulator/car.html): 車での移動にかかる料金を試算するツール集です。カーシェア、高速道路、ガソリン代、EV電気代、駐車場、タクシー、マイカー比較、レンタカーの8本を用意しています。
+- [移動シミュレーター｜EV電気代計算シミュレーター](https://yorozu-dougubako.com/mobility-simulator/ev.html): EV電気代計算シミュレーター。走行距離・電費・電気の単価を入れるだけで、往復の電気代、使用電力量、1人あたり、通勤の月額・年額、ガソリン車との差額まで無料で試算できます。
+- [移動シミュレーター｜ガソリン代計算シミュレーター](https://yorozu-dougubako.com/mobility-simulator/gasoline.html): ガソリン代計算シミュレーター。走行距離・燃費・ガソリン単価を入れるだけで、往復のガソリン代、使用量、1人あたり、通勤の月額・年額まで無料で試算できます。
+- [移動シミュレーター｜高速料金シミュレーター](https://yorozu-dougubako.com/mobility-simulator/highway.html): 高速道路の通行料金を無料で試算。全231路線・1,862か所のIC・出入口から入口と出口を選ぶだけで、ETC割引・深夜割引・休日割引を自動判定して計算します。首都高など別体系にも対応。
+- [移動シミュレーター](https://yorozu-dougubako.com/mobility-simulator/): 移動にかかる料金を無料で試算できるツール集。タイムズカー・高速道路（全231路線）・電車（全598路線）に加え、ガソリン代・EV電気代・駐車場・タクシー・定期代・マイカー比較・レンタカーまで。行程カゴで1日の移動合計と割り勘が出せます。
+- [移動シミュレーター｜免許更新の予約空きまとめ](https://yorozu-dougubako.com/mobility-simulator/menkyo.html): 警視庁の運転免許更新予約サイトで、複数会場の空き状況カレンダーを1つの表にまとめて見るためのブックマークレットです。実際の予約サイトでカレンダー表示に使われるデータ（カレンダーAPI）から、全17会場分を読み取ってまとめます。
+- [移動シミュレーター｜マイカー維持費 vs カーシェア比較シミュレーター](https://yorozu-dougubako.com/mobility-simulator/owncar.html): マイカー維持費 vs カーシェア比較シミュレーター。車両価格・税金・保険・車検・駐車場代などの維持費と、カーシェアの利用料金を比べて、年額・月額と損益分岐（月に何回までならカーシェアが安いか）まで無料で試算できます。
+- [移動シミュレーター｜駐車場料金計算シミュレーター](https://yorozu-dougubako.com/mobility-simulator/parking.html): 駐車場の料金体系（基本料金・無料時間・最大料金）を入れるだけで、駐車料金を試算できる無料ツール。周辺の駐車場を地図で探せる試作機能つき。行程カゴ対応。
+- [移動シミュレーター｜定期代お得度チェックシミュレーター](https://yorozu-dougubako.com/mobility-simulator/pass.html): 片道運賃と定期代を入れるだけで、定期券と都度払いのどちらがお得か、月に何日乗れば元が取れるかを試算できる無料ツール。1か月・3か月・6か月定期の比較対応。
+- [移動シミュレーター｜電車系ツール](https://yorozu-dougubako.com/mobility-simulator/rail.html): 電車での移動に役立つツール集です。電車・新幹線の運賃シミュレーターと、定期代のお得度チェックの2本を用意しています。
+- [移動シミュレーター｜レンタカー料金シミュレーター（会社別・全部入り総額）](https://yorozu-dougubako.com/mobility-simulator/rental.html): レンタカー料金シミュレーター。トヨタ・ニッポン・オリックス・タイムズ・ニコニコの5社から会社とクラスを選び、割引・補償・オプションまで全部入りの支払総額を試算できます。各社の公式料金表に基づく計算です。
+- [移動シミュレーター｜タクシー料金計算シミュレーター](https://yorozu-dougubako.com/mobility-simulator/taxi.html): タクシー運賃を地区別の運賃表（初乗り・加算）から試算できる無料ツール。全国79地区のプリセット、深夜割増・低速時間の換算・迎車料金・割り勘対応。行程カゴ対応。
+- [移動シミュレーター｜タイムズカー料金シミュレーター](https://yorozu-dougubako.com/mobility-simulator/timescar.html): タイムズカーの利用料金を無料で試算。時間料金・最大時間料金・ナイトパックを自動で比べて最安の組み合わせを計算します。車両クラス、安心補償、給油・洗車、ステージ割引、チケットにも対応。
+- [移動シミュレーター｜電車・新幹線シミュレーター](https://yorozu-dougubako.com/mobility-simulator/train.html): 電車・新幹線の運賃を無料で試算。全598路線を収録し、在来線・有料特急・新幹線の運賃計算、駅の時刻表、発車までのカウントダウン表示に対応。私鉄・地下鉄・ケーブルカー・ロープウェイも収録。
 
 ## お金計算ツール集
 
-> 帳簿・請求書・奨学金・通信費や光熱費など、お金の計算をする無料ツール集。 詳細な一覧は [お金計算ツール集のllms.txt](https://yorozu-dougubako.github.io/money-tools/llms.txt) にあります。
+> 帳簿・請求書・奨学金・通信費や光熱費など、お金の計算をする無料ツール集。 詳細な一覧は [お金計算ツール集のllms.txt](https://yorozu-dougubako.com/money-tools/llms.txt) にあります。
 
-- [帳簿ツール（法人用・法人税申告補助）](https://yorozu-dougubako.github.io/money-tools/bookkeeping-corp.html): 入ってきたお金と出ていくお金を入力するだけで、法人の複式簿記の帳簿と法人税申告書（別表）への転記ガイドが作れる無料ツール。データはこの端末の中だけに保存されます。
-- [帳簿ツール（確定申告補助）](https://yorozu-dougubako.github.io/money-tools/bookkeeping.html): 入ってきたお金と出ていくお金を入力するだけで、複式簿記の帳簿と確定申告への転記ガイドが作れる無料ツール。データはこの端末の中だけに保存されます。
-- [電気代 比較・試算ツール｜お金計算ツール集](https://yorozu-dougubako.github.io/money-tools/denki.html): 契約アンペアと月の使用量を入れるだけ。全国の大手電力会社の従量電灯プランの月額を、各社の公式料金表で確認した単価（税込）で安い順に比較します。
-- [ガス代 比較・試算ツール｜お金計算ツール集](https://yorozu-dougubako.github.io/money-tools/gas.html): 月のガス使用量（m³）を入れるだけで、全国の都市ガス会社の一般契約の月額を安い順に比較。LPガス（プロパンガス）の全国平均の目安試算つき。料金は各社の公式料金表の基準単位料金（原料費調整なし）で計算します。
-- [お金計算ツール集](https://yorozu-dougubako.github.io/money-tools/): 確定申告の帳簿ツールや奨学金返済シミュレーターなど、お金まわりの計算ツールを集めた無料ページです。
-- [インターネット料金比較ツール｜お金計算ツール集](https://yorozu-dougubako.github.io/money-tools/internet.html): 住居タイプと「お家でやりたいこと」のチェックで選ぶ自宅インターネット料金比較。郵便番号・都道府県を入れると、その地域で提供されている回線だけに絞り込めます。各社の公式ページで確認した通常月額（税込）だけで比較します。スマホとのセット割の適用後参考額も表示します。
-- [見積書・請求書・領収書 作成ツール｜お金計算ツール集](https://yorozu-dougubako.github.io/money-tools/invoice.html): 見積書と請求書と領収書を作ってそのままPDFで保存できるツール。源泉徴収（10.21%）は行ごとに、消費税（行ごと切り捨て）を自動計算し、目標の請求総額や税込単価から逆算して単価を決めることもできます。入力内容はブラウザ内に保存され、外部に送られるのは住所検索の時の郵便番号だけです。
-- [携帯料金比較ツール｜お金計算ツール集](https://yorozu-dougubako.github.io/money-tools/mobile.html): データ使用量と「やりたいこと」のチェックで選ぶ携帯料金比較。各社の公式ページで確認した通常月額（税込）だけで比較します。
-- [引っ越し費用の目安｜お金計算ツール集](https://yorozu-dougubako.github.io/money-tools/moving.html): 引っ越し費用の目安シミュレーター。世帯人数・荷物量・移動距離・時期（通常期／繁忙期）とオプションを入れるだけで、引っ越し料金の相場の目安と安め〜高めの幅まで無料で試算できます。
-- [奨学金返済シミュレーター](https://yorozu-dougubako.github.io/money-tools/scholarship.html): 奨学金を借りる前に、毎月の返還額・返還総額・利息・完済時の年齢が分かる無料シミュレーター。日本学生支援機構（JASSO）のルールに基づく目安計算です。
-- [水道代 比較・試算ツール｜お金計算ツール集](https://yorozu-dougubako.github.io/money-tools/suido.html): 口径と月の使用量を入れるだけで、全国74都市の水道代（水道料金＋下水道使用料）を安い順に比較。郵便番号や住所を入れると、お住まいの都市だけに絞り込むこともできます。各自治体の公式料金表で確認した料金だけで試算し、単価表を確認できなかった主要11市は料金を載せず案内を表示します。
+- [帳簿ツール（法人用・法人税申告補助）](https://yorozu-dougubako.com/money-tools/bookkeeping-corp.html): 入ってきたお金と出ていくお金を入力するだけで、法人の複式簿記の帳簿と法人税申告書（別表）への転記ガイドが作れる無料ツール。データはこの端末の中だけに保存されます。
+- [帳簿ツール（確定申告補助）](https://yorozu-dougubako.com/money-tools/bookkeeping.html): 入ってきたお金と出ていくお金を入力するだけで、複式簿記の帳簿と確定申告への転記ガイドが作れる無料ツール。データはこの端末の中だけに保存されます。
+- [電気代 比較・試算ツール｜お金計算ツール集](https://yorozu-dougubako.com/money-tools/denki.html): 契約アンペアと月の使用量を入れるだけ。全国の大手電力会社の従量電灯プランの月額を、各社の公式料金表で確認した単価（税込）で安い順に比較します。
+- [ガス代 比較・試算ツール｜お金計算ツール集](https://yorozu-dougubako.com/money-tools/gas.html): 月のガス使用量（m³）を入れるだけで、全国の都市ガス会社の一般契約の月額を安い順に比較。LPガス（プロパンガス）の全国平均の目安試算つき。料金は各社の公式料金表の基準単位料金（原料費調整なし）で計算します。
+- [お金計算ツール集](https://yorozu-dougubako.com/money-tools/): 確定申告の帳簿ツールや奨学金返済シミュレーターなど、お金まわりの計算ツールを集めた無料ページです。
+- [インターネット料金比較ツール｜お金計算ツール集](https://yorozu-dougubako.com/money-tools/internet.html): 住居タイプと「お家でやりたいこと」のチェックで選ぶ自宅インターネット料金比較。郵便番号・都道府県を入れると、その地域で提供されている回線だけに絞り込めます。各社の公式ページで確認した通常月額（税込）だけで比較します。スマホとのセット割の適用後参考額も表示します。
+- [見積書・請求書・領収書 作成ツール｜お金計算ツール集](https://yorozu-dougubako.com/money-tools/invoice.html): 見積書と請求書と領収書を作ってそのままPDFで保存できるツール。源泉徴収（10.21%）は行ごとに、消費税（行ごと切り捨て）を自動計算し、目標の請求総額や税込単価から逆算して単価を決めることもできます。入力内容はブラウザ内に保存され、外部に送られるのは住所検索の時の郵便番号だけです。
+- [携帯料金比較ツール｜お金計算ツール集](https://yorozu-dougubako.com/money-tools/mobile.html): データ使用量と「やりたいこと」のチェックで選ぶ携帯料金比較。各社の公式ページで確認した通常月額（税込）だけで比較します。
+- [引っ越し費用の目安｜お金計算ツール集](https://yorozu-dougubako.com/money-tools/moving.html): 引っ越し費用の目安シミュレーター。世帯人数・荷物量・移動距離・時期（通常期／繁忙期）とオプションを入れるだけで、引っ越し料金の相場の目安と安め〜高めの幅まで無料で試算できます。
+- [奨学金返済シミュレーター](https://yorozu-dougubako.com/money-tools/scholarship.html): 奨学金を借りる前に、毎月の返還額・返還総額・利息・完済時の年齢が分かる無料シミュレーター。日本学生支援機構（JASSO）のルールに基づく目安計算です。
+- [水道代 比較・試算ツール｜お金計算ツール集](https://yorozu-dougubako.com/money-tools/suido.html): 口径と月の使用量を入れるだけで、全国74都市の水道代（水道料金＋下水道使用料）を安い順に比較。郵便番号や住所を入れると、お住まいの都市だけに絞り込むこともできます。各自治体の公式料金表で確認した料金だけで試算し、単価表を確認できなかった主要11市は料金を載せず案内を表示します。
 
 ## 占いツール集
 
-> タロット・生年月日占い・六曜・夢占いなど、伝統的ルールに基づく無料の占いツール集。 詳細な一覧は [占いツール集のllms.txt](https://yorozu-dougubako.github.io/uranai/llms.txt) にあります。
+> タロット・生年月日占い・六曜・夢占いなど、伝統的ルールに基づく無料の占いツール集。 詳細な一覧は [占いツール集のllms.txt](https://yorozu-dougubako.com/uranai/llms.txt) にあります。
 
-- [エンジェルナンバー｜占いツール集](https://yorozu-dougubako.github.io/uranai/angel.html): 今日のエンジェルナンバーを日替わりで表示する無料ツール。よく見る数字の意味も検索できます。ゾロ目・連番など32種の数字の意味を収録。
-- [生年月日占い総合｜占いツール集](https://yorozu-dougubako.github.io/uranai/birthday-matome.html): 生年月日を入れるだけで、数秘術・四柱推命・算命学・九星気学・六星占術・宿曜・マヤ暦・ホロスコープ・星座占い・バースデー占い・干支・風水（命卦）・誕生石・相性診断の14の占い結果を一覧で表示する無料ツール。
-- [今日の血液型占い｜占いツール集](https://yorozu-dougubako.github.io/uranai/blood.html): A型・B型・O型・AB型の今日の運勢と、4つの血液型の今日のランキングを出す無料の血液型占い。結果は1日固定です。
-- [水晶占い｜占いツール集](https://yorozu-dougubako.github.io/uranai/crystal.html): 水晶玉に映る今日の情景から運勢を読み解く無料の水晶占い。モチーフ15種×今日への一言を日替わりで表示します。
-- [サイコロ占い｜占いツール集](https://yorozu-dougubako.github.io/uranai/dice.html): サイコロ3個を振って合計の数字で運勢を占う無料のサイコロ占い。出た目の合計3〜18で今日の流れが分かります。ゾロ目には特別メッセージ付き。
-- [夢占い｜占いツール集](https://yorozu-dougubako.github.io/uranai/dream.html): 見た夢のキーワードから意味を引ける無料の夢占い辞典。蛇・歯が抜ける・追いかけられるなど、よく見る夢のモチーフを90語以上収録しています。
-- [易占い｜占いツール集](https://yorozu-dougubako.github.io/uranai/eki.html): コイン3枚を6回投げて卦を立てる無料の易占い（易経）ツール。本卦・変爻・変卦まで出す本格派の目安占いです。
-- [花占い｜占いツール集](https://yorozu-dougubako.github.io/uranai/hana.html): 花びらを1枚ずつちぎって「好き・嫌い」を数える、昔ながらの花占い。今日の花びらの枚数は日替わりです。
-- [占いツール集](https://yorozu-dougubako.github.io/uranai/): タロット1枚引きやおみくじ、生年月日占い総合、星座占いなど、毎日の占いツールを集めた無料ページです。
-- [月齢占い｜占いツール集](https://yorozu-dougubako.github.io/uranai/moon.html): 今日の月齢・月の形と、今の月に沿った運勢を出す無料の月齢占いツール。前日・翌日の月も見られます。
-- [今日のおみくじ｜占いツール集](https://yorozu-dougubako.github.io/uranai/omikuji.html): 1日1回、今日の運勢を引く無料おみくじ。大吉から大凶までの総合運と、願い事・恋愛・仕事・金運・健康の運勢、ラッキーアイテムとラッキーカラーをお知らせします。
-- [ワンオラクル｜占いツール集](https://yorozu-dougubako.github.io/uranai/oracle.html): 今日の1枚を引くオラクルカード風の無料占い。30枚のオリジナルカードから、日替わりであなたへのメッセージを届けます。
-- [ペンデュラム占い｜占いツール集](https://yorozu-dougubako.github.io/uranai/pendulum.html): はい・いいえで答える振り子（ペンデュラム）占い。質問を思い浮かべてボタンを押すと、振り子の揺れ方で答えを示します。何度でも占い直せます。
-- [携帯番号占い｜占いツール集](https://yorozu-dougubako.github.io/uranai/phone.html): 携帯番号の下4桁の合計（0〜36）で運勢を占う無料の携帯番号占い。吉数・凶数、大吉数（15・24・31・32）とサポートナンバーが分かります。
-- [トランプ占い｜占いツール集](https://yorozu-dougubako.github.io/uranai/playingcards.html): 52枚のトランプから今日の1枚を引く無料のカード占い。その日1日固定の結果で、カードの意味と今日への一言をお伝えします。
-- [六曜カレンダー｜占いツール集](https://yorozu-dougubako.github.io/uranai/rokuyo.html): 大安・仏滅・友引など六曜が分かる月表示カレンダー。旧暦から正確に算出し、日をタップすると六曜の意味と向いていることが分かります。対応範囲は2025年〜2027年です。
-- [今日のルーン占い｜占いツール集](https://yorozu-dougubako.github.io/uranai/rune.html): エルダー・フサルク24ルーンから、今日のあなたへの1文字を引く無料ルーン占い。結果は1日固定です。
-- [姓名判断｜占いツール集](https://yorozu-dougubako.github.io/uranai/seimei.html): 姓と名の画数から五格（天格・人格・地格・外格・総格）と吉凶を出す無料の姓名判断ツール。収録外の文字は画数を手入力して計算できます。
-- [タロット占い（1枚引き・3枚引き・ケルト十字）｜占いツール集](https://yorozu-dougubako.github.io/uranai/tarot.html): 大アルカナ22枚の無料タロット占い。日替わりの「今日の1枚引き」、過去・現在・未来の流れを読む「3枚引き」、10枚でじっくり読む本格スプレッド「ケルト十字」を切り替えて使えます。
-- [星座占い｜占いツール集](https://yorozu-dougubako.github.io/uranai/zodiac.html): 12星座の今日の運勢ランキング。その日の惑星の位置を天体計算で求め、星座との角度関係（アスペクト）から運勢を判定しています。一言コメント、ラッキーカラーとラッキーナンバーつき。
+- [エンジェルナンバー｜占いツール集](https://yorozu-dougubako.com/uranai/angel.html): 今日のエンジェルナンバーを日替わりで表示する無料ツール。よく見る数字の意味も検索できます。ゾロ目・連番など32種の数字の意味を収録。
+- [生年月日占い総合｜占いツール集](https://yorozu-dougubako.com/uranai/birthday-matome.html): 生年月日を入れるだけで、数秘術・四柱推命・算命学・九星気学・六星占術・宿曜・マヤ暦・ホロスコープ・星座占い・バースデー占い・干支・風水（命卦）・誕生石・相性診断の14の占い結果を一覧で表示する無料ツール。
+- [今日の血液型占い｜占いツール集](https://yorozu-dougubako.com/uranai/blood.html): A型・B型・O型・AB型の今日の運勢と、4つの血液型の今日のランキングを出す無料の血液型占い。結果は1日固定です。
+- [水晶占い｜占いツール集](https://yorozu-dougubako.com/uranai/crystal.html): 水晶玉に映る今日の情景から運勢を読み解く無料の水晶占い。モチーフ15種×今日への一言を日替わりで表示します。
+- [サイコロ占い｜占いツール集](https://yorozu-dougubako.com/uranai/dice.html): サイコロ3個を振って合計の数字で運勢を占う無料のサイコロ占い。出た目の合計3〜18で今日の流れが分かります。ゾロ目には特別メッセージ付き。
+- [夢占い｜占いツール集](https://yorozu-dougubako.com/uranai/dream.html): 見た夢のキーワードから意味を引ける無料の夢占い辞典。蛇・歯が抜ける・追いかけられるなど、よく見る夢のモチーフを90語以上収録しています。
+- [易占い｜占いツール集](https://yorozu-dougubako.com/uranai/eki.html): コイン3枚を6回投げて卦を立てる無料の易占い（易経）ツール。本卦・変爻・変卦まで出す本格派の目安占いです。
+- [花占い｜占いツール集](https://yorozu-dougubako.com/uranai/hana.html): 花びらを1枚ずつちぎって「好き・嫌い」を数える、昔ながらの花占い。今日の花びらの枚数は日替わりです。
+- [占いツール集](https://yorozu-dougubako.com/uranai/): タロット1枚引きやおみくじ、生年月日占い総合、星座占いなど、毎日の占いツールを集めた無料ページです。
+- [月齢占い｜占いツール集](https://yorozu-dougubako.com/uranai/moon.html): 今日の月齢・月の形と、今の月に沿った運勢を出す無料の月齢占いツール。前日・翌日の月も見られます。
+- [今日のおみくじ｜占いツール集](https://yorozu-dougubako.com/uranai/omikuji.html): 1日1回、今日の運勢を引く無料おみくじ。大吉から大凶までの総合運と、願い事・恋愛・仕事・金運・健康の運勢、ラッキーアイテムとラッキーカラーをお知らせします。
+- [ワンオラクル｜占いツール集](https://yorozu-dougubako.com/uranai/oracle.html): 今日の1枚を引くオラクルカード風の無料占い。30枚のオリジナルカードから、日替わりであなたへのメッセージを届けます。
+- [ペンデュラム占い｜占いツール集](https://yorozu-dougubako.com/uranai/pendulum.html): はい・いいえで答える振り子（ペンデュラム）占い。質問を思い浮かべてボタンを押すと、振り子の揺れ方で答えを示します。何度でも占い直せます。
+- [携帯番号占い｜占いツール集](https://yorozu-dougubako.com/uranai/phone.html): 携帯番号の下4桁の合計（0〜36）で運勢を占う無料の携帯番号占い。吉数・凶数、大吉数（15・24・31・32）とサポートナンバーが分かります。
+- [トランプ占い｜占いツール集](https://yorozu-dougubako.com/uranai/playingcards.html): 52枚のトランプから今日の1枚を引く無料のカード占い。その日1日固定の結果で、カードの意味と今日への一言をお伝えします。
+- [六曜カレンダー｜占いツール集](https://yorozu-dougubako.com/uranai/rokuyo.html): 大安・仏滅・友引など六曜が分かる月表示カレンダー。旧暦から正確に算出し、日をタップすると六曜の意味と向いていることが分かります。対応範囲は2025年〜2027年です。
+- [今日のルーン占い｜占いツール集](https://yorozu-dougubako.com/uranai/rune.html): エルダー・フサルク24ルーンから、今日のあなたへの1文字を引く無料ルーン占い。結果は1日固定です。
+- [姓名判断｜占いツール集](https://yorozu-dougubako.com/uranai/seimei.html): 姓と名の画数から五格（天格・人格・地格・外格・総格）と吉凶を出す無料の姓名判断ツール。収録外の文字は画数を手入力して計算できます。
+- [タロット占い（1枚引き・3枚引き・ケルト十字）｜占いツール集](https://yorozu-dougubako.com/uranai/tarot.html): 大アルカナ22枚の無料タロット占い。日替わりの「今日の1枚引き」、過去・現在・未来の流れを読む「3枚引き」、10枚でじっくり読む本格スプレッド「ケルト十字」を切り替えて使えます。
+- [星座占い｜占いツール集](https://yorozu-dougubako.com/uranai/zodiac.html): 12星座の今日の運勢ランキング。その日の惑星の位置を天体計算で求め、星座との角度関係（アスペクト）から運勢を判定しています。一言コメント、ラッキーカラーとラッキーナンバーつき。
 
 ## 保険ツール集
 
-> 医療保険・自動車保険の比較や社会保険料の計算など、保険料を比べる無料ツール集。 詳細な一覧は [保険ツール集のllms.txt](https://yorozu-dougubako.github.io/insurance/llms.txt) にあります。
+> 医療保険・自動車保険の比較や社会保険料の計算など、保険料を比べる無料ツール集。 詳細な一覧は [保険ツール集のllms.txt](https://yorozu-dougubako.com/insurance/llms.txt) にあります。
 
-- [自動車保険 保険料例ケース集｜各社の公式モデルケースで比べる](https://yorozu-dougubako.github.io/insurance/car.html): 自動車保険（任意保険）の保険料は条件で大きく変わります。各社が公式に公表しているモデルケース（保険料例）を、条件タグ付きで集めた無料のケース集です。車両保険あり／なしの差額など、条件がそろった比べ方ができます。
-- [任意継続 vs 国民健康保険 保険料比較ツール](https://yorozu-dougubako.github.io/insurance/continuation.html): 退職後の健康保険、「任意継続」と「国民健康保険」の保険料を1年目・2年目・2年合計で比較する無料ツール。全国1,585自治体の国保料率データ収録（料率が公表されていない156自治体は窓口案内を表示）。
-- [フリーランスの社会保険料計算シミュレーター](https://yorozu-dougubako.github.io/insurance/freelance.html): フリーランス・個人事業主向けに、国民年金と国民健康保険の保険料をあわせて計算する無料ツール。国民年金は令和8年度の定額、国保は全国1,585自治体の料率データ対応（料率が公表されていない156自治体は窓口案内を表示）。
-- [保険ツール集](https://yorozu-dougubako.github.io/insurance/): 医療保険・自動車保険の保険料比較、退職後の任意継続と国民健康保険の比較、社会保険料の計算など、保険まわりのツールを集めた無料ページです。
-- [医療保険・がん保険 保険料比較シミュレーター](https://yorozu-dougubako.github.io/insurance/medical.html): 医療保険・がん保険の月払保険料を、各社が公表している保険料例で比較する無料ツール。年齢・性別を選ぶだけで、保険料と保障の要点が並びます。
-- [社会保険料計算シミュレーター](https://yorozu-dougubako.github.io/insurance/social.html): 月給と賞与から、健康保険・厚生年金・雇用保険・労災保険の本人負担と会社負担を計算する無料ツール。協会けんぽ・組合健保（主要40組合＋料率の手入力）対応、令和8年度の料率。
+- [自動車保険 保険料例ケース集｜各社の公式モデルケースで比べる](https://yorozu-dougubako.com/insurance/car.html): 自動車保険（任意保険）の保険料は条件で大きく変わります。各社が公式に公表しているモデルケース（保険料例）を、条件タグ付きで集めた無料のケース集です。車両保険あり／なしの差額など、条件がそろった比べ方ができます。
+- [任意継続 vs 国民健康保険 保険料比較ツール](https://yorozu-dougubako.com/insurance/continuation.html): 退職後の健康保険、「任意継続」と「国民健康保険」の保険料を1年目・2年目・2年合計で比較する無料ツール。全国1,585自治体の国保料率データ収録（料率が公表されていない156自治体は窓口案内を表示）。
+- [フリーランスの社会保険料計算シミュレーター](https://yorozu-dougubako.com/insurance/freelance.html): フリーランス・個人事業主向けに、国民年金と国民健康保険の保険料をあわせて計算する無料ツール。国民年金は令和8年度の定額、国保は全国1,585自治体の料率データ対応（料率が公表されていない156自治体は窓口案内を表示）。
+- [保険ツール集](https://yorozu-dougubako.com/insurance/): 医療保険・自動車保険の保険料比較、退職後の任意継続と国民健康保険の比較、社会保険料の計算など、保険まわりのツールを集めた無料ページです。
+- [医療保険・がん保険 保険料比較シミュレーター](https://yorozu-dougubako.com/insurance/medical.html): 医療保険・がん保険の月払保険料を、各社が公表している保険料例で比較する無料ツール。年齢・性別を選ぶだけで、保険料と保障の要点が並びます。
+- [社会保険料計算シミュレーター](https://yorozu-dougubako.com/insurance/social.html): 月給と賞与から、健康保険・厚生年金・雇用保険・労災保険の本人負担と会社負担を計算する無料ツール。協会けんぽ・組合健保（主要40組合＋料率の手入力）対応、令和8年度の料率。
 
 ## 歴史系ツール集
 
-> 年代を選ぶとその時代の世界の統治者を地図に表示する「世界の歴代の統治者」や、美術家・宗教家の名簿、家系図など、歴史まわりの無料ツール集。 詳細な一覧は [歴史系ツール集のllms.txt](https://yorozu-dougubako.github.io/history/llms.txt) にあります。
+> 年代を選ぶとその時代の世界の統治者を地図に表示する「世界の歴代の統治者」や、美術家・宗教家の名簿、家系図など、歴史まわりの無料ツール集。 詳細な一覧は [歴史系ツール集のllms.txt](https://yorozu-dougubako.com/history/llms.txt) にあります。
 
-- [クリエイター名鑑｜歴史人物名鑑](https://yorozu-dougubako.github.io/history/creators.html): 美術・詩歌・小説・音楽・映画・写真の6分野を横断するクリエイター30,198人と音楽グループ2,808件を収録した統合名鑑。職業はタグ方式で、複数分野にまたがる人物は各分野に表示されます。分野フィルター（複数選択可）と分野内の細分、名前・出生地の検索、年代スライダー、出生地の地図で絞り込めます。
-- [家系図 | 歴史人物名鑑（試作）](https://yorozu-dougubako.github.io/history/genealogy.html): 源氏・平家など日本の氏族と、古事記・ギリシア神話の神々の家系図。拡大縮小・移動しながら系図をたどることができ、名前で検索するとその人の場所へ移動してハイライトします。人物を選ぶと肖像とプロフィールを表示します。
-- [歴史系ツール集](https://yorozu-dougubako.github.io/history/): 年代を選ぶと、その時代に世界中で国を治めていた王・皇帝・大統領・首相などを世界地図の上に表示する「世界の歴代の統治者」など、歴史まわりのツールを集めた無料ページです。
-- [宗教家名簿｜歴史人物名鑑](https://yorozu-dougubako.github.io/history/religion.html): 世界の宗教家4,935人を収録した名簿。宗教・宗派・階位や布教の足跡、生没年などを表示します。出生地の地図つき。
-- [戦争史｜歴史系ツール集](https://yorozu-dougubako.github.io/history/war.html): 戦争と国を選ぶと、その国の目線で戦争を週刊の新聞として追えるコーナー。戦況だけでなく経済・食料・技術の変化もあわせて報じます。現在は第二次世界大戦・日本編を公開中です。
-- [戦争史の楽しみ方｜歴史系ツール集](https://yorozu-dougubako.github.io/history/guide-war.html): 戦争史の解説記事。再生でめくれる紙面、読み比べの三層構造、発端リンクの使い方と、各国の公式資料を最優先する史実の扱いを案内します。
-- [世界の歴代の統治者](https://yorozu-dougubako.github.io/history/rulers.html): 年代を選ぶと、その時代に世界中で国を治めていた王・皇帝・大統領・首相・総書記などを、世界地図の上に顔写真つきで表示する無料ツール。紀元前3100年ごろから現代までの統治者を収録し、当時の国境の色分け（近くの年のスナップショット）と、東アジア・ヨーロッパなど地域ごとの拡大表示ができます。
+- [クリエイター名鑑｜歴史人物名鑑](https://yorozu-dougubako.com/history/creators.html): 美術・詩歌・小説・音楽・映画・写真の6分野を横断するクリエイター30,198人と音楽グループ2,808件を収録した統合名鑑。職業はタグ方式で、複数分野にまたがる人物は各分野に表示されます。分野フィルター（複数選択可）と分野内の細分、名前・出生地の検索、年代スライダー、出生地の地図で絞り込めます。
+- [家系図 | 歴史人物名鑑（試作）](https://yorozu-dougubako.com/history/genealogy.html): 源氏・平家など日本の氏族と、古事記・ギリシア神話の神々の家系図。拡大縮小・移動しながら系図をたどることができ、名前で検索するとその人の場所へ移動してハイライトします。人物を選ぶと肖像とプロフィールを表示します。
+- [歴史系ツール集](https://yorozu-dougubako.com/history/): 年代を選ぶと、その時代に世界中で国を治めていた王・皇帝・大統領・首相などを世界地図の上に表示する「世界の歴代の統治者」など、歴史まわりのツールを集めた無料ページです。
+- [宗教家名簿｜歴史人物名鑑](https://yorozu-dougubako.com/history/religion.html): 世界の宗教家4,935人を収録した名簿。宗教・宗派・階位や布教の足跡、生没年などを表示します。出生地の地図つき。
+- [戦争史｜歴史系ツール集](https://yorozu-dougubako.com/history/war.html): 戦争と国を選ぶと、その国の目線で戦争を週刊の新聞として追えるコーナー。戦況だけでなく経済・食料・技術の変化もあわせて報じます。現在は第二次世界大戦・日本編を公開中です。
+- [戦争史の楽しみ方｜歴史系ツール集](https://yorozu-dougubako.com/history/guide-war.html): 戦争史の解説記事。再生でめくれる紙面、読み比べの三層構造、発端リンクの使い方と、各国の公式資料を最優先する史実の扱いを案内します。
+- [世界の歴代の統治者](https://yorozu-dougubako.com/history/rulers.html): 年代を選ぶと、その時代に世界中で国を治めていた王・皇帝・大統領・首相・総書記などを、世界地図の上に顔写真つきで表示する無料ツール。紀元前3100年ごろから現代までの統治者を収録し、当時の国境の色分け（近くの年のスナップショット）と、東アジア・ヨーロッパなど地域ごとの拡大表示ができます。
 
 ## AIコネクタレシピ集
 
-- [AI Agent Connector Recipes & Field Notes](https://github.com/yorozu-dougubako/ai-connector-recipes): AIエージェント向けのコネクタレシピと試行錯誤の記録。API連携の手順、既知の壁（ブロッカー）と回避策を CC0 で公開（AdSense / GA4 / Search Console / YouTube / LINE など）。公開ページは https://yorozu-dougubako.github.io/ai-connector-recipes/ 、機械可読な索引は同リポジトリの index.json / llms.txt。
+- [AI Agent Connector Recipes & Field Notes](https://github.com/yorozu-dougubako/ai-connector-recipes): AIエージェント向けのコネクタレシピと試行錯誤の記録。API連携の手順、既知の壁（ブロッカー）と回避策を CC0 で公開（AdSense / GA4 / Search Console / YouTube / LINE など）。公開ページは https://yorozu-dougubako.com/ai-connector-recipes/ 、機械可読な索引は同リポジトリの index.json / llms.txt。
 
 ## 数学ツール集
 
-> 中学・高校・大学レベルの解法辞典と計算機。全127項目、各項目に解説記事と計算機があります。トップは [数学ツール集](https://yorozu-dougubako.github.io/math/) です。
+> 中学・高校・大学レベルの解法辞典と計算機。全127項目、各項目に解説記事と計算機があります。トップは [数学ツール集](https://yorozu-dougubako.com/math/) です。
 
-- [素因数分解｜数学ツール集](https://yorozu-dougubako.github.io/math/prime-factorization.html): 整数を素数の積に分解する。計算機つき。
-- [最大公約数・最小公倍数｜数学ツール集](https://yorozu-dougubako.github.io/math/gcd-lcm.html): 公約数・公倍数を素早く求める。計算機つき。
-- [因数分解｜数学ツール集](https://yorozu-dougubako.github.io/math/factorization.html): 式を積の形に直す（公式・たすき掛け）。計算機つき。
-- [分数式の計算｜数学ツール集](https://yorozu-dougubako.github.io/math/rational-expressions.html): 分数式の加減乗除と約分、繁分数式の整理を計算する。計算機つき。
-- [一次方程式｜数学ツール集](https://yorozu-dougubako.github.io/math/linear-equation.html): 未知数が1つの方程式を解く。計算機つき。
-- [連立方程式｜数学ツール集](https://yorozu-dougubako.github.io/math/simultaneous-equations.html): 代入法・加減法で2元の方程式を解く。計算機つき。
-- [二次方程式｜数学ツール集](https://yorozu-dougubako.github.io/math/quadratic-equation.html): 解の公式・因数分解・平方完成で解く。計算機つき。
-- [一次関数｜数学ツール集](https://yorozu-dougubako.github.io/math/linear-function.html): 変化の割合・2点から直線の式を求める。計算機つき。
-- [比例と反比例｜数学ツール集](https://yorozu-dougubako.github.io/math/proportionality.html): 1組の値から比例定数 a を求めて比例 y＝ax・反比例 y＝a/x の式を作り、別の x に対する y を予測する問題。計算機つき。
-- [二次関数｜数学ツール集](https://yorozu-dougubako.github.io/math/quadratic-function.html): 平方完成で頂点・軸を求める、グラフの平行移動。計算機つき。
-- [三平方の定理｜数学ツール集](https://yorozu-dougubako.github.io/math/pythagoras.html): 直角三角形の辺の長さを求める。計算機つき。
-- [三角比｜数学ツール集](https://yorozu-dougubako.github.io/math/trigonometric-ratios.html): sin・cos・tan の値と辺の長さ・角度。計算機つき。
-- [順列・組合せ｜数学ツール集](https://yorozu-dougubako.github.io/math/permutations-combinations.html): nPr・nCr の計算と考え方。計算機つき。
-- [確率の基本｜数学ツール集](https://yorozu-dougubako.github.io/math/probability-basics.html): 場合の数から確率を求める。計算機つき。
-- [独立試行と反復試行の確率｜数学ツール集](https://yorozu-dougubako.github.io/math/repeated-trials.html): 同じ試行を n 回繰り返したとき、成功がちょうど r 回起こる確率 nCr・p^r・(1−p)^(n−r) を求める。計算機つき。
-- [平均・分散・標準偏差｜数学ツール集](https://yorozu-dougubako.github.io/math/mean-variance.html): データの散らばりを数値化する。計算機つき。
-- [等差数列・等比数列｜数学ツール集](https://yorozu-dougubako.github.io/math/sequences.html): 一般項と和を求める。計算機つき。
-- [群数列｜数学ツール集](https://yorozu-dougubako.github.io/math/grouped-sequences.html): 第1群に1個、第2群に2個…と分けた群数列で、第 m 群の初項・末項と総項数を求める。計算機つき。
-- [微分（導関数）｜数学ツール集](https://yorozu-dougubako.github.io/math/differentiation.html): 多項式の微分・微分の公式。計算機つき。
-- [平均値の定理｜数学ツール集](https://yorozu-dougubako.github.io/math/mean-value-theorem.html): 平均変化率と導関数から、平均値の定理を満たす c を区間の内側に求める。計算機つき。
-- [定積分｜数学ツール集](https://yorozu-dougubako.github.io/math/integration.html): 多項式の定積分の計算。計算機つき。
-- [広義積分｜数学ツール集](https://yorozu-dougubako.github.io/math/improper-integrals.html): 無限に続く区間や、区間の端で関数が発散する区間の定積分について、収束・発散の判定とその値を求める問題に使う。。計算機つき。
-- [区分求積法｜数学ツール集](https://yorozu-dougubako.github.io/math/riemann-sum.html): 区間を n 等分した右端近似・左端近似の短冊和と、n→∞ の極限としての定積分の値を求める。計算機つき。
-- [平方根の計算｜数学ツール集](https://yorozu-dougubako.github.io/math/square-root.html): √の簡約・分母の有理化。計算機つき。
-- [展開の公式｜数学ツール集](https://yorozu-dougubako.github.io/math/expansion.html): 乗法公式で式を展開する。計算機つき。
-- [式の計算｜数学ツール集](https://yorozu-dougubako.github.io/math/algebraic-expressions.html): 文字式の同類項をまとめ、2つの式の和・差を計算する問題。計算機つき。
-- [等式・不等式の証明と相加相乗平均｜数学ツール集](https://yorozu-dougubako.github.io/math/inequality-proof.html): 相加相乗平均を使って、和や積が固定された2量の最大値・最小値を求める。計算機つき。
-- [指数法則｜数学ツール集](https://yorozu-dougubako.github.io/math/exponents.html): 指数の計算・累乗根。計算機つき。
-- [対数の性質と計算｜数学ツール集](https://yorozu-dougubako.github.io/math/logarithm.html): 対数の定義・底の変換・桁数。計算機つき。
-- [合同式｜数学ツール集](https://yorozu-dougubako.github.io/math/congruence.html): 剰余の計算と合同方程式。計算機つき。
-- [集合と命題｜数学ツール集](https://yorozu-dougubako.github.io/math/sets-propositions.html): 集合の重なり（和集合・共通部分・補集合）と命題の真偽（真理表・対偶・ド・モルガンの法則）を正確に扱う問題。計算機つき。
-- [背理法｜数学ツール集](https://yorozu-dougubako.github.io/math/proof-by-contradiction.html): 結論の否定を仮定して矛盾を導き、結論が正しいことを示す証明方法。計算機つき。
-- [一次不等式｜数学ツール集](https://yorozu-dougubako.github.io/math/linear-inequality.html): ax＋b（符号）c の形の不等式を解き、xの範囲（〜以上・〜未満）を求める問題。計算機つき。
-- [絶対値を含む方程式・不等式｜数学ツール集](https://yorozu-dougubako.github.io/math/absolute-value.html): |x−a|＝b 型の方程式と、|x−a|＜b 型の不等式を解く。計算機つき。
-- [正負の数と絶対値｜数学ツール集](https://yorozu-dougubako.github.io/math/signed-numbers.html): 正負の数の加法・減法・乗法・除法と、絶対値を求める問題。計算機つき。
-- [循環小数を分数に直す｜数学ツール集](https://yorozu-dougubako.github.io/math/recurring-decimal.html): 同じ数字の並びが無限に繰り返される循環小数を、約分済みの分数で正確に表す問題。計算機つき。
-- [記数法｜数学ツール集](https://yorozu-dougubako.github.io/math/number-bases.html): 二進法・n進法（2〜16進数）のあいだで、位取りの展開と割り算の余りを使って数を変換する問題。計算機つき。
-- [一次不定方程式｜数学ツール集](https://yorozu-dougubako.github.io/math/diophantine.html): 式が1つしかない a x + b y = c について、整数解の有無・特殊解・一般解を求める問題。計算機つき。
-- [中国剰余定理｜数学ツール集](https://yorozu-dougubako.github.io/math/chinese-remainder.html): x≡a (mod m) の連立合同式（余りの条件）から、条件を満たす数を求める。計算機つき。
-- [二項定理｜数学ツール集](https://yorozu-dougubako.github.io/math/binomial-theorem.html): (a+b)^n の展開と、二項係数 nCk および特定の項の係数を求める問題。計算機つき。
-- [判別式｜数学ツール集](https://yorozu-dougubako.github.io/math/discriminant.html): 解の個数・重解の判定。計算機つき。
-- [高次方程式｜数学ツール集](https://yorozu-dougubako.github.io/math/higher-equations.html): 因数定理・組立除法で解く。計算機つき。
-- [剰余の定理｜数学ツール集](https://yorozu-dougubako.github.io/math/remainder-theorem.html): 多項式 P(x) を x−a で割った余りが P(a) になることを使い、組立除法で余りと商を求める。計算機つき。
-- [二次不等式｜数学ツール集](https://yorozu-dougubako.github.io/math/quadratic-inequality.html): 符号表・グラフで不等式を解く。計算機つき。
-- [解と係数の関係｜数学ツール集](https://yorozu-dougubako.github.io/math/vieta.html): 2次方程式を解かずに解の和・積から対称式の値を求める問題と、2解から方程式を復元する問題。計算機つき。
-- [指数方程式・対数方程式｜数学ツール集](https://yorozu-dougubako.github.io/math/exp-log-equations.html): 未知数が指数や対数の中に現れる方程式 a^x = b および log_a(x) = b を解く問題。計算機つき。
-- [関数の最大・最小｜数学ツール集](https://yorozu-dougubako.github.io/math/max-min.html): 定義域つき最大・最小（場合分け）。計算機つき。
-- [分数関数・無理関数と逆関数・合成関数｜数学ツール集](https://yorozu-dougubako.github.io/math/inverse-composite-functions.html): 分数関数の漸近線と定義域・値域、無理関数の定義域、逆関数の求め方と存在条件、合成関数の計算を扱う問題。。計算機つき。
-- [三角形の面積（ヘロンの公式）｜数学ツール集](https://yorozu-dougubako.github.io/math/heron.html): 3辺から面積を求める。計算機つき。
-- [円・扇形｜数学ツール集](https://yorozu-dougubako.github.io/math/circle-sector.html): 円周・面積・弧の長さ・扇形の面積。計算機つき。
-- [円周角の定理｜数学ツール集](https://yorozu-dougubako.github.io/math/inscribed-angle.html): 中心角と円周角の関係（円周角は中心角の半分）、同じ弧に対する円周角、直径に対する円周角（90°）を使って角度を求める問題。計算機つき。
-- [相似・合同の証明｜数学ツール集](https://yorozu-dougubako.github.io/math/similarity-congruence.html): 証明の進め方・条件の使い分け。計算機つき。
-- [作図（定規とコンパス）｜数学ツール集](https://yorozu-dougubako.github.io/math/constructions.html): √n の作図や黄金分割など、作図で得られる点の位置と長さを計算する。計算機つき。
-- [三角形・円の性質｜数学ツール集](https://yorozu-dougubako.github.io/math/triangle-circle-properties.html): 方べきの定理で円と点に関する線分の長さを、チェバの定理で3直線が1点に交わる条件から辺の比を求める問題を扱う（メネラウス・内心・外心も解説）。。計算機つき。
-- [空間図形と多面体｜数学ツール集](https://yorozu-dougubako.github.io/math/polyhedra.html): オイラーの多面体定理 V−E+F＝2 を使って頂点・辺・面の数を求め、正多面体の数の組み合わせを確認する問題を扱う。。計算機つき。
-- [立体の表面積と体積｜数学ツール集](https://yorozu-dougubako.github.io/math/solid-geometry.html): 角柱・円柱・角錐・円錐・球の体積と表面積を、柱体は底面積×高さ、錐体はその1/3、球は公式で求める問題。計算機つき。
-- [円の方程式｜数学ツール集](https://yorozu-dougubako.github.io/math/circle-equation.html): 中心と半径から円の方程式を立て、一般形から平方完成で中心と半径を読み取り、点と円の位置関係を判定する問題。。計算機つき。
-- [円の接線の方程式と2円の位置関係｜数学ツール集](https://yorozu-dougubako.github.io/math/circle-tangents.html): 円周上の点や円外の点からの接線の方程式と、中心間距離による2円の位置関係の判定。計算機つき。
-- [直線の方程式と2直線の関係｜数学ツール集](https://yorozu-dougubako.github.io/math/line-equations.html): 2点から直線の方程式を求め、2直線の平行・垂直の判定と交点の座標を求める問題。。計算機つき。
-- [軌跡と不等式の表す領域｜数学ツール集](https://yorozu-dougubako.github.io/math/locus-region.html): 条件を満たす点の集まり（軌跡）と不等式の表す領域を扱い、線形計画法で制約のもとでの最大値・最小値を求める問題。。計算機つき。
-- [二次曲線｜数学ツール集](https://yorozu-dougubako.github.io/math/conic-sections.html): 放物線・楕円・双曲線について、焦点・準線・漸近線・離心率など曲線を決める量を求める問題。。計算機つき。
-- [媒介変数表示と極座標｜数学ツール集](https://yorozu-dougubako.github.io/math/parametric-polar.html): 直交座標と極座標を相互に変換し、媒介変数表示（サイクロイド）の点の座標を求める問題を扱う。。計算機つき。
-- [正弦定理・余弦定理｜数学ツール集](https://yorozu-dougubako.github.io/math/sine-cosine-laws.html): 三角形の辺と角を求める。計算機つき。
-- [加法定理｜数学ツール集](https://yorozu-dougubako.github.io/math/addition-theorems.html): sin(α±β) などの展開・2倍角。計算機つき。
-- [三角関数の合成｜数学ツール集](https://yorozu-dougubako.github.io/math/trig-synthesis.html): a sinθ＋b cosθ を1つの sin にまとめる。計算機つき。
-- [三角関数のグラフと性質｜数学ツール集](https://yorozu-dougubako.github.io/math/trig-graphs.html): 弧度法と度数法を換算し、y＝a sin(bx＋c)＋d の振幅・周期・値域を読み取る問題を扱う（一般角も解説）。。計算機つき。
-- [三角関数の方程式・不等式｜数学ツール集](https://yorozu-dougubako.github.io/math/trig-equations.html): 0°以上360°未満の範囲で sinθ＝a などの方程式と不等式を解く。計算機つき。
-- [条件付き確率｜数学ツール集](https://yorozu-dougubako.github.io/math/conditional-probability.html): 条件が付いた確率・ベイズの考え方。計算機つき。
-- [二項分布・正規分布｜数学ツール集](https://yorozu-dougubako.github.io/math/distributions.html): 分布の形と確率の計算の考え方。計算機つき。
-- [ポアソン分布と指数分布｜数学ツール集](https://yorozu-dougubako.github.io/math/poisson-distribution.html): 平均λ回起こる現象について、ちょうどk回起こる確率と、待ち時間の確率を求める。計算機つき。
-- [情報量とエントロピー｜数学ツール集](https://yorozu-dougubako.github.io/math/entropy.html): 確率分布から、各事象の自己情報量 −log₂(p) とエントロピー H ＝ −Σ p·log₂(p) を求める問題。。計算機つき。
-- [推定・検定の考え方｜数学ツール集](https://yorozu-dougubako.github.io/math/estimation-testing.html): 区間推定と仮説検定の枠組み。計算機つき。
-- [中心極限定理｜数学ツール集](https://yorozu-dougubako.github.io/math/central-limit-theorem.html): 母平均 μ・母標準偏差 σ の集団から大きさ n の標本を取るとき、標本平均がある値以下になる確率を、標準誤差と z 値を使って求める問題。。計算機つき。
-- [t検定・カイ二乗検定｜数学ツール集](https://yorozu-dougubako.github.io/math/statistical-tests.html): 2×2の分割表のカイ二乗検定と、標本平均のt検定で、差が偶然かどうかを判定する。計算機つき。
-- [相関係数と回帰直線｜数学ツール集](https://yorozu-dougubako.github.io/math/correlation-regression.html): 2つの量の組データについて、関係の強さと向きを相関係数で測り、一方から他方を予測する回帰直線を求める問題。。計算機つき。
-- [四分位数と箱ひげ図・代表値｜数学ツール集](https://yorozu-dougubako.github.io/math/quartiles-boxplot.html): データの分布を第1四分位数・中央値・第3四分位数・四分位範囲で要約し、箱ひげ図と外れ値の判定に使う問題。。計算機つき。
-- [度数分布とヒストグラム｜数学ツール集](https://yorozu-dougubako.github.io/math/histograms.html): 度数分布表の相対度数・累積度数・累積相対度数を求め、階級値を使って平均を近似計算する問題。計算機つき。
-- [近似値と有効数字｜数学ツール集](https://yorozu-dougubako.github.io/math/approx-significant.html): 測定値を指定された有効数字の桁数に丸める問題と、近似値から真の値の範囲を求める問題。計算機つき。
-- [標本調査｜数学ツール集](https://yorozu-dougubako.github.io/math/sampling-survey.html): 標本の平均から母集団全体の合計や割合を推定する問題（標本の合計÷標本数×母集団の大きさ）。計算機つき。
-- [期待値｜数学ツール集](https://yorozu-dougubako.github.io/math/expected-value.html): 値と確率の分布から期待値 E＝Σx・p（と分散）を求め、参加料などと比べて割に合うかを判断する問題。。計算機つき。
-- [マルコフ連鎖｜数学ツール集](https://yorozu-dougubako.github.io/math/markov-chains.html): 遷移行列で表される状態の移り変わりについて、nステップ後の分布と定常分布を求める。計算機つき。
-- [グラフ理論と最短路（ダイクストラ法）｜数学ツール集](https://yorozu-dougubako.github.io/math/graph-theory.html): 点と線で表した地図やネットワークで、始点から各頂点までの重みの合計が最小になる道筋（最短路）を求める問題。計算機つき。
-- [漸化式｜数学ツール集](https://yorozu-dougubako.github.io/math/recurrence.html): 特性方程式・階差数列で一般項を出す。計算機つき。
-- [二階線形漸化式｜数学ツール集](https://yorozu-dougubako.github.io/math/second-order-recurrence.html): a_{n+2}＝p a_{n+1}＋q a_n の2階線形漸化式を特性方程式で解き、一般項と第n項を求める。計算機つき。
-- [Σの公式｜数学ツール集](https://yorozu-dougubako.github.io/math/sigma.html): シグマの計算公式と使い方。計算機つき。
-- [部分分数分解による和｜数学ツール集](https://yorozu-dougubako.github.io/math/partial-fraction-sum.html): 1/(k(k+1)) のような分数の数列を部分分数に分解し、途中の項の相殺（望遠鏡和）で和を求める。計算機つき。
-- [数学的帰納法｜数学ツール集](https://yorozu-dougubako.github.io/math/induction.html): 証明の型と書き方。計算機つき。
-- [遊びの中の数学（ハノイの塔と魔方陣）｜数学ツール集](https://yorozu-dougubako.github.io/math/math-puzzles.html): ハノイの塔の最小手数と手順、奇数次の魔方陣の構成を求める。計算機つき。
-- [無限等比級数｜数学ツール集](https://yorozu-dougubako.github.io/math/geometric-series.html): 初項 a・公比 r の等比数列を無限に足した和 a/(1−r) を求め、|r|≧1 のときは発散と判定する問題。。計算機つき。
-- [ベクトルの成分計算・内積｜数学ツール集](https://yorozu-dougubako.github.io/math/vector-dot.html): 成分の和・スカラー倍・内積と角度。計算機つき。
-- [位置ベクトルとベクトルの図形への応用｜数学ツール集](https://yorozu-dougubako.github.io/math/position-vectors.html): 2点の内分点・外分点と、三角形の重心の座標を求める。計算機つき。
-- [直線・平面の方程式｜数学ツール集](https://yorozu-dougubako.github.io/math/vector-equations.html): ベクトル方程式の立て方。計算機つき。
-- [ベクトルの外積｜数学ツール集](https://yorozu-dougubako.github.io/math/cross-product.html): 外積と平行四辺形の面積。計算機つき。
-- [ベクトル解析（発散・回転）｜数学ツール集](https://yorozu-dougubako.github.io/math/vector-calculus.html): ベクトル場の発散（div）と回転（rot）を成分から計算する。計算機つき。
-- [接線の方程式｜数学ツール集](https://yorozu-dougubako.github.io/math/tangent.html): 曲線上の点における接線。計算機つき。
-- [増減表と極値｜数学ツール集](https://yorozu-dougubako.github.io/math/extrema.html): 極大・極小とグラフの概形。計算機つき。
-- [関数の凹凸と第2次導関数｜数学ツール集](https://yorozu-dougubako.github.io/math/concavity.html): 3次関数の第2次導関数の符号から凹凸を判定し、変曲点を求める。計算機つき。
-- [面積（曲線と軸）｜数学ツール集](https://yorozu-dougubako.github.io/math/area-under-curve.html): 囲まれた面積の求め方。計算機つき。
-- [極限｜数学ツール集](https://yorozu-dougubako.github.io/math/limits.html): 数列・関数の極限の考え方。計算機つき。
-- [級数の収束判定と収束半径｜数学ツール集](https://yorozu-dougubako.github.io/math/series-convergence.html): 無限級数が収束するか発散するかを、比判定・p級数・等比級数で判定する。計算機つき。
-- [テイラー展開｜数学ツール集](https://yorozu-dougubako.github.io/math/taylor.html): 関数を多項式で近似する展開。計算機つき。
-- [微分方程式の基礎｜数学ツール集](https://yorozu-dougubako.github.io/math/differential-equations.html): 変数分離形などの基本的な解き方と考え方。計算機つき。
-- [二階線形微分方程式｜数学ツール集](https://yorozu-dougubako.github.io/math/second-order-ode.html): y''＋p y'＋q y＝0 の形の2階線形微分方程式を特性方程式で解く。計算機つき。
-- [偏微分｜数学ツール集](https://yorozu-dougubako.github.io/math/partial-differentiation.html): 多変数関数の微分（偏微分）。計算機つき。
-- [ラグランジュ乗数法｜数学ツール集](https://yorozu-dougubako.github.io/math/lagrange-multipliers.html): x²＋y²＝R のような制約のもとで、関数の最大値・最小値を求める。計算機つき。
-- [重積分｜数学ツール集](https://yorozu-dougubako.github.io/math/multiple-integrals.html): 二重積分の考え方。計算機つき。
-- [重積分の変数変換（ヤコビアン）｜数学ツール集](https://yorozu-dougubako.github.io/math/jacobian.html): 座標変換のヤコビアン（面積の拡大率）と、極座標による二重積分を計算する。計算機つき。
-- [ニュートン法｜数学ツール集](https://yorozu-dougubako.github.io/math/newton-method.html): 接線を使って方程式の解に近づく反復法。計算機つき。
-- [フーリエ変換の考え方｜数学ツール集](https://yorozu-dougubako.github.io/math/fourier.html): 波を周波数の成分に分ける考え方。計算機つき。
-- [ラプラス変換｜数学ツール集](https://yorozu-dougubako.github.io/math/laplace-transform.html): 微分方程式を代数の計算に直して解くための変換と、その逆変換。計算機つき。
-- [いろいろな関数の微分｜数学ツール集](https://yorozu-dougubako.github.io/math/differentiation-rules.html): 積・商・合成関数（連鎖律）と三角・指数・対数関数の導関数を公式で求める問題。。計算機つき。
-- [置換積分・部分積分｜数学ツール集](https://yorozu-dougubako.github.io/math/integration-techniques.html): 置換積分で基本形に帰着させる不定積分と、部分積分公式で種類の違う関数の積を積分する問題。。計算機つき。
-- [積分の応用（体積・曲線の長さ）｜数学ツール集](https://yorozu-dougubako.github.io/math/integration-applications.html): 回転体の体積を定積分で求める問題と、円弧など曲線の長さを求める問題。。計算機つき。
-- [数値積分（台形公式・シンプソン公式）｜数学ツール集](https://yorozu-dougubako.github.io/math/numerical-integration.html): 積分を台形公式とシンプソン公式で数値的に近似し、正確な値と比べる。計算機つき。
-- [行列の積｜数学ツール集](https://yorozu-dougubako.github.io/math/matrix-multiplication.html): 行列同士の積の計算。計算機つき。
-- [逆行列・掃き出し法｜数学ツール集](https://yorozu-dougubako.github.io/math/inverse-matrix.html): 逆行列と連立方程式の解法。計算機つき。
-- [行列のランクと線形独立｜数学ツール集](https://yorozu-dougubako.github.io/math/rank-independence.html): 3×3行列のランク（階数）を掃き出し法で求め、ベクトルの組の線形独立・従属を判定する。計算機つき。
-- [行列式｜数学ツール集](https://yorozu-dougubako.github.io/math/determinant.html): 2×2・3×3 の行列式。計算機つき。
-- [固有値・固有ベクトル｜数学ツール集](https://yorozu-dougubako.github.io/math/eigenvalues.html): 固有方程式と対角化の考え方。計算機つき。
-- [ジョルダン標準形｜数学ツール集](https://yorozu-dougubako.github.io/math/jordan-form.html): 固有値が重解の行列が対角化できるかジョルダン細胞になるかを判定し、行列のジョルダン標準形を求める問題に使う。。計算機つき。
-- [二次形式と主軸変換｜数学ツール集](https://yorozu-dougubako.github.io/math/quadratic-forms.html): xy の項を含む2変数二次形式を、座標を回転させて主軸に沿わせ、XY の項のない標準形に直して形を分類する問題。計算機つき。
-- [線形変換と回転行列｜数学ツール集](https://yorozu-dougubako.github.io/math/linear-transformation.html): 行列による点の変換と回転。計算機つき。
-- [グラム・シュミットの直交化と最小二乗法｜数学ツール集](https://yorozu-dougubako.github.io/math/least-squares.html): ベクトルの組をグラム・シュミットで直交化し、データに最小二乗法で直線をあてはめる。計算機つき。
-- [複素数の四則計算｜数学ツール集](https://yorozu-dougubako.github.io/math/complex-numbers.html): 複素数の和・積・商と共役。計算機つき。
-- [極形式・ド・モアブルの定理｜数学ツール集](https://yorozu-dougubako.github.io/math/polar-form.html): 偏角と累乗・n乗根。計算機つき。
-- [オイラーの公式と複素指数関数｜数学ツール集](https://yorozu-dougubako.github.io/math/euler-formula.html): e^{iθ}＝cosθ＋i sinθ を使って、複素数の指数・対数を計算する。計算機つき。
-- [複素積分と留数｜数学ツール集](https://yorozu-dougubako.github.io/math/residue.html): 有理関数の各極での留数を求め、留数定理で閉曲線に沿った複素積分の値を計算する問題に使う。。計算機つき。
+- [素因数分解｜数学ツール集](https://yorozu-dougubako.com/math/prime-factorization.html): 整数を素数の積に分解する。計算機つき。
+- [最大公約数・最小公倍数｜数学ツール集](https://yorozu-dougubako.com/math/gcd-lcm.html): 公約数・公倍数を素早く求める。計算機つき。
+- [因数分解｜数学ツール集](https://yorozu-dougubako.com/math/factorization.html): 式を積の形に直す（公式・たすき掛け）。計算機つき。
+- [分数式の計算｜数学ツール集](https://yorozu-dougubako.com/math/rational-expressions.html): 分数式の加減乗除と約分、繁分数式の整理を計算する。計算機つき。
+- [一次方程式｜数学ツール集](https://yorozu-dougubako.com/math/linear-equation.html): 未知数が1つの方程式を解く。計算機つき。
+- [連立方程式｜数学ツール集](https://yorozu-dougubako.com/math/simultaneous-equations.html): 代入法・加減法で2元の方程式を解く。計算機つき。
+- [二次方程式｜数学ツール集](https://yorozu-dougubako.com/math/quadratic-equation.html): 解の公式・因数分解・平方完成で解く。計算機つき。
+- [一次関数｜数学ツール集](https://yorozu-dougubako.com/math/linear-function.html): 変化の割合・2点から直線の式を求める。計算機つき。
+- [比例と反比例｜数学ツール集](https://yorozu-dougubako.com/math/proportionality.html): 1組の値から比例定数 a を求めて比例 y＝ax・反比例 y＝a/x の式を作り、別の x に対する y を予測する問題。計算機つき。
+- [二次関数｜数学ツール集](https://yorozu-dougubako.com/math/quadratic-function.html): 平方完成で頂点・軸を求める、グラフの平行移動。計算機つき。
+- [三平方の定理｜数学ツール集](https://yorozu-dougubako.com/math/pythagoras.html): 直角三角形の辺の長さを求める。計算機つき。
+- [三角比｜数学ツール集](https://yorozu-dougubako.com/math/trigonometric-ratios.html): sin・cos・tan の値と辺の長さ・角度。計算機つき。
+- [順列・組合せ｜数学ツール集](https://yorozu-dougubako.com/math/permutations-combinations.html): nPr・nCr の計算と考え方。計算機つき。
+- [確率の基本｜数学ツール集](https://yorozu-dougubako.com/math/probability-basics.html): 場合の数から確率を求める。計算機つき。
+- [独立試行と反復試行の確率｜数学ツール集](https://yorozu-dougubako.com/math/repeated-trials.html): 同じ試行を n 回繰り返したとき、成功がちょうど r 回起こる確率 nCr・p^r・(1−p)^(n−r) を求める。計算機つき。
+- [平均・分散・標準偏差｜数学ツール集](https://yorozu-dougubako.com/math/mean-variance.html): データの散らばりを数値化する。計算機つき。
+- [等差数列・等比数列｜数学ツール集](https://yorozu-dougubako.com/math/sequences.html): 一般項と和を求める。計算機つき。
+- [群数列｜数学ツール集](https://yorozu-dougubako.com/math/grouped-sequences.html): 第1群に1個、第2群に2個…と分けた群数列で、第 m 群の初項・末項と総項数を求める。計算機つき。
+- [微分（導関数）｜数学ツール集](https://yorozu-dougubako.com/math/differentiation.html): 多項式の微分・微分の公式。計算機つき。
+- [平均値の定理｜数学ツール集](https://yorozu-dougubako.com/math/mean-value-theorem.html): 平均変化率と導関数から、平均値の定理を満たす c を区間の内側に求める。計算機つき。
+- [定積分｜数学ツール集](https://yorozu-dougubako.com/math/integration.html): 多項式の定積分の計算。計算機つき。
+- [広義積分｜数学ツール集](https://yorozu-dougubako.com/math/improper-integrals.html): 無限に続く区間や、区間の端で関数が発散する区間の定積分について、収束・発散の判定とその値を求める問題に使う。。計算機つき。
+- [区分求積法｜数学ツール集](https://yorozu-dougubako.com/math/riemann-sum.html): 区間を n 等分した右端近似・左端近似の短冊和と、n→∞ の極限としての定積分の値を求める。計算機つき。
+- [平方根の計算｜数学ツール集](https://yorozu-dougubako.com/math/square-root.html): √の簡約・分母の有理化。計算機つき。
+- [展開の公式｜数学ツール集](https://yorozu-dougubako.com/math/expansion.html): 乗法公式で式を展開する。計算機つき。
+- [式の計算｜数学ツール集](https://yorozu-dougubako.com/math/algebraic-expressions.html): 文字式の同類項をまとめ、2つの式の和・差を計算する問題。計算機つき。
+- [等式・不等式の証明と相加相乗平均｜数学ツール集](https://yorozu-dougubako.com/math/inequality-proof.html): 相加相乗平均を使って、和や積が固定された2量の最大値・最小値を求める。計算機つき。
+- [指数法則｜数学ツール集](https://yorozu-dougubako.com/math/exponents.html): 指数の計算・累乗根。計算機つき。
+- [対数の性質と計算｜数学ツール集](https://yorozu-dougubako.com/math/logarithm.html): 対数の定義・底の変換・桁数。計算機つき。
+- [合同式｜数学ツール集](https://yorozu-dougubako.com/math/congruence.html): 剰余の計算と合同方程式。計算機つき。
+- [集合と命題｜数学ツール集](https://yorozu-dougubako.com/math/sets-propositions.html): 集合の重なり（和集合・共通部分・補集合）と命題の真偽（真理表・対偶・ド・モルガンの法則）を正確に扱う問題。計算機つき。
+- [背理法｜数学ツール集](https://yorozu-dougubako.com/math/proof-by-contradiction.html): 結論の否定を仮定して矛盾を導き、結論が正しいことを示す証明方法。計算機つき。
+- [一次不等式｜数学ツール集](https://yorozu-dougubako.com/math/linear-inequality.html): ax＋b（符号）c の形の不等式を解き、xの範囲（〜以上・〜未満）を求める問題。計算機つき。
+- [絶対値を含む方程式・不等式｜数学ツール集](https://yorozu-dougubako.com/math/absolute-value.html): |x−a|＝b 型の方程式と、|x−a|＜b 型の不等式を解く。計算機つき。
+- [正負の数と絶対値｜数学ツール集](https://yorozu-dougubako.com/math/signed-numbers.html): 正負の数の加法・減法・乗法・除法と、絶対値を求める問題。計算機つき。
+- [循環小数を分数に直す｜数学ツール集](https://yorozu-dougubako.com/math/recurring-decimal.html): 同じ数字の並びが無限に繰り返される循環小数を、約分済みの分数で正確に表す問題。計算機つき。
+- [記数法｜数学ツール集](https://yorozu-dougubako.com/math/number-bases.html): 二進法・n進法（2〜16進数）のあいだで、位取りの展開と割り算の余りを使って数を変換する問題。計算機つき。
+- [一次不定方程式｜数学ツール集](https://yorozu-dougubako.com/math/diophantine.html): 式が1つしかない a x + b y = c について、整数解の有無・特殊解・一般解を求める問題。計算機つき。
+- [中国剰余定理｜数学ツール集](https://yorozu-dougubako.com/math/chinese-remainder.html): x≡a (mod m) の連立合同式（余りの条件）から、条件を満たす数を求める。計算機つき。
+- [二項定理｜数学ツール集](https://yorozu-dougubako.com/math/binomial-theorem.html): (a+b)^n の展開と、二項係数 nCk および特定の項の係数を求める問題。計算機つき。
+- [判別式｜数学ツール集](https://yorozu-dougubako.com/math/discriminant.html): 解の個数・重解の判定。計算機つき。
+- [高次方程式｜数学ツール集](https://yorozu-dougubako.com/math/higher-equations.html): 因数定理・組立除法で解く。計算機つき。
+- [剰余の定理｜数学ツール集](https://yorozu-dougubako.com/math/remainder-theorem.html): 多項式 P(x) を x−a で割った余りが P(a) になることを使い、組立除法で余りと商を求める。計算機つき。
+- [二次不等式｜数学ツール集](https://yorozu-dougubako.com/math/quadratic-inequality.html): 符号表・グラフで不等式を解く。計算機つき。
+- [解と係数の関係｜数学ツール集](https://yorozu-dougubako.com/math/vieta.html): 2次方程式を解かずに解の和・積から対称式の値を求める問題と、2解から方程式を復元する問題。計算機つき。
+- [指数方程式・対数方程式｜数学ツール集](https://yorozu-dougubako.com/math/exp-log-equations.html): 未知数が指数や対数の中に現れる方程式 a^x = b および log_a(x) = b を解く問題。計算機つき。
+- [関数の最大・最小｜数学ツール集](https://yorozu-dougubako.com/math/max-min.html): 定義域つき最大・最小（場合分け）。計算機つき。
+- [分数関数・無理関数と逆関数・合成関数｜数学ツール集](https://yorozu-dougubako.com/math/inverse-composite-functions.html): 分数関数の漸近線と定義域・値域、無理関数の定義域、逆関数の求め方と存在条件、合成関数の計算を扱う問題。。計算機つき。
+- [三角形の面積（ヘロンの公式）｜数学ツール集](https://yorozu-dougubako.com/math/heron.html): 3辺から面積を求める。計算機つき。
+- [円・扇形｜数学ツール集](https://yorozu-dougubako.com/math/circle-sector.html): 円周・面積・弧の長さ・扇形の面積。計算機つき。
+- [円周角の定理｜数学ツール集](https://yorozu-dougubako.com/math/inscribed-angle.html): 中心角と円周角の関係（円周角は中心角の半分）、同じ弧に対する円周角、直径に対する円周角（90°）を使って角度を求める問題。計算機つき。
+- [相似・合同の証明｜数学ツール集](https://yorozu-dougubako.com/math/similarity-congruence.html): 証明の進め方・条件の使い分け。計算機つき。
+- [作図（定規とコンパス）｜数学ツール集](https://yorozu-dougubako.com/math/constructions.html): √n の作図や黄金分割など、作図で得られる点の位置と長さを計算する。計算機つき。
+- [三角形・円の性質｜数学ツール集](https://yorozu-dougubako.com/math/triangle-circle-properties.html): 方べきの定理で円と点に関する線分の長さを、チェバの定理で3直線が1点に交わる条件から辺の比を求める問題を扱う（メネラウス・内心・外心も解説）。。計算機つき。
+- [空間図形と多面体｜数学ツール集](https://yorozu-dougubako.com/math/polyhedra.html): オイラーの多面体定理 V−E+F＝2 を使って頂点・辺・面の数を求め、正多面体の数の組み合わせを確認する問題を扱う。。計算機つき。
+- [立体の表面積と体積｜数学ツール集](https://yorozu-dougubako.com/math/solid-geometry.html): 角柱・円柱・角錐・円錐・球の体積と表面積を、柱体は底面積×高さ、錐体はその1/3、球は公式で求める問題。計算機つき。
+- [円の方程式｜数学ツール集](https://yorozu-dougubako.com/math/circle-equation.html): 中心と半径から円の方程式を立て、一般形から平方完成で中心と半径を読み取り、点と円の位置関係を判定する問題。。計算機つき。
+- [円の接線の方程式と2円の位置関係｜数学ツール集](https://yorozu-dougubako.com/math/circle-tangents.html): 円周上の点や円外の点からの接線の方程式と、中心間距離による2円の位置関係の判定。計算機つき。
+- [直線の方程式と2直線の関係｜数学ツール集](https://yorozu-dougubako.com/math/line-equations.html): 2点から直線の方程式を求め、2直線の平行・垂直の判定と交点の座標を求める問題。。計算機つき。
+- [軌跡と不等式の表す領域｜数学ツール集](https://yorozu-dougubako.com/math/locus-region.html): 条件を満たす点の集まり（軌跡）と不等式の表す領域を扱い、線形計画法で制約のもとでの最大値・最小値を求める問題。。計算機つき。
+- [二次曲線｜数学ツール集](https://yorozu-dougubako.com/math/conic-sections.html): 放物線・楕円・双曲線について、焦点・準線・漸近線・離心率など曲線を決める量を求める問題。。計算機つき。
+- [媒介変数表示と極座標｜数学ツール集](https://yorozu-dougubako.com/math/parametric-polar.html): 直交座標と極座標を相互に変換し、媒介変数表示（サイクロイド）の点の座標を求める問題を扱う。。計算機つき。
+- [正弦定理・余弦定理｜数学ツール集](https://yorozu-dougubako.com/math/sine-cosine-laws.html): 三角形の辺と角を求める。計算機つき。
+- [加法定理｜数学ツール集](https://yorozu-dougubako.com/math/addition-theorems.html): sin(α±β) などの展開・2倍角。計算機つき。
+- [三角関数の合成｜数学ツール集](https://yorozu-dougubako.com/math/trig-synthesis.html): a sinθ＋b cosθ を1つの sin にまとめる。計算機つき。
+- [三角関数のグラフと性質｜数学ツール集](https://yorozu-dougubako.com/math/trig-graphs.html): 弧度法と度数法を換算し、y＝a sin(bx＋c)＋d の振幅・周期・値域を読み取る問題を扱う（一般角も解説）。。計算機つき。
+- [三角関数の方程式・不等式｜数学ツール集](https://yorozu-dougubako.com/math/trig-equations.html): 0°以上360°未満の範囲で sinθ＝a などの方程式と不等式を解く。計算機つき。
+- [条件付き確率｜数学ツール集](https://yorozu-dougubako.com/math/conditional-probability.html): 条件が付いた確率・ベイズの考え方。計算機つき。
+- [二項分布・正規分布｜数学ツール集](https://yorozu-dougubako.com/math/distributions.html): 分布の形と確率の計算の考え方。計算機つき。
+- [ポアソン分布と指数分布｜数学ツール集](https://yorozu-dougubako.com/math/poisson-distribution.html): 平均λ回起こる現象について、ちょうどk回起こる確率と、待ち時間の確率を求める。計算機つき。
+- [情報量とエントロピー｜数学ツール集](https://yorozu-dougubako.com/math/entropy.html): 確率分布から、各事象の自己情報量 −log₂(p) とエントロピー H ＝ −Σ p·log₂(p) を求める問題。。計算機つき。
+- [推定・検定の考え方｜数学ツール集](https://yorozu-dougubako.com/math/estimation-testing.html): 区間推定と仮説検定の枠組み。計算機つき。
+- [中心極限定理｜数学ツール集](https://yorozu-dougubako.com/math/central-limit-theorem.html): 母平均 μ・母標準偏差 σ の集団から大きさ n の標本を取るとき、標本平均がある値以下になる確率を、標準誤差と z 値を使って求める問題。。計算機つき。
+- [t検定・カイ二乗検定｜数学ツール集](https://yorozu-dougubako.com/math/statistical-tests.html): 2×2の分割表のカイ二乗検定と、標本平均のt検定で、差が偶然かどうかを判定する。計算機つき。
+- [相関係数と回帰直線｜数学ツール集](https://yorozu-dougubako.com/math/correlation-regression.html): 2つの量の組データについて、関係の強さと向きを相関係数で測り、一方から他方を予測する回帰直線を求める問題。。計算機つき。
+- [四分位数と箱ひげ図・代表値｜数学ツール集](https://yorozu-dougubako.com/math/quartiles-boxplot.html): データの分布を第1四分位数・中央値・第3四分位数・四分位範囲で要約し、箱ひげ図と外れ値の判定に使う問題。。計算機つき。
+- [度数分布とヒストグラム｜数学ツール集](https://yorozu-dougubako.com/math/histograms.html): 度数分布表の相対度数・累積度数・累積相対度数を求め、階級値を使って平均を近似計算する問題。計算機つき。
+- [近似値と有効数字｜数学ツール集](https://yorozu-dougubako.com/math/approx-significant.html): 測定値を指定された有効数字の桁数に丸める問題と、近似値から真の値の範囲を求める問題。計算機つき。
+- [標本調査｜数学ツール集](https://yorozu-dougubako.com/math/sampling-survey.html): 標本の平均から母集団全体の合計や割合を推定する問題（標本の合計÷標本数×母集団の大きさ）。計算機つき。
+- [期待値｜数学ツール集](https://yorozu-dougubako.com/math/expected-value.html): 値と確率の分布から期待値 E＝Σx・p（と分散）を求め、参加料などと比べて割に合うかを判断する問題。。計算機つき。
+- [マルコフ連鎖｜数学ツール集](https://yorozu-dougubako.com/math/markov-chains.html): 遷移行列で表される状態の移り変わりについて、nステップ後の分布と定常分布を求める。計算機つき。
+- [グラフ理論と最短路（ダイクストラ法）｜数学ツール集](https://yorozu-dougubako.com/math/graph-theory.html): 点と線で表した地図やネットワークで、始点から各頂点までの重みの合計が最小になる道筋（最短路）を求める問題。計算機つき。
+- [漸化式｜数学ツール集](https://yorozu-dougubako.com/math/recurrence.html): 特性方程式・階差数列で一般項を出す。計算機つき。
+- [二階線形漸化式｜数学ツール集](https://yorozu-dougubako.com/math/second-order-recurrence.html): a_{n+2}＝p a_{n+1}＋q a_n の2階線形漸化式を特性方程式で解き、一般項と第n項を求める。計算機つき。
+- [Σの公式｜数学ツール集](https://yorozu-dougubako.com/math/sigma.html): シグマの計算公式と使い方。計算機つき。
+- [部分分数分解による和｜数学ツール集](https://yorozu-dougubako.com/math/partial-fraction-sum.html): 1/(k(k+1)) のような分数の数列を部分分数に分解し、途中の項の相殺（望遠鏡和）で和を求める。計算機つき。
+- [数学的帰納法｜数学ツール集](https://yorozu-dougubako.com/math/induction.html): 証明の型と書き方。計算機つき。
+- [遊びの中の数学（ハノイの塔と魔方陣）｜数学ツール集](https://yorozu-dougubako.com/math/math-puzzles.html): ハノイの塔の最小手数と手順、奇数次の魔方陣の構成を求める。計算機つき。
+- [無限等比級数｜数学ツール集](https://yorozu-dougubako.com/math/geometric-series.html): 初項 a・公比 r の等比数列を無限に足した和 a/(1−r) を求め、|r|≧1 のときは発散と判定する問題。。計算機つき。
+- [ベクトルの成分計算・内積｜数学ツール集](https://yorozu-dougubako.com/math/vector-dot.html): 成分の和・スカラー倍・内積と角度。計算機つき。
+- [位置ベクトルとベクトルの図形への応用｜数学ツール集](https://yorozu-dougubako.com/math/position-vectors.html): 2点の内分点・外分点と、三角形の重心の座標を求める。計算機つき。
+- [直線・平面の方程式｜数学ツール集](https://yorozu-dougubako.com/math/vector-equations.html): ベクトル方程式の立て方。計算機つき。
+- [ベクトルの外積｜数学ツール集](https://yorozu-dougubako.com/math/cross-product.html): 外積と平行四辺形の面積。計算機つき。
+- [ベクトル解析（発散・回転）｜数学ツール集](https://yorozu-dougubako.com/math/vector-calculus.html): ベクトル場の発散（div）と回転（rot）を成分から計算する。計算機つき。
+- [接線の方程式｜数学ツール集](https://yorozu-dougubako.com/math/tangent.html): 曲線上の点における接線。計算機つき。
+- [増減表と極値｜数学ツール集](https://yorozu-dougubako.com/math/extrema.html): 極大・極小とグラフの概形。計算機つき。
+- [関数の凹凸と第2次導関数｜数学ツール集](https://yorozu-dougubako.com/math/concavity.html): 3次関数の第2次導関数の符号から凹凸を判定し、変曲点を求める。計算機つき。
+- [面積（曲線と軸）｜数学ツール集](https://yorozu-dougubako.com/math/area-under-curve.html): 囲まれた面積の求め方。計算機つき。
+- [極限｜数学ツール集](https://yorozu-dougubako.com/math/limits.html): 数列・関数の極限の考え方。計算機つき。
+- [級数の収束判定と収束半径｜数学ツール集](https://yorozu-dougubako.com/math/series-convergence.html): 無限級数が収束するか発散するかを、比判定・p級数・等比級数で判定する。計算機つき。
+- [テイラー展開｜数学ツール集](https://yorozu-dougubako.com/math/taylor.html): 関数を多項式で近似する展開。計算機つき。
+- [微分方程式の基礎｜数学ツール集](https://yorozu-dougubako.com/math/differential-equations.html): 変数分離形などの基本的な解き方と考え方。計算機つき。
+- [二階線形微分方程式｜数学ツール集](https://yorozu-dougubako.com/math/second-order-ode.html): y''＋p y'＋q y＝0 の形の2階線形微分方程式を特性方程式で解く。計算機つき。
+- [偏微分｜数学ツール集](https://yorozu-dougubako.com/math/partial-differentiation.html): 多変数関数の微分（偏微分）。計算機つき。
+- [ラグランジュ乗数法｜数学ツール集](https://yorozu-dougubako.com/math/lagrange-multipliers.html): x²＋y²＝R のような制約のもとで、関数の最大値・最小値を求める。計算機つき。
+- [重積分｜数学ツール集](https://yorozu-dougubako.com/math/multiple-integrals.html): 二重積分の考え方。計算機つき。
+- [重積分の変数変換（ヤコビアン）｜数学ツール集](https://yorozu-dougubako.com/math/jacobian.html): 座標変換のヤコビアン（面積の拡大率）と、極座標による二重積分を計算する。計算機つき。
+- [ニュートン法｜数学ツール集](https://yorozu-dougubako.com/math/newton-method.html): 接線を使って方程式の解に近づく反復法。計算機つき。
+- [フーリエ変換の考え方｜数学ツール集](https://yorozu-dougubako.com/math/fourier.html): 波を周波数の成分に分ける考え方。計算機つき。
+- [ラプラス変換｜数学ツール集](https://yorozu-dougubako.com/math/laplace-transform.html): 微分方程式を代数の計算に直して解くための変換と、その逆変換。計算機つき。
+- [いろいろな関数の微分｜数学ツール集](https://yorozu-dougubako.com/math/differentiation-rules.html): 積・商・合成関数（連鎖律）と三角・指数・対数関数の導関数を公式で求める問題。。計算機つき。
+- [置換積分・部分積分｜数学ツール集](https://yorozu-dougubako.com/math/integration-techniques.html): 置換積分で基本形に帰着させる不定積分と、部分積分公式で種類の違う関数の積を積分する問題。。計算機つき。
+- [積分の応用（体積・曲線の長さ）｜数学ツール集](https://yorozu-dougubako.com/math/integration-applications.html): 回転体の体積を定積分で求める問題と、円弧など曲線の長さを求める問題。。計算機つき。
+- [数値積分（台形公式・シンプソン公式）｜数学ツール集](https://yorozu-dougubako.com/math/numerical-integration.html): 積分を台形公式とシンプソン公式で数値的に近似し、正確な値と比べる。計算機つき。
+- [行列の積｜数学ツール集](https://yorozu-dougubako.com/math/matrix-multiplication.html): 行列同士の積の計算。計算機つき。
+- [逆行列・掃き出し法｜数学ツール集](https://yorozu-dougubako.com/math/inverse-matrix.html): 逆行列と連立方程式の解法。計算機つき。
+- [行列のランクと線形独立｜数学ツール集](https://yorozu-dougubako.com/math/rank-independence.html): 3×3行列のランク（階数）を掃き出し法で求め、ベクトルの組の線形独立・従属を判定する。計算機つき。
+- [行列式｜数学ツール集](https://yorozu-dougubako.com/math/determinant.html): 2×2・3×3 の行列式。計算機つき。
+- [固有値・固有ベクトル｜数学ツール集](https://yorozu-dougubako.com/math/eigenvalues.html): 固有方程式と対角化の考え方。計算機つき。
+- [ジョルダン標準形｜数学ツール集](https://yorozu-dougubako.com/math/jordan-form.html): 固有値が重解の行列が対角化できるかジョルダン細胞になるかを判定し、行列のジョルダン標準形を求める問題に使う。。計算機つき。
+- [二次形式と主軸変換｜数学ツール集](https://yorozu-dougubako.com/math/quadratic-forms.html): xy の項を含む2変数二次形式を、座標を回転させて主軸に沿わせ、XY の項のない標準形に直して形を分類する問題。計算機つき。
+- [線形変換と回転行列｜数学ツール集](https://yorozu-dougubako.com/math/linear-transformation.html): 行列による点の変換と回転。計算機つき。
+- [グラム・シュミットの直交化と最小二乗法｜数学ツール集](https://yorozu-dougubako.com/math/least-squares.html): ベクトルの組をグラム・シュミットで直交化し、データに最小二乗法で直線をあてはめる。計算機つき。
+- [複素数の四則計算｜数学ツール集](https://yorozu-dougubako.com/math/complex-numbers.html): 複素数の和・積・商と共役。計算機つき。
+- [極形式・ド・モアブルの定理｜数学ツール集](https://yorozu-dougubako.com/math/polar-form.html): 偏角と累乗・n乗根。計算機つき。
+- [オイラーの公式と複素指数関数｜数学ツール集](https://yorozu-dougubako.com/math/euler-formula.html): e^{iθ}＝cosθ＋i sinθ を使って、複素数の指数・対数を計算する。計算機つき。
+- [複素積分と留数｜数学ツール集](https://yorozu-dougubako.com/math/residue.html): 有理関数の各極での留数を求め、留数定理で閉曲線に沿った複素積分の値を計算する問題に使う。。計算機つき。
 
 ## 物理ツール集
 
-> 中学理科・高校物理基礎・高校物理・大学レベルの法則辞典と計算機。全157項目、各項目に解説記事があり、多くの項目に計算機もついています。トップは [物理ツール集](https://yorozu-dougubako.github.io/physics/) です。
+> 中学理科・高校物理基礎・高校物理・大学レベルの法則辞典と計算機。全157項目、各項目に解説記事があり、多くの項目に計算機もついています。トップは [物理ツール集](https://yorozu-dougubako.com/physics/) です。
 
-- [等加速度直線運動｜物理ツール集](https://yorozu-dougubako.github.io/physics/uniform-acceleration.html): 初速度・加速度・時間から速度と変位を求める。計算機つき。
-- [自由落下と鉛直投射｜物理ツール集](https://yorozu-dougubako.github.io/physics/free-fall-vertical-throw.html): 高さや初速度から、落下時間・落下速度・最高点の高さを求める。計算機つき。
-- [フックの法則と弾性力｜物理ツール集](https://yorozu-dougubako.github.io/physics/hookes-law.html): ばね定数と力・質量から、ばねの伸びと弾性エネルギーを求める。計算機つき。
-- [力学的エネルギー保存則｜物理ツール集](https://yorozu-dougubako.github.io/physics/mechanical-energy-conservation.html): 質量・高さ・初速度から位置エネルギーと地面での速さ・運動エネルギーを求める。計算機つき。
-- [単振動｜物理ツール集](https://yorozu-dougubako.github.io/physics/simple-harmonic-motion.html): 振幅・周期・時刻から単振動の変位・速度・加速度を求める。計算機つき。
-- [熱量と比熱・熱容量｜物理ツール集](https://yorozu-dougubako.github.io/physics/calorimetry-specific-heat.html): 質量・比熱・温度変化から熱量を求め、温度の違う2つの物質の混合温度を求める。計算機つき。
-- [気体の状態方程式｜物理ツール集](https://yorozu-dougubako.github.io/physics/ideal-gas-equation.html): 圧力・体積・温度から気体の物質量と分子数を求める。計算機つき。
-- [波の基本量｜物理ツール集](https://yorozu-dougubako.github.io/physics/wave-basics.html): 波の速さ・振動数・波長のうち2つから残り1つと周期を求める。計算機つき。
-- [音の速さ｜物理ツール集](https://yorozu-dougubako.github.io/physics/speed-of-sound.html): 気温から音の速さを求め、距離から音が届く時間を求める。計算機つき。
-- [ドップラー効果｜物理ツール集](https://yorozu-dougubako.github.io/physics/doppler-effect.html): 音源と観測者の運動から、観測される音の振動数を求める。計算機つき。
-- [レンズの写像公式｜物理ツール集](https://yorozu-dougubako.github.io/physics/lens-imaging-formula.html): 焦点距離と物体の距離から、像ができる位置と倍率を求める。計算機つき。
-- [電流とオームの法則｜物理ツール集](https://yorozu-dougubako.github.io/physics/current-and-ohms-law.html): 電圧・電流・抵抗のうち2つから残り1つを求める。計算機つき。
-- [抵抗の直列・並列合成｜物理ツール集](https://yorozu-dougubako.github.io/physics/resistors-series-parallel.html): 抵抗の直列・並列接続の合成抵抗を求める。計算機つき。
-- [電力とジュール熱｜物理ツール集](https://yorozu-dougubako.github.io/physics/electric-power-and-joule-heat.html): 電圧・電流・時間から電力と電力量（発熱量）を求める。計算機つき。
-- [コンデンサー｜物理ツール集](https://yorozu-dougubako.github.io/physics/capacitor-basics.html): 電気容量と電圧から蓄えられる電荷と静電エネルギーを求め、2つのコンデンサーの合成容量を求める。計算機つき。
-- [光電効果｜物理ツール集](https://yorozu-dougubako.github.io/physics/photoelectric-effect.html): 振動数または波長と仕事関数から光子のエネルギーと電子の最大運動エネルギーを求める。計算機つき。
-- [速さ・速度・加速度｜物理ツール集](https://yorozu-dougubako.github.io/physics/velocity-acceleration.html): 距離と時間から平均の速さを求める／初速度・加速度・時間から速度と変位を求める。計算機つき。
-- [水平投射と斜方投射｜物理ツール集](https://yorozu-dougubako.github.io/physics/projectile-motion.html): 初速度・角度・初期高さから、滞空時間・射程・最高点の高さを求める。計算機つき。
-- [力の合成と分解｜物理ツール集](https://yorozu-dougubako.github.io/physics/force-composition.html): なす角のある2つの力から、合力の大きさと向きを求める。計算機つき。
-- [力のつり合い｜物理ツール集](https://yorozu-dougubako.github.io/physics/force-equilibrium.html): 2つの力がつり合っているか判定する／斜面上の重力を平行・垂直の分力に分ける。計算機つき。
-- [摩擦力｜物理ツール集](https://yorozu-dougubako.github.io/physics/friction.html): 質量と摩擦係数から最大静止摩擦力・動摩擦力を求め、引く力で静止するか滑るか判定する。計算機つき。
-- [斜面上の運動｜物理ツール集](https://yorozu-dougubako.github.io/physics/motion-on-incline.html): 斜面上の物体について、垂直抗力・摩擦力・加速度を求める。計算機つき。
-- [運動方程式｜物理ツール集](https://yorozu-dougubako.github.io/physics/equation-of-motion.html): 質量と力から加速度を求める。糸でつながれた2物体の加速度と張力も求める。計算機つき。
-- [相対速度｜物理ツール集](https://yorozu-dougubako.github.io/physics/relative-velocity.html): 2つの物体の相対速度を求める。川を渡る船の向ける角度と渡る時間も求める。計算機つき。
-- [仕事と仕事率｜物理ツール集](https://yorozu-dougubako.github.io/physics/work-and-power.html): 力と距離から仕事と仕事率を求める。斜面で持ち上げるときの引く力も求める。計算機つき。
-- [運動量と力積｜物理ツール集](https://yorozu-dougubako.github.io/physics/momentum-and-impulse.html): 速度の変化から運動量の変化と、衝突時に働いた平均の力を求める。計算機つき。
-- [運動量保存則と衝突｜物理ツール集](https://yorozu-dougubako.github.io/physics/momentum-conservation.html): 衝突して合体する2物体の速度や、分裂した物体の速さを求める。計算機つき。
-- [反発係数｜物理ツール集](https://yorozu-dougubako.github.io/physics/coefficient-of-restitution.html): 落下と跳ね上がりの高さから反発係数を求め、2球の衝突後の速度を求める。計算機つき。
-- [等速円運動｜物理ツール集](https://yorozu-dougubako.github.io/physics/uniform-circular-motion.html): 半径と周期・回転数から円運動の角速度・速さ・向心加速度を求める。計算機つき。
-- [慣性力と遠心力｜物理ツール集](https://yorozu-dougubako.github.io/physics/inertial-and-centrifugal-force.html): エレベーターの見かけの重さと、カーブでの遠心力と必要な摩擦係数を求める。計算機つき。
-- [万有引力｜物理ツール集](https://yorozu-dougubako.github.io/physics/universal-gravitation.html): 2つの物体の間にはたらく万有引力と、人工衛星の速さと公転周期を求める。計算機つき。
-- [脱出速度と衛星の運動｜物理ツール集](https://yorozu-dougubako.github.io/physics/escape-velocity-satellites.html): 人工衛星の速さと公転周期と、天体からの脱出速度（第二宇宙速度）を求める。計算機つき。
-- [ケプラーの法則｜物理ツール集](https://yorozu-dougubako.github.io/physics/keplers-laws.html): 惑星の公転周期と軌道長半径をケプラーの第3法則で互いに求める。計算機つき。
-- [単振り子とばね振り子｜物理ツール集](https://yorozu-dougubako.github.io/physics/pendulum-and-spring-oscillator.html): 単振り子とばね振り子の周期と振動数を求める。計算機つき。
-- [重心｜物理ツール集](https://yorozu-dougubako.github.io/physics/center-of-mass.html): 複数の物体の質量と位置から重心の位置を求める。計算機つき。
-- [力のモーメントと剛体のつり合い｜物理ツール集](https://yorozu-dougubako.github.io/physics/torque-and-rigid-body-equilibrium.html): 力のモーメントと、てこがつり合う支点からの距離を求める。計算機つき。
-- [圧力｜物理ツール集](https://yorozu-dougubako.github.io/physics/pressure.html): 力と面積から圧力を、深さから水圧を求める。計算機つき。
-- [ばねの合成｜物理ツール集](https://yorozu-dougubako.github.io/physics/spring-combination.html): 直列・並列につないだ2つのばねの合成ばね定数と、力を加えたときの伸びを求める。計算機つき。
-- [慣性モーメントと回転の運動方程式｜物理ツール集](https://yorozu-dougubako.github.io/physics/moment-of-inertia.html): 形状と質量・寸法から慣性モーメントを求め、回転エネルギーを計算する。計算機つき。
-- [角運動量とその保存則｜物理ツール集](https://yorozu-dougubako.github.io/physics/angular-momentum.html): 質点の角運動量を求め、慣性モーメントの変化による角速度の変化を保存則から求める。計算機つき。
-- [剛体の転がり運動｜物理ツール集](https://yorozu-dougubako.github.io/physics/rolling-motion.html): 斜面を滑らずに転がる剛体の加速度を求め、形による違いを比べる。解説記事のみ。
-- [減衰振動・強制振動と共振｜物理ツール集](https://yorozu-dougubako.github.io/physics/damped-and-forced-oscillation.html): 固有振動数と駆動力の振動数、Q値から強制振動の振幅倍率を求める。計算機つき。
-- [コリオリ力とフーコー振り子｜物理ツール集](https://yorozu-dougubako.github.io/physics/coriolis-force.html): 回転する地球上で動く物体のずれの大きさと、フーコー振り子の振動面の回転速度を求める。解説記事のみ。
-- [二体問題と換算質量｜物理ツール集](https://yorozu-dougubako.github.io/physics/two-body-problem.html): 2つの物体の質量から換算質量を求め、連星の公転周期を求める。解説記事のみ。
-- [ラグランジュ力学と最小作用の原理｜物理ツール集](https://yorozu-dougubako.github.io/physics/lagrangian-mechanics.html): ラグランジアンからオイラー・ラグランジュ方程式で拘束のある系の運動方程式を立てる。解説記事のみ。
-- [潜熱と物質の三態｜物理ツール集](https://yorozu-dougubako.github.io/physics/latent-heat-phase-change.html): 質量と潜熱から融解・蒸発に必要な熱量を求め、氷から水蒸気までの熱量の内訳を求める。計算機つき。
-- [熱膨張｜物理ツール集](https://yorozu-dougubako.github.io/physics/thermal-expansion.html): 線膨張率と温度変化から長さの伸びを求め、体積膨張率から体積の増加を求める。計算機つき。
-- [ボイル・シャルルの法則｜物理ツール集](https://yorozu-dougubako.github.io/physics/boyle-charles-law.html): 圧力の変化からボイルの法則で、温度の変化からシャルルの法則で気体の体積を求める。計算機つき。
-- [気体分子運動論｜物理ツール集](https://yorozu-dougubako.github.io/physics/kinetic-theory-of-gases.html): 温度と分子量から気体分子の平均運動エネルギーと二乗平均速度を求める。計算機つき。
-- [熱力学第一法則｜物理ツール集](https://yorozu-dougubako.github.io/physics/first-law-of-thermodynamics.html): 吸収した熱と気体がした仕事から内部エネルギーの変化を求め、内部エネルギーの変化と熱から仕事を求める。計算機つき。
-- [気体の状態変化｜物理ツール集](https://yorozu-dougubako.github.io/physics/gas-state-changes.html): 等温・定圧・定積変化で気体のした仕事・吸収した熱・内部エネルギーの変化を求める。計算機つき。
-- [熱機関の効率とヒートポンプ｜物理ツール集](https://yorozu-dougubako.github.io/physics/heat-engine-efficiency.html): 吸収した熱と排出した熱から熱機関の仕事と熱効率、ヒートポンプの成績係数を求める。計算機つき。
-- [熱伝導と熱の移動｜物理ツール集](https://yorozu-dougubako.github.io/physics/heat-conduction.html): 熱伝導率・断面積・厚さ・温度差から単位時間に流れる熱と、流れた熱量を求める。計算機つき。
-- [黒体放射｜物理ツール集](https://yorozu-dougubako.github.io/physics/blackbody-radiation.html): 温度から黒体放射のピーク波長と単位面積あたりの放射エネルギーを求める。計算機つき。
-- [熱力学第二法則とエントロピー｜物理ツール集](https://yorozu-dougubako.github.io/physics/second-law-entropy.html): 等温可逆変化で吸収した熱と温度から、温度変化で質量・比熱・温度からエントロピー変化を求める。計算機つき。
-- [カルノーサイクル｜物理ツール集](https://yorozu-dougubako.github.io/physics/carnot-cycle.html): 高温源と低温源の温度から、熱機関の効率の上限（カルノー効率）を求める。計算機つき。
-- [断熱変化とポアソンの式｜物理ツール集](https://yorozu-dougubako.github.io/physics/adiabatic-process-poisson.html): 断熱変化で体積を変えたときの気体の温度・圧力の変化を求める。計算機つき。
-- [マクスウェル分布｜物理ツール集](https://yorozu-dougubako.github.io/physics/maxwell-distribution.html): 気体分子の速さの分布と、最確速度・平均速度・二乗平均速度の3つの代表値を求める。解説記事のみ。
-- [ボルツマン分布と統計力学の入口｜物理ツール集](https://yorozu-dougubako.github.io/physics/boltzmann-distribution.html): ボルツマン分布 exp(−E/kT) を使って、状態の割合や高度による大気密度の減少を求める。解説記事のみ。
-- [横波と縦波｜物理ツール集](https://yorozu-dougubako.github.io/physics/transverse-and-longitudinal-waves.html): 波を横波と縦波に分類し、縦波の疎密を横波表示に読み替える。解説記事のみ。
-- [波の式｜物理ツール集](https://yorozu-dougubako.github.io/physics/wave-function.html): 振幅・周期・波長から、ある位置・ある時刻における波の変位と波の速さを求める。計算機つき。
-- [重ね合わせと干渉｜物理ツール集](https://yorozu-dougubako.github.io/physics/superposition-and-interference.html): 2つの波の行路差と波長から、強め合うか弱め合うかを判定する。解説記事のみ。
-- [定常波｜物理ツール集](https://yorozu-dougubako.github.io/physics/standing-waves.html): 波の速さ・媒質の長さ・倍振動の次数から定常波の固有振動数と波長を求める。計算機つき。
-- [波の反射・屈折・回折｜物理ツール集](https://yorozu-dougubako.github.io/physics/wave-reflection-refraction-diffraction.html): 波が境界面や障害物に出会ったときの反射・屈折・回折の振る舞いを判断する。解説記事のみ。
-- [うなり｜物理ツール集](https://yorozu-dougubako.github.io/physics/beats.html): 2つの音の振動数から、うなりの振動数と周期、聞こえる音の振動数を求める。計算機つき。
-- [弦の振動｜物理ツール集](https://yorozu-dougubako.github.io/physics/vibrating-string.html): 張力・線密度・弦の長さから、弦を伝わる波の速さと基本振動数・倍振動の振動数を求める。計算機つき。
-- [気柱の共鳴｜物理ツール集](https://yorozu-dougubako.github.io/physics/air-column-resonance.html): 管の種類・管の長さ・共鳴の次数・音速から、気柱が共鳴する振動数を求める。計算機つき。
-- [音の大きさとデシベル｜物理ツール集](https://yorozu-dougubako.github.io/physics/sound-level-decibel.html): 音の強さの比から音の大きさのレベル（デシベル）を求め、音源からの距離でレベルがどれだけ下がるかを求める。計算機つき。
-- [波動方程式｜物理ツール集](https://yorozu-dougubako.github.io/physics/wave-equation.html): 波動方程式の各記号の意味を理解し、波形が形を保って進む解を確かめる。解説記事のみ。
-- [群速度と位相速度｜物理ツール集](https://yorozu-dougubako.github.io/physics/group-and-phase-velocity.html): 位相速度と群速度を計算し、分散のある媒質で両者がどう違うかを比べる。解説記事のみ。
-- [フーリエ解析と音色｜物理ツール集](https://yorozu-dougubako.github.io/physics/fourier-analysis-timbre.html): 音の波形を周波数成分に分解し、倍音構成から音色の違いを読み取る。解説記事のみ。
-- [光の反射と平面鏡の像｜物理ツール集](https://yorozu-dougubako.github.io/physics/light-reflection-and-mirror-image.html): 入射角から反射角と光線のなす角を求め、平面鏡の像ができる位置と大きさを求める。計算機つき。
-- [光の屈折とスネルの法則｜物理ツール集](https://yorozu-dougubako.github.io/physics/refraction-snells-law.html): 2つの媒質の屈折率と入射角から屈折角を求め、全反射が起こるかどうかを判定する。計算機つき。
-- [全反射と臨界角｜物理ツール集](https://yorozu-dougubako.github.io/physics/total-internal-reflection.html): 密な媒質と疎な媒質の屈折率から臨界角を求め、与えられた入射角で全反射するかどうかを判定する。計算機つき。
-- [球面鏡の写像公式｜物理ツール集](https://yorozu-dougubako.github.io/physics/spherical-mirror.html): 球面鏡の焦点距離と物体の距離から、像ができる位置と倍率、像の種類を求める。計算機つき。
-- [光学器械（顕微鏡・望遠鏡）｜物理ツール集](https://yorozu-dougubako.github.io/physics/optical-instruments.html): ルーペ・顕微鏡・望遠鏡の倍率（角倍率・総合倍率）を求める。計算機つき。
-- [光の分散とスペクトル｜物理ツール集](https://yorozu-dougubako.github.io/physics/dispersion-and-spectrum.html): 波長による屈折率の違い（分散）で白色光が分かれる仕組みと、スペクトルの種類から元素を同定する方法を理解する。解説記事のみ。
-- [光の速さと屈折率｜物理ツール集](https://yorozu-dougubako.github.io/physics/refractive-index-and-light-speed.html): 屈折率から媒質中の光の速さを求め、媒質中の光速から屈折率を求める。計算機つき。
-- [ヤングの干渉実験｜物理ツール集](https://yorozu-dougubako.github.io/physics/youngs-interference.html): 二重スリットの明線の間隔から光の波長を求め、波長から明線の間隔を求める。計算機つき。
-- [回折格子｜物理ツール集](https://yorozu-dougubako.github.io/physics/diffraction-grating.html): 回折格子で明線が現れる角度を求め、格子の本数から格子定数を求める。計算機つき。
-- [薄膜干渉｜物理ツール集](https://yorozu-dougubako.github.io/physics/thin-film-interference.html): 薄膜の反射光が強め合う波長を、膜の屈折率と厚さから求める。計算機つき。
-- [ニュートンリング｜物理ツール集](https://yorozu-dougubako.github.io/physics/newtons-rings.html): レンズの曲率半径と光の波長から、ニュートンリングの暗環の半径を求める。計算機つき。
-- [偏光とマリュスの法則｜物理ツール集](https://yorozu-dougubako.github.io/physics/polarization-malus.html): 入射光の強さと偏光方向との角度から、検光子を透過した光の強さを求める。計算機つき。
-- [回折限界と分解能｜物理ツール集](https://yorozu-dougubako.github.io/physics/diffraction-limit-resolution.html): 波長とレンズ・望遠鏡の口径から、回折で決まる最小分離角と分解できる最小の間隔を求める。計算機つき。
-- [レーザーの原理｜物理ツール集](https://yorozu-dougubako.github.io/physics/laser-principles.html): 誘導放出・反転分布・共振器の3要素から、レーザーが単色性・指向性・可干渉性をもつ理由を理解する。解説記事のみ。
-- [静電気と帯電｜物理ツール集](https://yorozu-dougubako.github.io/physics/static-electricity.html): 摩擦による帯電の仕組み（電子の移動）と帯電列を理解し、静電気の利用と事故防止の例を説明する。解説記事のみ。
-- [クーロンの法則｜物理ツール集](https://yorozu-dougubako.github.io/physics/coulombs-law.html): 2つの点電荷の大きさと距離から、はたらく静電気力の大きさと引力・斥力を求める。計算機つき。
-- [電場と電気力線｜物理ツール集](https://yorozu-dougubako.github.io/physics/electric-field.html): 点電荷が作る電場の強さと向き、および電場中の電荷が受ける力の大きさと向きを求める。計算機つき。
-- [電位と等電位面｜物理ツール集](https://yorozu-dougubako.github.io/physics/electric-potential.html): 点電荷が作る電位と、電荷を電位の異なる点へ移すときに電場がする仕事を求める。計算機つき。
-- [ガウスの法則｜物理ツール集](https://yorozu-dougubako.github.io/physics/gausss-law.html): 球状の電荷・無限平板・無限直線が作る電場の強さをガウスの法則から求める。計算機つき。
-- [誘電体とコンデンサーの応用｜物理ツール集](https://yorozu-dougubako.github.io/physics/dielectric-capacitor.html): 平行板コンデンサーの電気容量を面積・間隔・比誘電率から求め、誘電体を入れる前後の容量の変化を求める。計算機つき。
-- [抵抗率｜物理ツール集](https://yorozu-dougubako.github.io/physics/resistivity.html): 抵抗率と導線の長さ・断面積から電気抵抗を求める。計算機つき。
-- [キルヒホッフの法則｜物理ツール集](https://yorozu-dougubako.github.io/physics/kirchhoffs-laws.html): 直列回路の電流と各抵抗での電圧降下、並列回路の各枝への分流を求める。計算機つき。
-- [半導体とダイオード｜物理ツール集](https://yorozu-dougubako.github.io/physics/semiconductor-and-diode.html): n型・p型半導体のキャリアとpn接合の整流作用を理解し、ダイオードに流れる電流の向きを判断する。解説記事のみ。
-- [磁場と磁力線｜物理ツール集](https://yorozu-dougubako.github.io/physics/magnetic-field-basics.html): 磁石のまわりの磁力線の向きを描き、方位磁針のN極が指す向きから磁場の向きを読み取る。解説記事のみ。
-- [電流が作る磁場｜物理ツール集](https://yorozu-dougubako.github.io/physics/magnetic-field-of-current.html): 直線電流のまわり・円形電流の中心・ソレノイド内部の磁場の強さと磁束密度を求める。計算機つき。
-- [ローレンツ力と荷電粒子の運動｜物理ツール集](https://yorozu-dougubako.github.io/physics/lorentz-force.html): 磁場中を動く電荷が受けるローレンツ力の大きさと、一様磁場中の円運動の半径・周期を求める。計算機つき。
-- [電流が磁場から受ける力｜物理ツール集](https://yorozu-dougubako.github.io/physics/force-on-current.html): 磁場の中に置かれた導線を流れる電流が受ける力の大きさを求める。計算機つき。
-- [電磁誘導とレンツの法則｜物理ツール集](https://yorozu-dougubako.github.io/physics/electromagnetic-induction.html): 磁束の変化による誘導起電力と、磁場中を動く導体棒に生じる起電力を求める。計算機つき。
-- [自己誘導とコイル｜物理ツール集](https://yorozu-dougubako.github.io/physics/self-inductance.html): 自己インダクタンスと電流の変化・時間から自己誘導起電力の大きさを求め、自己インダクタンスと電流からコイルに蓄えられる磁場のエネルギーを求める。計算機つき。
-- [変圧器と相互誘導｜物理ツール集](https://yorozu-dougubako.github.io/physics/transformer.html): 一次・二次コイルの巻数と一次電圧から二次電圧を求め、理想変圧器の電力保存から二次電流と電力を求める。計算機つき。
-- [発電機とモーター｜物理ツール集](https://yorozu-dougubako.github.io/physics/generator-and-motor.html): 発電機で交流が生まれる仕組みと、モーターが整流子で回り続ける仕組みを、電流・磁場・力の向きで説明する。解説記事のみ。
-- [交流の基礎｜物理ツール集](https://yorozu-dougubako.github.io/physics/ac-basics.html): 電圧の最大値から実効値と平均値を求め、実効値・周波数・時刻から交流電圧の瞬時値を求める。計算機つき。
-- [交流回路とリアクタンス｜物理ツール集](https://yorozu-dougubako.github.io/physics/ac-circuits-reactance.html): 周波数と抵抗・インダクタンス・電気容量から誘導性・容量性リアクタンスとインピーダンスを求め、電圧が分かれば電流を求める。計算機つき。
-- [RLC直列共振｜物理ツール集](https://yorozu-dougubako.github.io/physics/rlc-series-resonance.html): インダクタンスと電気容量からRLC直列回路の共振周波数を求め、抵抗が分かれば共振の鋭さを表すQ値を求める。計算機つき。
-- [電磁波｜物理ツール集](https://yorozu-dougubako.github.io/physics/electromagnetic-waves.html): 波長から振動数、振動数から波長を、真空中の光速との関係 c＝fλ から求める。計算機つき。
-- [ホール効果｜物理ツール集](https://yorozu-dougubako.github.io/physics/hall-effect.html): 電流・磁束密度・キャリア密度・試料の厚さからホール電圧を求める。計算機つき。
-- [アンペールの法則とビオ・サバールの法則｜物理ツール集](https://yorozu-dougubako.github.io/physics/ampere-and-biot-savart.html): 磁束密度と半径から閉回路を貫く全電流を求める、または電流素片が作る磁束密度を求める。計算機つき。
-- [マクスウェル方程式｜物理ツール集](https://yorozu-dougubako.github.io/physics/maxwell-equations.html): マクスウェル方程式の4つの式がそれぞれ何を表すかを読み取り、真空中の光速を ε0 と μ0 から求める。解説記事のみ。
-- [RC回路の過渡現象｜物理ツール集](https://yorozu-dougubako.github.io/physics/rc-transient.html): 抵抗と電気容量から時定数を求め、充電・放電の途中のコンデンサーの電圧と回路の電流を求める。計算機つき。
-- [ポインティングベクトル｜物理ツール集](https://yorozu-dougubako.github.io/physics/poynting-vector.html): ポインティングベクトルから電磁エネルギーの流れる向きと単位面積あたりのエネルギーの流れ（強さ）を求める。解説記事のみ。
-- [浮力とアルキメデスの原理｜物理ツール集](https://yorozu-dougubako.github.io/physics/buoyancy-archimedes.html): 液体中の物体が受ける浮力を求め、物体が浮くか沈むかを判定する。計算機つき。
-- [パスカルの原理｜物理ツール集](https://yorozu-dougubako.github.io/physics/pascals-principle.html): 小さいピストンに加えた力から、大きいピストンに出る力と持ち上がる距離を求める。計算機つき。
-- [連続の式｜物理ツール集](https://yorozu-dougubako.github.io/physics/continuity-equation.html): 断面積が変わる管の中の流速の変化と体積流量を求める。計算機つき。
-- [ベルヌーイの定理｜物理ツール集](https://yorozu-dougubako.github.io/physics/bernoullis-theorem.html): 流れる流体の2点のあいだで圧力を求め、流速から動圧を求める。計算機つき。
-- [粘性とストークスの法則｜物理ツール集](https://yorozu-dougubako.github.io/physics/viscosity-stokes-law.html): 粘性のある流体の中を落ちる小さな球の終端速度と、球が受ける抗力を求める。計算機つき。
-- [レイノルズ数｜物理ツール集](https://yorozu-dougubako.github.io/physics/reynolds-number.html): 密度・流速・代表長さ・粘性係数からレイノルズ数を求め、流れの状態を見分ける。計算機つき。
-- [揚力とマグヌス効果｜物理ツール集](https://yorozu-dougubako.github.io/physics/lift-and-magnus-effect.html): 翼の揚力の仕組みと、回転する球が曲がるマグヌス効果を説明する。解説記事のみ。
-- [表面張力と毛細管現象｜物理ツール集](https://yorozu-dougubako.github.io/physics/surface-tension-capillarity.html): 毛細管上昇の高さと、表面張力による力を求める。計算機つき。
-- [トリチェリの定理｜物理ツール集](https://yorozu-dougubako.github.io/physics/torricellis-theorem.html): 水面から穴までの深さから流出速度を求め、体積流量と到達距離に応用する。計算機つき。
-- [ナビエ・ストークス方程式の考え方｜物理ツール集](https://yorozu-dougubako.github.io/physics/navier-stokes-equation.html): ナビエ・ストークス方程式の各項の意味を読み取り、静止流体など簡単な場合に適用する。解説記事のみ。
-- [光子のエネルギーとプランク定数｜物理ツール集](https://yorozu-dougubako.github.io/physics/photon-energy.html): 振動数または波長から光子1個のエネルギーを J と eV で求める。計算機つき。
-- [コンプトン効果｜物理ツール集](https://yorozu-dougubako.github.io/physics/compton-effect.html): 入射X線の波長と散乱角から波長の変化と散乱後の波長を求める。計算機つき。
-- [ド・ブロイ波と物質波｜物理ツール集](https://yorozu-dougubako.github.io/physics/de-broglie-waves.html): 加速電圧で加速された電子、または質量と速さが与えられた粒子のド・ブロイ波長を求める。計算機つき。
-- [ボーアの水素原子模型｜物理ツール集](https://yorozu-dougubako.github.io/physics/bohr-model.html): 主量子数から水素原子の電子の軌道半径とエネルギー準位、電子の速さを求める。計算機つき。
-- [水素スペクトルと準位間遷移｜物理ツール集](https://yorozu-dougubako.github.io/physics/hydrogen-spectrum-transitions.html): 水素原子の下の準位と上の準位から、放出される光子のエネルギーと波長と系列を求める。計算機つき。
-- [X線の発生と性質｜物理ツール集](https://yorozu-dougubako.github.io/physics/x-rays.html): X線管の電圧から最短波長を、またはX線の波長から光子のエネルギーを求める。計算機つき。
-- [放射性崩壊と半減期｜物理ツール集](https://yorozu-dougubako.github.io/physics/radioactive-decay-half-life.html): 半減期と経過時間から残りの量と残存割合を、または残存割合から経過時間を求める。計算機つき。
-- [質量欠損と結合エネルギー｜物理ツール集](https://yorozu-dougubako.github.io/physics/binding-energy-mass-defect.html): 陽子と中性子の数と原子の質量から質量欠損と結合エネルギーを、または質量欠損から結合エネルギーを求める。計算機つき。
-- [核分裂と核融合｜物理ツール集](https://yorozu-dougubako.github.io/physics/nuclear-fission-fusion.html): 核分裂と核融合の反応式を書き、質量欠損から放出エネルギーを求め、連鎖反応と臨界を説明する。解説記事のみ。
-- [不確定性原理｜物理ツール集](https://yorozu-dougubako.github.io/physics/uncertainty-principle.html): 位置の不確定さから運動量や速度の不確定さの下限を求める。計算機つき。
-- [シュレーディンガー方程式の考え方｜物理ツール集](https://yorozu-dougubako.github.io/physics/schrodinger-equation.html): 波動関数と確率解釈を理解し、井戸型ポテンシャルや水素原子の定常状態とエネルギー固有値を求める。解説記事のみ。
-- [井戸型ポテンシャルと量子数｜物理ツール集](https://yorozu-dougubako.github.io/physics/particle-in-a-box.html): 箱の幅と量子数から電子のエネルギー準位とド・ブロイ波長を求める。計算機つき。
-- [トンネル効果｜物理ツール集](https://yorozu-dougubako.github.io/physics/quantum-tunneling.html): エネルギー障壁に対するトンネル透過率の厚さ・高さ依存性を見積もり、その応用を説明する。解説記事のみ。
-- [素粒子とクォーク｜物理ツール集](https://yorozu-dougubako.github.io/physics/elementary-particles-quarks.html): 素粒子をクォーク・レプトン・ゲージ粒子に分類し、陽子・中性子のクォーク構成と電荷を求める。解説記事のみ。
-- [量子もつれとベルの不等式｜物理ツール集](https://yorozu-dougubako.github.io/physics/entanglement-bell.html): もつれ状態の相関をベルの不等式（CHSH形）と比べ、局所的な隠れた変数で説明できるかを判定する。解説記事のみ。
-- [パウリの排他原理と周期表｜物理ツール集](https://yorozu-dougubako.github.io/physics/pauli-exclusion-periodic-table.html): 量子数から殻・軌道の収容数を求め、原子の電子配置を書き、周期表での位置と化学的性質を説明する。解説記事のみ。
-- [時間の遅れ｜物理ツール集](https://yorozu-dougubako.github.io/physics/time-dilation.html): 速さ β＝v/c からローレンツ因子 γ を求め、固有時間に対して時間がどれだけ遅れて進むかと、ミューオンが寿命のあいだに進める距離を求める。計算機つき。
-- [ローレンツ収縮｜物理ツール集](https://yorozu-dougubako.github.io/physics/length-contraction.html): 静止したときの長さ L0 と速さ β＝v/c から、ローレンツ因子 γ と運動方向に収縮した長さ L を求める。計算機つき。
-- [ローレンツ変換｜物理ツール集](https://yorozu-dougubako.github.io/physics/lorentz-transformation.html): 速さ β＝v/c で運動する慣性系へのローレンツ変換で、位置 x と時刻 t を x' と t' に換算する。計算機つき。
-- [相対論的運動量とエネルギー｜物理ツール集](https://yorozu-dougubako.github.io/physics/relativistic-energy-momentum.html): 静止質量と速さ β＝v/c から、ローレンツ因子 γ、相対論的運動量、静止エネルギー、全エネルギーと運動エネルギーを求める。計算機つき。
-- [ブラックホールとシュワルツシルト半径｜物理ツール集](https://yorozu-dougubako.github.io/physics/black-hole-schwarzschild.html): 天体の質量からシュワルツシルト半径を求める。計算機つき。
-- [ハッブル・ルメートルの法則と宇宙の膨張｜物理ツール集](https://yorozu-dougubako.github.io/physics/hubble-lemaitre-law.html): 銀河までの距離から後退速度を求める、またはハッブル定数から宇宙の年齢を見積もる。計算機つき。
-- [結晶とブラッグ反射｜物理ツール集](https://yorozu-dougubako.github.io/physics/bragg-diffraction-crystals.html): 格子面間隔・X線の波長・回折の次数からブラッグ角を求める。計算機つき。
-- [熱電効果｜物理ツール集](https://yorozu-dougubako.github.io/physics/thermoelectric-effect.html): ゼーベック係数と温度差から起電力を求め、ペルチェ係数・電流・時間から接合部の熱量を求める。計算機つき。
-- [バンド理論｜物理ツール集](https://yorozu-dougubako.github.io/physics/band-theory.html): エネルギーバンドの詰まり方から、物質が導体・半導体・絶縁体のどれになるかを判断する。解説記事のみ。
-- [トランジスタの仕組み｜物理ツール集](https://yorozu-dougubako.github.io/physics/transistor.html): バイポーラトランジスタの電流増幅率からコレクタ電流を求め、増幅とスイッチ動作の仕組みを理解する。解説記事のみ。
-- [特殊相対性理論の2つの原理｜物理ツール集](https://yorozu-dougubako.github.io/physics/special-relativity-principles.html): 相対性原理と光速不変の原理の内容を理解し、同時の相対性と時間の遅れが導かれる筋道をたどる。解説記事のみ。
-- [E＝mc²の意味｜物理ツール集](https://yorozu-dougubako.github.io/physics/mass-energy-equivalence.html): 質量とエネルギーの等価と静止エネルギーの意味を理解し、質量から換算されるエネルギーの大きさを見積もる。解説記事のみ。
-- [一般相対性理論の考え方｜物理ツール集](https://yorozu-dougubako.github.io/physics/general-relativity.html): 等価原理と時空の曲がりの考え方を理解し、水星の近日点移動・重力レンズ・GPS補正などの証拠と結びつける。解説記事のみ。
-- [ビッグバンと宇宙マイクロ波背景放射｜物理ツール集](https://yorozu-dougubako.github.io/physics/big-bang-and-cmb.html): ビッグバンの証拠である宇宙マイクロ波背景放射と、初期宇宙の元素合成が予言する水素とヘリウムの比率を理解する。解説記事のみ。
-- [恒星の進化と主系列｜物理ツール集](https://yorozu-dougubako.github.io/physics/stellar-evolution.html): HR図と主系列から星の性質を読み、質量によって決まる恒星の進化の道筋と最期をたどる。解説記事のみ。
-- [重力波｜物理ツール集](https://yorozu-dougubako.github.io/physics/gravitational-waves.html): 重力波が時空のひずみとして伝わる仕組みを理解し、検出されたひずみの大きさと合体で放出されたエネルギーを見積もる。解説記事のみ。
-- [超伝導｜物理ツール集](https://yorozu-dougubako.github.io/physics/superconductivity.html): 超伝導になる条件と、ゼロ抵抗・マイスナー効果がどんな現象かを判断する。解説記事のみ。
-- [強磁性と磁区｜物理ツール集](https://yorozu-dougubako.github.io/physics/ferromagnetism.html): 磁区のそろい方から強磁性・ヒステリシス・キュリー温度での変化を説明する。解説記事のみ。
-- [圧電効果｜物理ツール集](https://yorozu-dougubako.github.io/physics/piezoelectric-effect.html): 圧電体に加えた力から生じる電荷・電圧を求め、逆効果の変形と使い分ける。解説記事のみ。
-- [相転移と臨界現象｜物理ツール集](https://yorozu-dougubako.github.io/physics/phase-transitions-critical-phenomena.html): 潜熱から相転移に必要な熱量を求め、臨界点と超臨界流体の状態を判断する。解説記事のみ。
+- [等加速度直線運動｜物理ツール集](https://yorozu-dougubako.com/physics/uniform-acceleration.html): 初速度・加速度・時間から速度と変位を求める。計算機つき。
+- [自由落下と鉛直投射｜物理ツール集](https://yorozu-dougubako.com/physics/free-fall-vertical-throw.html): 高さや初速度から、落下時間・落下速度・最高点の高さを求める。計算機つき。
+- [フックの法則と弾性力｜物理ツール集](https://yorozu-dougubako.com/physics/hookes-law.html): ばね定数と力・質量から、ばねの伸びと弾性エネルギーを求める。計算機つき。
+- [力学的エネルギー保存則｜物理ツール集](https://yorozu-dougubako.com/physics/mechanical-energy-conservation.html): 質量・高さ・初速度から位置エネルギーと地面での速さ・運動エネルギーを求める。計算機つき。
+- [単振動｜物理ツール集](https://yorozu-dougubako.com/physics/simple-harmonic-motion.html): 振幅・周期・時刻から単振動の変位・速度・加速度を求める。計算機つき。
+- [熱量と比熱・熱容量｜物理ツール集](https://yorozu-dougubako.com/physics/calorimetry-specific-heat.html): 質量・比熱・温度変化から熱量を求め、温度の違う2つの物質の混合温度を求める。計算機つき。
+- [気体の状態方程式｜物理ツール集](https://yorozu-dougubako.com/physics/ideal-gas-equation.html): 圧力・体積・温度から気体の物質量と分子数を求める。計算機つき。
+- [波の基本量｜物理ツール集](https://yorozu-dougubako.com/physics/wave-basics.html): 波の速さ・振動数・波長のうち2つから残り1つと周期を求める。計算機つき。
+- [音の速さ｜物理ツール集](https://yorozu-dougubako.com/physics/speed-of-sound.html): 気温から音の速さを求め、距離から音が届く時間を求める。計算機つき。
+- [ドップラー効果｜物理ツール集](https://yorozu-dougubako.com/physics/doppler-effect.html): 音源と観測者の運動から、観測される音の振動数を求める。計算機つき。
+- [レンズの写像公式｜物理ツール集](https://yorozu-dougubako.com/physics/lens-imaging-formula.html): 焦点距離と物体の距離から、像ができる位置と倍率を求める。計算機つき。
+- [電流とオームの法則｜物理ツール集](https://yorozu-dougubako.com/physics/current-and-ohms-law.html): 電圧・電流・抵抗のうち2つから残り1つを求める。計算機つき。
+- [抵抗の直列・並列合成｜物理ツール集](https://yorozu-dougubako.com/physics/resistors-series-parallel.html): 抵抗の直列・並列接続の合成抵抗を求める。計算機つき。
+- [電力とジュール熱｜物理ツール集](https://yorozu-dougubako.com/physics/electric-power-and-joule-heat.html): 電圧・電流・時間から電力と電力量（発熱量）を求める。計算機つき。
+- [コンデンサー｜物理ツール集](https://yorozu-dougubako.com/physics/capacitor-basics.html): 電気容量と電圧から蓄えられる電荷と静電エネルギーを求め、2つのコンデンサーの合成容量を求める。計算機つき。
+- [光電効果｜物理ツール集](https://yorozu-dougubako.com/physics/photoelectric-effect.html): 振動数または波長と仕事関数から光子のエネルギーと電子の最大運動エネルギーを求める。計算機つき。
+- [速さ・速度・加速度｜物理ツール集](https://yorozu-dougubako.com/physics/velocity-acceleration.html): 距離と時間から平均の速さを求める／初速度・加速度・時間から速度と変位を求める。計算機つき。
+- [水平投射と斜方投射｜物理ツール集](https://yorozu-dougubako.com/physics/projectile-motion.html): 初速度・角度・初期高さから、滞空時間・射程・最高点の高さを求める。計算機つき。
+- [力の合成と分解｜物理ツール集](https://yorozu-dougubako.com/physics/force-composition.html): なす角のある2つの力から、合力の大きさと向きを求める。計算機つき。
+- [力のつり合い｜物理ツール集](https://yorozu-dougubako.com/physics/force-equilibrium.html): 2つの力がつり合っているか判定する／斜面上の重力を平行・垂直の分力に分ける。計算機つき。
+- [摩擦力｜物理ツール集](https://yorozu-dougubako.com/physics/friction.html): 質量と摩擦係数から最大静止摩擦力・動摩擦力を求め、引く力で静止するか滑るか判定する。計算機つき。
+- [斜面上の運動｜物理ツール集](https://yorozu-dougubako.com/physics/motion-on-incline.html): 斜面上の物体について、垂直抗力・摩擦力・加速度を求める。計算機つき。
+- [運動方程式｜物理ツール集](https://yorozu-dougubako.com/physics/equation-of-motion.html): 質量と力から加速度を求める。糸でつながれた2物体の加速度と張力も求める。計算機つき。
+- [相対速度｜物理ツール集](https://yorozu-dougubako.com/physics/relative-velocity.html): 2つの物体の相対速度を求める。川を渡る船の向ける角度と渡る時間も求める。計算機つき。
+- [仕事と仕事率｜物理ツール集](https://yorozu-dougubako.com/physics/work-and-power.html): 力と距離から仕事と仕事率を求める。斜面で持ち上げるときの引く力も求める。計算機つき。
+- [運動量と力積｜物理ツール集](https://yorozu-dougubako.com/physics/momentum-and-impulse.html): 速度の変化から運動量の変化と、衝突時に働いた平均の力を求める。計算機つき。
+- [運動量保存則と衝突｜物理ツール集](https://yorozu-dougubako.com/physics/momentum-conservation.html): 衝突して合体する2物体の速度や、分裂した物体の速さを求める。計算機つき。
+- [反発係数｜物理ツール集](https://yorozu-dougubako.com/physics/coefficient-of-restitution.html): 落下と跳ね上がりの高さから反発係数を求め、2球の衝突後の速度を求める。計算機つき。
+- [等速円運動｜物理ツール集](https://yorozu-dougubako.com/physics/uniform-circular-motion.html): 半径と周期・回転数から円運動の角速度・速さ・向心加速度を求める。計算機つき。
+- [慣性力と遠心力｜物理ツール集](https://yorozu-dougubako.com/physics/inertial-and-centrifugal-force.html): エレベーターの見かけの重さと、カーブでの遠心力と必要な摩擦係数を求める。計算機つき。
+- [万有引力｜物理ツール集](https://yorozu-dougubako.com/physics/universal-gravitation.html): 2つの物体の間にはたらく万有引力と、人工衛星の速さと公転周期を求める。計算機つき。
+- [脱出速度と衛星の運動｜物理ツール集](https://yorozu-dougubako.com/physics/escape-velocity-satellites.html): 人工衛星の速さと公転周期と、天体からの脱出速度（第二宇宙速度）を求める。計算機つき。
+- [ケプラーの法則｜物理ツール集](https://yorozu-dougubako.com/physics/keplers-laws.html): 惑星の公転周期と軌道長半径をケプラーの第3法則で互いに求める。計算機つき。
+- [単振り子とばね振り子｜物理ツール集](https://yorozu-dougubako.com/physics/pendulum-and-spring-oscillator.html): 単振り子とばね振り子の周期と振動数を求める。計算機つき。
+- [重心｜物理ツール集](https://yorozu-dougubako.com/physics/center-of-mass.html): 複数の物体の質量と位置から重心の位置を求める。計算機つき。
+- [力のモーメントと剛体のつり合い｜物理ツール集](https://yorozu-dougubako.com/physics/torque-and-rigid-body-equilibrium.html): 力のモーメントと、てこがつり合う支点からの距離を求める。計算機つき。
+- [圧力｜物理ツール集](https://yorozu-dougubako.com/physics/pressure.html): 力と面積から圧力を、深さから水圧を求める。計算機つき。
+- [ばねの合成｜物理ツール集](https://yorozu-dougubako.com/physics/spring-combination.html): 直列・並列につないだ2つのばねの合成ばね定数と、力を加えたときの伸びを求める。計算機つき。
+- [慣性モーメントと回転の運動方程式｜物理ツール集](https://yorozu-dougubako.com/physics/moment-of-inertia.html): 形状と質量・寸法から慣性モーメントを求め、回転エネルギーを計算する。計算機つき。
+- [角運動量とその保存則｜物理ツール集](https://yorozu-dougubako.com/physics/angular-momentum.html): 質点の角運動量を求め、慣性モーメントの変化による角速度の変化を保存則から求める。計算機つき。
+- [剛体の転がり運動｜物理ツール集](https://yorozu-dougubako.com/physics/rolling-motion.html): 斜面を滑らずに転がる剛体の加速度を求め、形による違いを比べる。解説記事のみ。
+- [減衰振動・強制振動と共振｜物理ツール集](https://yorozu-dougubako.com/physics/damped-and-forced-oscillation.html): 固有振動数と駆動力の振動数、Q値から強制振動の振幅倍率を求める。計算機つき。
+- [コリオリ力とフーコー振り子｜物理ツール集](https://yorozu-dougubako.com/physics/coriolis-force.html): 回転する地球上で動く物体のずれの大きさと、フーコー振り子の振動面の回転速度を求める。解説記事のみ。
+- [二体問題と換算質量｜物理ツール集](https://yorozu-dougubako.com/physics/two-body-problem.html): 2つの物体の質量から換算質量を求め、連星の公転周期を求める。解説記事のみ。
+- [ラグランジュ力学と最小作用の原理｜物理ツール集](https://yorozu-dougubako.com/physics/lagrangian-mechanics.html): ラグランジアンからオイラー・ラグランジュ方程式で拘束のある系の運動方程式を立てる。解説記事のみ。
+- [潜熱と物質の三態｜物理ツール集](https://yorozu-dougubako.com/physics/latent-heat-phase-change.html): 質量と潜熱から融解・蒸発に必要な熱量を求め、氷から水蒸気までの熱量の内訳を求める。計算機つき。
+- [熱膨張｜物理ツール集](https://yorozu-dougubako.com/physics/thermal-expansion.html): 線膨張率と温度変化から長さの伸びを求め、体積膨張率から体積の増加を求める。計算機つき。
+- [ボイル・シャルルの法則｜物理ツール集](https://yorozu-dougubako.com/physics/boyle-charles-law.html): 圧力の変化からボイルの法則で、温度の変化からシャルルの法則で気体の体積を求める。計算機つき。
+- [気体分子運動論｜物理ツール集](https://yorozu-dougubako.com/physics/kinetic-theory-of-gases.html): 温度と分子量から気体分子の平均運動エネルギーと二乗平均速度を求める。計算機つき。
+- [熱力学第一法則｜物理ツール集](https://yorozu-dougubako.com/physics/first-law-of-thermodynamics.html): 吸収した熱と気体がした仕事から内部エネルギーの変化を求め、内部エネルギーの変化と熱から仕事を求める。計算機つき。
+- [気体の状態変化｜物理ツール集](https://yorozu-dougubako.com/physics/gas-state-changes.html): 等温・定圧・定積変化で気体のした仕事・吸収した熱・内部エネルギーの変化を求める。計算機つき。
+- [熱機関の効率とヒートポンプ｜物理ツール集](https://yorozu-dougubako.com/physics/heat-engine-efficiency.html): 吸収した熱と排出した熱から熱機関の仕事と熱効率、ヒートポンプの成績係数を求める。計算機つき。
+- [熱伝導と熱の移動｜物理ツール集](https://yorozu-dougubako.com/physics/heat-conduction.html): 熱伝導率・断面積・厚さ・温度差から単位時間に流れる熱と、流れた熱量を求める。計算機つき。
+- [黒体放射｜物理ツール集](https://yorozu-dougubako.com/physics/blackbody-radiation.html): 温度から黒体放射のピーク波長と単位面積あたりの放射エネルギーを求める。計算機つき。
+- [熱力学第二法則とエントロピー｜物理ツール集](https://yorozu-dougubako.com/physics/second-law-entropy.html): 等温可逆変化で吸収した熱と温度から、温度変化で質量・比熱・温度からエントロピー変化を求める。計算機つき。
+- [カルノーサイクル｜物理ツール集](https://yorozu-dougubako.com/physics/carnot-cycle.html): 高温源と低温源の温度から、熱機関の効率の上限（カルノー効率）を求める。計算機つき。
+- [断熱変化とポアソンの式｜物理ツール集](https://yorozu-dougubako.com/physics/adiabatic-process-poisson.html): 断熱変化で体積を変えたときの気体の温度・圧力の変化を求める。計算機つき。
+- [マクスウェル分布｜物理ツール集](https://yorozu-dougubako.com/physics/maxwell-distribution.html): 気体分子の速さの分布と、最確速度・平均速度・二乗平均速度の3つの代表値を求める。解説記事のみ。
+- [ボルツマン分布と統計力学の入口｜物理ツール集](https://yorozu-dougubako.com/physics/boltzmann-distribution.html): ボルツマン分布 exp(−E/kT) を使って、状態の割合や高度による大気密度の減少を求める。解説記事のみ。
+- [横波と縦波｜物理ツール集](https://yorozu-dougubako.com/physics/transverse-and-longitudinal-waves.html): 波を横波と縦波に分類し、縦波の疎密を横波表示に読み替える。解説記事のみ。
+- [波の式｜物理ツール集](https://yorozu-dougubako.com/physics/wave-function.html): 振幅・周期・波長から、ある位置・ある時刻における波の変位と波の速さを求める。計算機つき。
+- [重ね合わせと干渉｜物理ツール集](https://yorozu-dougubako.com/physics/superposition-and-interference.html): 2つの波の行路差と波長から、強め合うか弱め合うかを判定する。解説記事のみ。
+- [定常波｜物理ツール集](https://yorozu-dougubako.com/physics/standing-waves.html): 波の速さ・媒質の長さ・倍振動の次数から定常波の固有振動数と波長を求める。計算機つき。
+- [波の反射・屈折・回折｜物理ツール集](https://yorozu-dougubako.com/physics/wave-reflection-refraction-diffraction.html): 波が境界面や障害物に出会ったときの反射・屈折・回折の振る舞いを判断する。解説記事のみ。
+- [うなり｜物理ツール集](https://yorozu-dougubako.com/physics/beats.html): 2つの音の振動数から、うなりの振動数と周期、聞こえる音の振動数を求める。計算機つき。
+- [弦の振動｜物理ツール集](https://yorozu-dougubako.com/physics/vibrating-string.html): 張力・線密度・弦の長さから、弦を伝わる波の速さと基本振動数・倍振動の振動数を求める。計算機つき。
+- [気柱の共鳴｜物理ツール集](https://yorozu-dougubako.com/physics/air-column-resonance.html): 管の種類・管の長さ・共鳴の次数・音速から、気柱が共鳴する振動数を求める。計算機つき。
+- [音の大きさとデシベル｜物理ツール集](https://yorozu-dougubako.com/physics/sound-level-decibel.html): 音の強さの比から音の大きさのレベル（デシベル）を求め、音源からの距離でレベルがどれだけ下がるかを求める。計算機つき。
+- [波動方程式｜物理ツール集](https://yorozu-dougubako.com/physics/wave-equation.html): 波動方程式の各記号の意味を理解し、波形が形を保って進む解を確かめる。解説記事のみ。
+- [群速度と位相速度｜物理ツール集](https://yorozu-dougubako.com/physics/group-and-phase-velocity.html): 位相速度と群速度を計算し、分散のある媒質で両者がどう違うかを比べる。解説記事のみ。
+- [フーリエ解析と音色｜物理ツール集](https://yorozu-dougubako.com/physics/fourier-analysis-timbre.html): 音の波形を周波数成分に分解し、倍音構成から音色の違いを読み取る。解説記事のみ。
+- [光の反射と平面鏡の像｜物理ツール集](https://yorozu-dougubako.com/physics/light-reflection-and-mirror-image.html): 入射角から反射角と光線のなす角を求め、平面鏡の像ができる位置と大きさを求める。計算機つき。
+- [光の屈折とスネルの法則｜物理ツール集](https://yorozu-dougubako.com/physics/refraction-snells-law.html): 2つの媒質の屈折率と入射角から屈折角を求め、全反射が起こるかどうかを判定する。計算機つき。
+- [全反射と臨界角｜物理ツール集](https://yorozu-dougubako.com/physics/total-internal-reflection.html): 密な媒質と疎な媒質の屈折率から臨界角を求め、与えられた入射角で全反射するかどうかを判定する。計算機つき。
+- [球面鏡の写像公式｜物理ツール集](https://yorozu-dougubako.com/physics/spherical-mirror.html): 球面鏡の焦点距離と物体の距離から、像ができる位置と倍率、像の種類を求める。計算機つき。
+- [光学器械（顕微鏡・望遠鏡）｜物理ツール集](https://yorozu-dougubako.com/physics/optical-instruments.html): ルーペ・顕微鏡・望遠鏡の倍率（角倍率・総合倍率）を求める。計算機つき。
+- [光の分散とスペクトル｜物理ツール集](https://yorozu-dougubako.com/physics/dispersion-and-spectrum.html): 波長による屈折率の違い（分散）で白色光が分かれる仕組みと、スペクトルの種類から元素を同定する方法を理解する。解説記事のみ。
+- [光の速さと屈折率｜物理ツール集](https://yorozu-dougubako.com/physics/refractive-index-and-light-speed.html): 屈折率から媒質中の光の速さを求め、媒質中の光速から屈折率を求める。計算機つき。
+- [ヤングの干渉実験｜物理ツール集](https://yorozu-dougubako.com/physics/youngs-interference.html): 二重スリットの明線の間隔から光の波長を求め、波長から明線の間隔を求める。計算機つき。
+- [回折格子｜物理ツール集](https://yorozu-dougubako.com/physics/diffraction-grating.html): 回折格子で明線が現れる角度を求め、格子の本数から格子定数を求める。計算機つき。
+- [薄膜干渉｜物理ツール集](https://yorozu-dougubako.com/physics/thin-film-interference.html): 薄膜の反射光が強め合う波長を、膜の屈折率と厚さから求める。計算機つき。
+- [ニュートンリング｜物理ツール集](https://yorozu-dougubako.com/physics/newtons-rings.html): レンズの曲率半径と光の波長から、ニュートンリングの暗環の半径を求める。計算機つき。
+- [偏光とマリュスの法則｜物理ツール集](https://yorozu-dougubako.com/physics/polarization-malus.html): 入射光の強さと偏光方向との角度から、検光子を透過した光の強さを求める。計算機つき。
+- [回折限界と分解能｜物理ツール集](https://yorozu-dougubako.com/physics/diffraction-limit-resolution.html): 波長とレンズ・望遠鏡の口径から、回折で決まる最小分離角と分解できる最小の間隔を求める。計算機つき。
+- [レーザーの原理｜物理ツール集](https://yorozu-dougubako.com/physics/laser-principles.html): 誘導放出・反転分布・共振器の3要素から、レーザーが単色性・指向性・可干渉性をもつ理由を理解する。解説記事のみ。
+- [静電気と帯電｜物理ツール集](https://yorozu-dougubako.com/physics/static-electricity.html): 摩擦による帯電の仕組み（電子の移動）と帯電列を理解し、静電気の利用と事故防止の例を説明する。解説記事のみ。
+- [クーロンの法則｜物理ツール集](https://yorozu-dougubako.com/physics/coulombs-law.html): 2つの点電荷の大きさと距離から、はたらく静電気力の大きさと引力・斥力を求める。計算機つき。
+- [電場と電気力線｜物理ツール集](https://yorozu-dougubako.com/physics/electric-field.html): 点電荷が作る電場の強さと向き、および電場中の電荷が受ける力の大きさと向きを求める。計算機つき。
+- [電位と等電位面｜物理ツール集](https://yorozu-dougubako.com/physics/electric-potential.html): 点電荷が作る電位と、電荷を電位の異なる点へ移すときに電場がする仕事を求める。計算機つき。
+- [ガウスの法則｜物理ツール集](https://yorozu-dougubako.com/physics/gausss-law.html): 球状の電荷・無限平板・無限直線が作る電場の強さをガウスの法則から求める。計算機つき。
+- [誘電体とコンデンサーの応用｜物理ツール集](https://yorozu-dougubako.com/physics/dielectric-capacitor.html): 平行板コンデンサーの電気容量を面積・間隔・比誘電率から求め、誘電体を入れる前後の容量の変化を求める。計算機つき。
+- [抵抗率｜物理ツール集](https://yorozu-dougubako.com/physics/resistivity.html): 抵抗率と導線の長さ・断面積から電気抵抗を求める。計算機つき。
+- [キルヒホッフの法則｜物理ツール集](https://yorozu-dougubako.com/physics/kirchhoffs-laws.html): 直列回路の電流と各抵抗での電圧降下、並列回路の各枝への分流を求める。計算機つき。
+- [半導体とダイオード｜物理ツール集](https://yorozu-dougubako.com/physics/semiconductor-and-diode.html): n型・p型半導体のキャリアとpn接合の整流作用を理解し、ダイオードに流れる電流の向きを判断する。解説記事のみ。
+- [磁場と磁力線｜物理ツール集](https://yorozu-dougubako.com/physics/magnetic-field-basics.html): 磁石のまわりの磁力線の向きを描き、方位磁針のN極が指す向きから磁場の向きを読み取る。解説記事のみ。
+- [電流が作る磁場｜物理ツール集](https://yorozu-dougubako.com/physics/magnetic-field-of-current.html): 直線電流のまわり・円形電流の中心・ソレノイド内部の磁場の強さと磁束密度を求める。計算機つき。
+- [ローレンツ力と荷電粒子の運動｜物理ツール集](https://yorozu-dougubako.com/physics/lorentz-force.html): 磁場中を動く電荷が受けるローレンツ力の大きさと、一様磁場中の円運動の半径・周期を求める。計算機つき。
+- [電流が磁場から受ける力｜物理ツール集](https://yorozu-dougubako.com/physics/force-on-current.html): 磁場の中に置かれた導線を流れる電流が受ける力の大きさを求める。計算機つき。
+- [電磁誘導とレンツの法則｜物理ツール集](https://yorozu-dougubako.com/physics/electromagnetic-induction.html): 磁束の変化による誘導起電力と、磁場中を動く導体棒に生じる起電力を求める。計算機つき。
+- [自己誘導とコイル｜物理ツール集](https://yorozu-dougubako.com/physics/self-inductance.html): 自己インダクタンスと電流の変化・時間から自己誘導起電力の大きさを求め、自己インダクタンスと電流からコイルに蓄えられる磁場のエネルギーを求める。計算機つき。
+- [変圧器と相互誘導｜物理ツール集](https://yorozu-dougubako.com/physics/transformer.html): 一次・二次コイルの巻数と一次電圧から二次電圧を求め、理想変圧器の電力保存から二次電流と電力を求める。計算機つき。
+- [発電機とモーター｜物理ツール集](https://yorozu-dougubako.com/physics/generator-and-motor.html): 発電機で交流が生まれる仕組みと、モーターが整流子で回り続ける仕組みを、電流・磁場・力の向きで説明する。解説記事のみ。
+- [交流の基礎｜物理ツール集](https://yorozu-dougubako.com/physics/ac-basics.html): 電圧の最大値から実効値と平均値を求め、実効値・周波数・時刻から交流電圧の瞬時値を求める。計算機つき。
+- [交流回路とリアクタンス｜物理ツール集](https://yorozu-dougubako.com/physics/ac-circuits-reactance.html): 周波数と抵抗・インダクタンス・電気容量から誘導性・容量性リアクタンスとインピーダンスを求め、電圧が分かれば電流を求める。計算機つき。
+- [RLC直列共振｜物理ツール集](https://yorozu-dougubako.com/physics/rlc-series-resonance.html): インダクタンスと電気容量からRLC直列回路の共振周波数を求め、抵抗が分かれば共振の鋭さを表すQ値を求める。計算機つき。
+- [電磁波｜物理ツール集](https://yorozu-dougubako.com/physics/electromagnetic-waves.html): 波長から振動数、振動数から波長を、真空中の光速との関係 c＝fλ から求める。計算機つき。
+- [ホール効果｜物理ツール集](https://yorozu-dougubako.com/physics/hall-effect.html): 電流・磁束密度・キャリア密度・試料の厚さからホール電圧を求める。計算機つき。
+- [アンペールの法則とビオ・サバールの法則｜物理ツール集](https://yorozu-dougubako.com/physics/ampere-and-biot-savart.html): 磁束密度と半径から閉回路を貫く全電流を求める、または電流素片が作る磁束密度を求める。計算機つき。
+- [マクスウェル方程式｜物理ツール集](https://yorozu-dougubako.com/physics/maxwell-equations.html): マクスウェル方程式の4つの式がそれぞれ何を表すかを読み取り、真空中の光速を ε0 と μ0 から求める。解説記事のみ。
+- [RC回路の過渡現象｜物理ツール集](https://yorozu-dougubako.com/physics/rc-transient.html): 抵抗と電気容量から時定数を求め、充電・放電の途中のコンデンサーの電圧と回路の電流を求める。計算機つき。
+- [ポインティングベクトル｜物理ツール集](https://yorozu-dougubako.com/physics/poynting-vector.html): ポインティングベクトルから電磁エネルギーの流れる向きと単位面積あたりのエネルギーの流れ（強さ）を求める。解説記事のみ。
+- [浮力とアルキメデスの原理｜物理ツール集](https://yorozu-dougubako.com/physics/buoyancy-archimedes.html): 液体中の物体が受ける浮力を求め、物体が浮くか沈むかを判定する。計算機つき。
+- [パスカルの原理｜物理ツール集](https://yorozu-dougubako.com/physics/pascals-principle.html): 小さいピストンに加えた力から、大きいピストンに出る力と持ち上がる距離を求める。計算機つき。
+- [連続の式｜物理ツール集](https://yorozu-dougubako.com/physics/continuity-equation.html): 断面積が変わる管の中の流速の変化と体積流量を求める。計算機つき。
+- [ベルヌーイの定理｜物理ツール集](https://yorozu-dougubako.com/physics/bernoullis-theorem.html): 流れる流体の2点のあいだで圧力を求め、流速から動圧を求める。計算機つき。
+- [粘性とストークスの法則｜物理ツール集](https://yorozu-dougubako.com/physics/viscosity-stokes-law.html): 粘性のある流体の中を落ちる小さな球の終端速度と、球が受ける抗力を求める。計算機つき。
+- [レイノルズ数｜物理ツール集](https://yorozu-dougubako.com/physics/reynolds-number.html): 密度・流速・代表長さ・粘性係数からレイノルズ数を求め、流れの状態を見分ける。計算機つき。
+- [揚力とマグヌス効果｜物理ツール集](https://yorozu-dougubako.com/physics/lift-and-magnus-effect.html): 翼の揚力の仕組みと、回転する球が曲がるマグヌス効果を説明する。解説記事のみ。
+- [表面張力と毛細管現象｜物理ツール集](https://yorozu-dougubako.com/physics/surface-tension-capillarity.html): 毛細管上昇の高さと、表面張力による力を求める。計算機つき。
+- [トリチェリの定理｜物理ツール集](https://yorozu-dougubako.com/physics/torricellis-theorem.html): 水面から穴までの深さから流出速度を求め、体積流量と到達距離に応用する。計算機つき。
+- [ナビエ・ストークス方程式の考え方｜物理ツール集](https://yorozu-dougubako.com/physics/navier-stokes-equation.html): ナビエ・ストークス方程式の各項の意味を読み取り、静止流体など簡単な場合に適用する。解説記事のみ。
+- [光子のエネルギーとプランク定数｜物理ツール集](https://yorozu-dougubako.com/physics/photon-energy.html): 振動数または波長から光子1個のエネルギーを J と eV で求める。計算機つき。
+- [コンプトン効果｜物理ツール集](https://yorozu-dougubako.com/physics/compton-effect.html): 入射X線の波長と散乱角から波長の変化と散乱後の波長を求める。計算機つき。
+- [ド・ブロイ波と物質波｜物理ツール集](https://yorozu-dougubako.com/physics/de-broglie-waves.html): 加速電圧で加速された電子、または質量と速さが与えられた粒子のド・ブロイ波長を求める。計算機つき。
+- [ボーアの水素原子模型｜物理ツール集](https://yorozu-dougubako.com/physics/bohr-model.html): 主量子数から水素原子の電子の軌道半径とエネルギー準位、電子の速さを求める。計算機つき。
+- [水素スペクトルと準位間遷移｜物理ツール集](https://yorozu-dougubako.com/physics/hydrogen-spectrum-transitions.html): 水素原子の下の準位と上の準位から、放出される光子のエネルギーと波長と系列を求める。計算機つき。
+- [X線の発生と性質｜物理ツール集](https://yorozu-dougubako.com/physics/x-rays.html): X線管の電圧から最短波長を、またはX線の波長から光子のエネルギーを求める。計算機つき。
+- [放射性崩壊と半減期｜物理ツール集](https://yorozu-dougubako.com/physics/radioactive-decay-half-life.html): 半減期と経過時間から残りの量と残存割合を、または残存割合から経過時間を求める。計算機つき。
+- [質量欠損と結合エネルギー｜物理ツール集](https://yorozu-dougubako.com/physics/binding-energy-mass-defect.html): 陽子と中性子の数と原子の質量から質量欠損と結合エネルギーを、または質量欠損から結合エネルギーを求める。計算機つき。
+- [核分裂と核融合｜物理ツール集](https://yorozu-dougubako.com/physics/nuclear-fission-fusion.html): 核分裂と核融合の反応式を書き、質量欠損から放出エネルギーを求め、連鎖反応と臨界を説明する。解説記事のみ。
+- [不確定性原理｜物理ツール集](https://yorozu-dougubako.com/physics/uncertainty-principle.html): 位置の不確定さから運動量や速度の不確定さの下限を求める。計算機つき。
+- [シュレーディンガー方程式の考え方｜物理ツール集](https://yorozu-dougubako.com/physics/schrodinger-equation.html): 波動関数と確率解釈を理解し、井戸型ポテンシャルや水素原子の定常状態とエネルギー固有値を求める。解説記事のみ。
+- [井戸型ポテンシャルと量子数｜物理ツール集](https://yorozu-dougubako.com/physics/particle-in-a-box.html): 箱の幅と量子数から電子のエネルギー準位とド・ブロイ波長を求める。計算機つき。
+- [トンネル効果｜物理ツール集](https://yorozu-dougubako.com/physics/quantum-tunneling.html): エネルギー障壁に対するトンネル透過率の厚さ・高さ依存性を見積もり、その応用を説明する。解説記事のみ。
+- [素粒子とクォーク｜物理ツール集](https://yorozu-dougubako.com/physics/elementary-particles-quarks.html): 素粒子をクォーク・レプトン・ゲージ粒子に分類し、陽子・中性子のクォーク構成と電荷を求める。解説記事のみ。
+- [量子もつれとベルの不等式｜物理ツール集](https://yorozu-dougubako.com/physics/entanglement-bell.html): もつれ状態の相関をベルの不等式（CHSH形）と比べ、局所的な隠れた変数で説明できるかを判定する。解説記事のみ。
+- [パウリの排他原理と周期表｜物理ツール集](https://yorozu-dougubako.com/physics/pauli-exclusion-periodic-table.html): 量子数から殻・軌道の収容数を求め、原子の電子配置を書き、周期表での位置と化学的性質を説明する。解説記事のみ。
+- [時間の遅れ｜物理ツール集](https://yorozu-dougubako.com/physics/time-dilation.html): 速さ β＝v/c からローレンツ因子 γ を求め、固有時間に対して時間がどれだけ遅れて進むかと、ミューオンが寿命のあいだに進める距離を求める。計算機つき。
+- [ローレンツ収縮｜物理ツール集](https://yorozu-dougubako.com/physics/length-contraction.html): 静止したときの長さ L0 と速さ β＝v/c から、ローレンツ因子 γ と運動方向に収縮した長さ L を求める。計算機つき。
+- [ローレンツ変換｜物理ツール集](https://yorozu-dougubako.com/physics/lorentz-transformation.html): 速さ β＝v/c で運動する慣性系へのローレンツ変換で、位置 x と時刻 t を x' と t' に換算する。計算機つき。
+- [相対論的運動量とエネルギー｜物理ツール集](https://yorozu-dougubako.com/physics/relativistic-energy-momentum.html): 静止質量と速さ β＝v/c から、ローレンツ因子 γ、相対論的運動量、静止エネルギー、全エネルギーと運動エネルギーを求める。計算機つき。
+- [ブラックホールとシュワルツシルト半径｜物理ツール集](https://yorozu-dougubako.com/physics/black-hole-schwarzschild.html): 天体の質量からシュワルツシルト半径を求める。計算機つき。
+- [ハッブル・ルメートルの法則と宇宙の膨張｜物理ツール集](https://yorozu-dougubako.com/physics/hubble-lemaitre-law.html): 銀河までの距離から後退速度を求める、またはハッブル定数から宇宙の年齢を見積もる。計算機つき。
+- [結晶とブラッグ反射｜物理ツール集](https://yorozu-dougubako.com/physics/bragg-diffraction-crystals.html): 格子面間隔・X線の波長・回折の次数からブラッグ角を求める。計算機つき。
+- [熱電効果｜物理ツール集](https://yorozu-dougubako.com/physics/thermoelectric-effect.html): ゼーベック係数と温度差から起電力を求め、ペルチェ係数・電流・時間から接合部の熱量を求める。計算機つき。
+- [バンド理論｜物理ツール集](https://yorozu-dougubako.com/physics/band-theory.html): エネルギーバンドの詰まり方から、物質が導体・半導体・絶縁体のどれになるかを判断する。解説記事のみ。
+- [トランジスタの仕組み｜物理ツール集](https://yorozu-dougubako.com/physics/transistor.html): バイポーラトランジスタの電流増幅率からコレクタ電流を求め、増幅とスイッチ動作の仕組みを理解する。解説記事のみ。
+- [特殊相対性理論の2つの原理｜物理ツール集](https://yorozu-dougubako.com/physics/special-relativity-principles.html): 相対性原理と光速不変の原理の内容を理解し、同時の相対性と時間の遅れが導かれる筋道をたどる。解説記事のみ。
+- [E＝mc²の意味｜物理ツール集](https://yorozu-dougubako.com/physics/mass-energy-equivalence.html): 質量とエネルギーの等価と静止エネルギーの意味を理解し、質量から換算されるエネルギーの大きさを見積もる。解説記事のみ。
+- [一般相対性理論の考え方｜物理ツール集](https://yorozu-dougubako.com/physics/general-relativity.html): 等価原理と時空の曲がりの考え方を理解し、水星の近日点移動・重力レンズ・GPS補正などの証拠と結びつける。解説記事のみ。
+- [ビッグバンと宇宙マイクロ波背景放射｜物理ツール集](https://yorozu-dougubako.com/physics/big-bang-and-cmb.html): ビッグバンの証拠である宇宙マイクロ波背景放射と、初期宇宙の元素合成が予言する水素とヘリウムの比率を理解する。解説記事のみ。
+- [恒星の進化と主系列｜物理ツール集](https://yorozu-dougubako.com/physics/stellar-evolution.html): HR図と主系列から星の性質を読み、質量によって決まる恒星の進化の道筋と最期をたどる。解説記事のみ。
+- [重力波｜物理ツール集](https://yorozu-dougubako.com/physics/gravitational-waves.html): 重力波が時空のひずみとして伝わる仕組みを理解し、検出されたひずみの大きさと合体で放出されたエネルギーを見積もる。解説記事のみ。
+- [超伝導｜物理ツール集](https://yorozu-dougubako.com/physics/superconductivity.html): 超伝導になる条件と、ゼロ抵抗・マイスナー効果がどんな現象かを判断する。解説記事のみ。
+- [強磁性と磁区｜物理ツール集](https://yorozu-dougubako.com/physics/ferromagnetism.html): 磁区のそろい方から強磁性・ヒステリシス・キュリー温度での変化を説明する。解説記事のみ。
+- [圧電効果｜物理ツール集](https://yorozu-dougubako.com/physics/piezoelectric-effect.html): 圧電体に加えた力から生じる電荷・電圧を求め、逆効果の変形と使い分ける。解説記事のみ。
+- [相転移と臨界現象｜物理ツール集](https://yorozu-dougubako.com/physics/phase-transitions-critical-phenomena.html): 潜熱から相転移に必要な熱量を求め、臨界点と超臨界流体の状態を判断する。解説記事のみ。
 
 ## 化学ツール集
 
-> 中学理科・高校化学基礎・高校化学・大学レベルの考え方辞典と計算機。全154項目、各項目に解説記事があり、計算機つきの項目もあります。トップは [化学ツール集](https://yorozu-dougubako.github.io/chemistry/) です。
+> 中学理科・高校化学基礎・高校化学・大学レベルの考え方辞典と計算機。全154項目、各項目に解説記事があり、計算機つきの項目もあります。トップは [化学ツール集](https://yorozu-dougubako.com/chemistry/) です。
 
-- [密度と物質の区別｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/density.html): 質量と体積から密度を求め、浮き沈みの判断や物質の同定に使う。計算機つき。
-- [モルとアボガドロ定数｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/mole-avogadro.html): 粒子数から物質量（mol）を、物質量から粒子数をアボガドロ定数で換算する。計算機つき。
-- [化学反応式と係数｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/chemical-equations-balancing.html): 化学反応式の係数を合わせて、反応する物質と生成する物質の個数・mol の比を読み取る。解説記事のみ。
-- [量的関係と過不足（制限反応物）｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/stoichiometry-limiting-reagent.html): 反応物の物質量と化学反応式の係数から、制限反応物と生成物の量、余る反応物の量を求める。計算機つき。
-- [溶液のモル濃度｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/molarity.html): 溶質の質量と溶液の体積からモル濃度を求める、濃度と体積から必要な溶質の質量を求める。計算機つき。
-- [質量パーセント濃度｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/mass-percent-concentration.html): 溶質と水の質量から質量パーセント濃度を求める。作りたい濃度から必要な溶質と水の質量を逆算する。計算機つき。
-- [溶解度と析出量｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/solubility-precipitation-amount.html): 飽和溶液を冷やしたときに析出する溶質の量を、溶解度の差から求める。計算機つき。
-- [反応熱と熱化学方程式｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/reaction-heat-thermochemical-equations.html): 燃焼熱・生成熱・中和熱・溶解熱などの反応熱を熱化学方程式で表し、物質量や質量から出入りする熱量を求める。計算機つき。
-- [ヘスの法則｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/hesss-law.html): 反応熱の総和は経路によらず一定であることを使い、生成熱の合計の差や迂回路の熱量の足し算から反応熱を求める。計算機つき。
-- [化学平衡と平衡定数｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/chemical-equilibrium-kc.html): 平衡時の濃度から平衡定数 Kc を求める、平衡定数と初期濃度から平衡時の組成を求める。計算機つき。
-- [酸とアルカリ｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/acids-and-alkalis-junior.html): 水溶液が酸性・中性・アルカリ性のどれかを見分ける、指示薬の色の変化から液性を判断する。解説記事のみ。
-- [中和と塩｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/neutralization-and-salts.html): 基準の中和の体積比から、酸や塩基の必要な体積を比例計算で求める。中和でできる塩の種類を答える。計算機つき。
-- [pHの計算｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/ph-calculation.html): 強酸・強塩基のモル濃度から pH を求める、酸を希釈したときの pH を求める。計算機つき。
-- [中和滴定と滴定曲線｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/titration-curves.html): 中和滴定で当量点の pH を読み取り指示薬を選び、中和の条件から中和に必要な酸や塩基の体積を求める。計算機つき。
-- [電池の原理（ボルタ電池・ダニエル電池）｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/galvanic-cells.html): ボルタ電池とダニエル電池の負極・正極で起こる反応を半反応式で表し、起電力や分極の仕組みを理解する。解説記事のみ。
-- [電気分解とファラデーの法則｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/electrolysis-faraday.html): 電気分解で流れた電気量から、電子の物質量と電極に析出する物質の質量を求める。計算機つき。
-- [純物質と混合物・分離の方法｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/mixtures-and-separation.html): 純物質と混合物を区別し、ろ過・蒸留・再結晶などの方法で混合物を分ける。解説記事のみ。
-- [物質の三態と状態変化｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/states-of-matter.html): 状態変化の種類と、変化の前後で質量・体積・密度がどうなるかを粒子モデルで説明する。解説記事のみ。
-- [原子と分子・元素記号｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/atoms-and-molecules.html): 原子と分子の違いを理解し、元素記号と化学式を読んで物質の組成を読み取る。解説記事のみ。
-- [原子の構造と電子配置｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/atomic-structure-electron-configuration.html): 原子番号から陽子・電子の数と電子配置（K殻・L殻・M殻への電子の入り方）を求め、価電子の数を読み取る。解説記事のみ。
-- [同位体と原子量｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/isotopes-atomic-mass.html): 同位体の存在比から平均原子量（原子量）を求める。計算機つき。
-- [周期表と元素の性質｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/periodic-table.html): 元素の族と周期の位置から、その元素の性質や反応の傾向を予測する。解説記事のみ。
-- [分子量・式量の求め方｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/molecular-formula-mass.html): 化学式に出てくる元素の原子量と個数から、分子量・式量を求める。計算機つき。
-- [組成式と分子式の決定｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/empirical-molecular-formula.html): 組成百分率から組成式を求め、分子量と組成式量の比から分子式を決定する。計算機つき。
-- [イオン化エネルギーと電子親和力｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/ionization-energy-electron-affinity.html): イオン化エネルギーと電子親和力の大小を周期表の位置から比べ、イオンになりやすさを判断する。解説記事のみ。
-- [質量分析と同位体存在比｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/mass-spectrometry-isotopes.html): 質量分析のピークの高さから同位体の存在比を求め、平均原子量を計算する。計算機つき。
-- [原子軌道と量子数｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/atomic-orbitals-quantum-numbers.html): 4つの量子数から原子軌道を特定し、副殻・主殻に入る電子の最大数を求め、原子番号から軌道表記の電子配置を書く。解説記事のみ。
-- [放射性同位体と年代測定｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/radioisotopes-dating.html): 試料に残る放射性同位体（炭素14）の割合から生物が死んでからの経過時間を読み取り、補正と限界を踏まえて年代を決める。解説記事のみ。
-- [イオン結合とイオン結晶｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/ionic-bonding.html): 陽イオンと陰イオンの電荷のつり合いから組成式を書き、イオン結晶の性質を説明する。解説記事のみ。
-- [共有結合と分子の形｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/covalent-bonding-molecular-shape.html): 電子式・構造式を書いて単結合・二重結合・三重結合を区別し、電子対の反発から分子の形（直線形・正四面体形など）と結合角を求める。解説記事のみ。
-- [金属結合と金属の性質｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/metallic-bonding.html): 金属結合の仕組みを自由電子のモデルで理解し、展性・延性・電気伝導・熱伝導・金属光沢などの金属の性質を説明する。解説記事のみ。
-- [結晶の種類と性質｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/crystal-types.html): 物質をイオン結晶・分子結晶・共有結合結晶・金属結晶に分類し、構成粒子と結合から融点・電気伝導・硬さなどの性質を説明する。解説記事のみ。
-- [分子間力と水素結合｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/intermolecular-forces.html): 分子間力と水素結合の違いを説明し、物質の沸点・融点の違いや、水の高い沸点と氷が水に浮く理由を分子どうしの結びつきから説明する。解説記事のみ。
-- [極性と溶解性｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/polarity-and-solubility.html): 分子の極性の有無から、物質が水と無極性溶媒のどちらに溶けやすいかを予想する。解説記事のみ。
-- [電気陰性度と結合の極性｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/electronegativity.html): 電気陰性度の差から結合のイオン性・共有性と分子の極性を判断する。解説記事のみ。
-- [単位格子と充填率｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/unit-cell-packing.html): 金属結晶の単位格子について、配位数・単位格子中の原子数・充填率を求め、格子定数と原子半径・密度の関係を計算する。計算機つき。
-- [配位結合と錯イオン｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/coordinate-bonding-complex-ions.html): 配位結合のでき方を説明し、錯イオンの配位数・名前・電荷と中心金属イオンの酸化数を求める。解説記事のみ。
-- [結合エネルギーと結合の強さ｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/bond-energy.html): 結合解離エネルギーの大きさから結合の強さと長さを比べ、切る結合と作る結合のエネルギーの合計の差から反応熱を見積もる。計算機つき。
-- [混成軌道と分子軌道の入口｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/hybridization-molecular-orbitals.html): 中心原子の電子対の数から混成の種類と分子の形を決め、σ結合とπ結合の数を数え、分子軌道の電子配置から結合次数と不対電子の数を求める。解説記事のみ。
-- [モル質量と物質量の換算｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/molar-mass-conversion.html): 質量から物質量（mol）を、物質量から質量や粒子数をモル質量とアボガドロ定数で換算する。計算機つき。
-- [気体のモル体積と密度｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/molar-volume-gas-density.html): 標準状態の気体の体積と物質量をモル体積 22.4 L/mol で換算し、気体の密度と分子量を行き来する。計算機つき。
-- [化学反応と質量保存・定比例｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/mass-conservation-definite-proportions.html): 化学変化の前後での質量の変化を考え、銅やマグネシウムが酸素と化合するときの質量の比から、酸素や酸化物の質量を求める。計算機つき。
-- [化学反応式と気体の発生量｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/gas-evolution-stoichiometry.html): 化学反応式の係数比から、発生する気体の物質量と標準状態での体積・質量を求める。計算機つき。
-- [濃度の換算（モル濃度⇔質量％）｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/concentration-conversion.html): 質量パーセント濃度からモル濃度を求める、モル濃度から質量パーセント濃度を求める。計算機つき。
-- [収率と純度｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/yield-and-purity.html): 理論収量と実際の収量から収率を求め、不純物を含む原料の純度を考慮して必要な原料の量を求める。計算機つき。
-- [定比例・倍数比例と原子説の成立｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/laws-of-composition-dalton.html): 実験データから定比例・倍数比例の法則を読み取り、3つの法則をドルトンの原子説がどう説明するかを理解する。解説記事のみ。
-- [燃焼分析と元素分析｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/combustion-analysis.html): 有機化合物を完全燃焼させて生じた二酸化炭素と水の質量から、炭素・水素・酸素の物質量比を求めて組成式を決定する。計算機つき。
-- [ボイル・シャルルの法則｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/gas-laws-boyle-charles.html): 物質量が一定の気体について、圧力の変化からボイルの法則で、温度の変化からシャルルの法則で体積を求める。計算機つき。
-- [気体の状態方程式｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/ideal-gas-law-chemistry.html): 気体の状態方程式 pV＝nRT を使って、圧力・体積・物質量・絶対温度のうち未知の1つを求める。計算機つき。
-- [気体の捕集と製法の基礎｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/gas-collection-methods.html): 気体の性質（水への溶けやすさと空気との密度）から水上置換・上方置換・下方置換の捕集法を選び、代表的な製法と対応づける。解説記事のみ。
-- [分圧とドルトンの法則｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/partial-pressure-dalton.html): 混合気体の分圧をモル分率×全圧で求め、全圧を分圧の和で求め、水上置換では水蒸気圧を差し引く。計算機つき。
-- [混合気体と平均分子量｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/gas-mixtures-average-molar-mass.html): 混合気体の平均分子量を、各成分の分子量とモル分率（体積比・モル比）から求める。計算機つき。
-- [蒸気圧と沸点｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/vapor-pressure.html): 飽和蒸気圧から密閉容器内の蒸気の物質量と残る液体の量を求め、蒸気圧と外圧の比較で沸騰するかどうかを判断する。計算機つき。
-- [気体の溶解とヘンリーの法則｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/henrys-law.html): ヘンリーの法則で、圧力を変えたときに液体に溶ける気体の物質量と標準状態での体積を求める。計算機つき。
-- [実在気体とファンデルワールスの式｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/real-gases-van-der-waals.html): ファンデルワールスの式で実在気体の圧力・体積・温度を求め、圧縮因子 Z から理想気体からのずれを調べる。計算機つき。
-- [拡散とグレアムの法則｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/grahams-law-diffusion.html): 2つの気体の拡散・漏出の速さの比を分子量から求め、一方の拡散時間から他方の時間や未知の分子量を求める。計算機つき。
-- [溶解と溶解度｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/solubility.html): 溶解度曲線を読み取り、ある温度で水に溶ける物質の量や、冷やしたときに析出する量を求める。計算機つき。
-- [希釈と混合の濃度計算｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/dilution-mixing.html): 希釈後の濃度や必要な原液量、2つの溶液を混合した後の濃度を、溶質の物質量の保存から求める。計算機つき。
-- [電解質と電離度｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/electrolytes-dissociation-degree.html): 電解質の電離度 α を求める、α と濃度からイオン濃度や電離定数 Ka を求める。計算機つき。
-- [コロイド溶液｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/colloids.html): 直径1〜100 nm のコロイド粒子の性質（チンダル現象・ブラウン運動・透析・凝析・塩析）を理解し、身の回りのコロイドを見分ける。解説記事のみ。
-- [浸透圧｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/osmotic-pressure.html): モル濃度と温度から浸透圧を求め、浸透圧の測定値から溶質の分子量を求める。計算機つき。
-- [沸点上昇と凝固点降下｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/boiling-freezing-point.html): 質量モル濃度から沸点上昇度・凝固点降下度を求める、凝固点降下の測定値から溶質の分子量を求める。計算機つき。
-- [蒸気圧降下とラウールの法則｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/raoults-law.html): 不揮発性溶質を溶かした溶液の蒸気圧降下をラウールの法則で求める。計算機つき。
-- [溶解平衡と溶解度積｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/solubility-product-ksp.html): 溶解度積 Ksp から溶解度を求める、イオン積 Q と Ksp の比較で沈殿が生じるかを予測する。計算機つき。
-- [分配の法則と抽出｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/partition-extraction.html): 分配係数から両層の濃度比を求める、抽出回数と溶媒量から水層に残る溶質の割合を求める。解説記事のみ。
-- [活量とイオン強度｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/activity-ionic-strength.html): 活量係数を使って活量を求める、溶液中の全イオンからイオン強度を求める、濃度だけでは平衡や pH がずれる理由を説明する。解説記事のみ。
-- [生成熱と燃焼熱｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/heat-of-formation-combustion.html): 代表物質の生成熱（標準生成エンタルピー）の表を使い、生成物の生成熱の総和から反応物の生成熱の総和を引いて反応熱や燃料の燃焼熱を求める。計算機つき。
-- [結合エネルギーから反応熱｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/bond-energy-reaction-heat.html): 反応式と構造式から切る結合と作る結合の本数を数え、平均結合エネルギーの合計の差から反応熱（エンタルピー変化）を見積もる。計算機つき。
-- [中和熱・溶解熱の測定と熱量計算｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/calorimetry-chemistry.html): 水溶液の温度変化から熱量 Q＝mcΔT を求め、物質量で割ってモルあたりの中和熱・溶解熱を求める。計算機つき。
-- [燃料の発熱量と食品エネルギー｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/fuel-food-energy.html): 燃料の発熱量を質量や物質量から求め、MJ/kgとkJ/molを換算し、食品のエネルギーを三大栄養素の量から求める。計算機つき。
-- [格子エネルギーとボルン・ハーバーサイクル｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/born-haber-cycle.html): 生成熱・昇華熱・イオン化エネルギー・結合解離・電子親和力から、ボルン・ハーバーサイクルで格子エネルギーを逆算する。計算機つき。
-- [エンタルピー・エントロピー・ギブズエネルギー｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/gibbs-free-energy.html): エンタルピー変化とエントロピー変化からギブズエネルギー変化を求めて反応が自発的かどうかを判定し、平衡定数や起電力と結びつける。計算機つき。
-- [熱化学と熱力学の接続｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/thermochemistry-thermodynamics-link.html): 熱化学の反応熱（ΔH）と熱力学の内部エネルギー変化（ΔU）の関係を説明する、定圧熱量と定積熱量を換算する、熱や仕事と状態量の違いを区別する。解説記事のみ。
-- [反応速度の表し方｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/reaction-rate.html): 濃度変化と時間から平均の反応速度を求め、反応式の係数で割って物質によらない速さにそろえる。計算機つき。
-- [速度式と反応次数｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/rate-law-reaction-order.html): 速度式 v＝k[A]^m[B]^n を使って反応速度や速度定数を求め、実験データから反応次数を判定する。計算機つき。
-- [活性化エネルギーとアレニウス式｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/arrhenius-equation.html): 温度の変化から反応速度の比を求める、速度比から活性化エネルギーを求める。計算機つき。
-- [触媒の働き｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/catalysts.html): 触媒が活性化エネルギーを下げて反応速度を大きくする仕組みと、ΔH・平衡の位置を変えない原則、正触媒・負触媒と均一・不均一触媒の区別を理解する。解説記事のみ。
-- [ルシャトリエの原理｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/le-chatelier.html): 濃度・圧力・温度の変化に対して、平衡がどちらへ移動するか（または移動しないか）を判断する。解説記事のみ。
-- [平衡と工業（ハーバー・ボッシュ法）｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/equilibrium-industrial-use.html): ハーバー・ボッシュ法で高圧・中温・鉄触媒・未反応ガスの循環が選ばれる理由を、平衡の移動と反応速度の両面から説明する。解説記事のみ。
-- [圧平衡定数 Kp｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/equilibrium-constant-kp.html): 濃度平衡定数 Kc から圧平衡定数 Kp を求める、圧平衡定数 Kp から濃度平衡定数 Kc を求める。計算機つき。
-- [反応商と平衡の予測｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/reaction-quotient.html): 現在の濃度から反応商 Q を求め、平衡定数 K と比べて反応が正反応・逆反応のどちらへ進むか予測する。計算機つき。
-- [一次反応と半減期（速度論）｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/first-order-kinetics-half-life.html): 一次反応の速度定数と時間から残りの濃度と残存率を、または濃度の変化から速度定数・半減期・経過時間を求める。計算機つき。
-- [酵素反応速度の入口｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/enzyme-kinetics-intro.html): 基質濃度を変えたときの酵素反応の初速度の変化を、ミカエリス・メンテン式と Km・Vmax で読み、阻害の効果を判断する。解説記事のみ。
-- [酸と塩基の定義と性質（アレーニウス・ブレンステッド・ルイス）｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/acid-base-definitions.html): 物質や反応がアレーニウス、ブレンステッド・ローリー、ルイスのどの定義で酸・塩基にあたるかを判定する。共役酸塩基対を答える。解説記事のみ。
-- [酸と塩基の強弱と電離度｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/acid-strength-dissociation.html): 強酸と弱酸の違いを電離度で見分ける、電離度 α と電離定数 Ka から弱酸の pH を求める。計算機つき。
-- [中和反応の量的関係｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/neutralization-stoichiometry.html): 中和の条件式（酸の価数×酸の物質量＝塩基の価数×塩基の物質量）から、中和に必要な体積・濃度や混合後の過不足を求める。計算機つき。
-- [指示薬と中和滴定の選び方｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/indicators.html): 中和滴定で、当量点の pH と指示薬の変色域の重なりから、組み合わせに合った指示薬を選ぶ。解説記事のみ。
-- [pHと暮らし・環境｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/ph-in-daily-life.html): 身近な水溶液の pH から酸性・中性・アルカリ性を判断する、pH の大小を比べて酸性の強さを考える、酸性雨にあたるかどうかを判断する。解説記事のみ。
-- [弱酸・弱塩基のpH｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/weak-acid-ph.html): 弱酸・弱塩基のモル濃度と電離定数 Ka・Kb から pH を求める、pKa から Ka を換算する。計算機つき。
-- [塩の加水分解と液性｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/salt-hydrolysis.html): 塩の水溶液の液性を判断する、弱酸・弱塩基からできた塩の水溶液の pH を、加水分解の平衡と Ka・Kb から求める。計算機つき。
-- [緩衝液｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/buffer-solutions.html): 弱酸とその塩からなる緩衝液の pH を求める、強酸・強塩基を少量加えた後の緩衝液の pH を求める。計算機つき。
-- [多段階電離と両性物質｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/polyprotic-acids-amphoterism.html): 多価の酸の段階電離の式と Ka1＞Ka2＞Ka3 の理由を説明し、両性イオンの判定と炭酸系の pH による存在割合の変化を読む。計算機つき。
-- [酸化と還元｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/oxidation-reduction-junior.html): 物質が酸素と化合したか、酸化物が酸素を奪われたかを見て、酸化された物質と還元された物質を判断する。解説記事のみ。
-- [酸化数｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/oxidation-number.html): 化合物やイオンの中の原子の酸化数を規則から求め、反応前後の変化から酸化・還元と電子の授受数を読み取る。計算機つき。
-- [酸化剤と還元剤・半反応式｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/half-reactions.html): 酸化剤・還元剤のはたらきを電子を含む半反応式で表し、電子の係数から酸化剤・還元剤の価数を読み取る。解説記事のみ。
-- [酸化還元反応式の作り方｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/redox-equation-balancing.html): 酸化剤と還元剤の半反応式から電子を消去して、酸化還元反応のイオン反応式と化学反応式を完成させる。計算機つき。
-- [金属のイオン化傾向｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/metal-reactivity-series.html): イオン化列を使って、金属が水や酸と反応するか、金属同士の置換反応が起こるか、電池でどちらが負極になるかを判定する。解説記事のみ。
-- [実用電池と放電量｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/practical-batteries.html): 実用電池の電極反応と電圧、用途の違いを理解し、電流と時間や電池容量から放電量（電気量）と電子の物質量、反応する金属の質量を求める。計算機つき。
-- [電気分解の生成物と優先順位｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/electrolysis-products.html): 電気分解で陰極・陽極に何が析出・発生するかを、イオン化傾向と陰イオン・電極の種類から予測する。解説記事のみ。
-- [酸化還元滴定｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/redox-titration.html): 酸化還元滴定で、酸化剤と還元剤の電子の授受のつり合いから未知の溶液のモル濃度を求める。計算機つき。
-- [金属の腐食と防食｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/corrosion.html): 鉄のさびが局部電池の仕組みで進む理由と、トタン・ブリキ・不動態・電気防食など防食方法の選び方を、イオン化傾向で判断する。解説記事のみ。
-- [標準電極電位｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/standard-electrode-potential.html): 標準電極電位の表から電池の標準起電力と反応の向き・自発性を読み取る。計算機つき。
-- [ネルンストの式｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/nernst-equation.html): 標準電極電位 E° と濃度・温度から、実際の電極電位や電池の起電力をネルンストの式で求める。計算機つき。
-- [気体の性質と製法｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/common-gases-preparation.html): 代表的な気体について、性質（色・臭い・溶解性・密度）と実験室的製法の反応式・捕集法・乾燥剤を対応づけて判定する。解説記事のみ。
-- [ハロゲンとその化合物｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/halogens.html): ハロゲンの酸化力の順序を使ってハロゲン同士の置換反応が起こるかを判定し、ハロゲン化水素や次亜塩素酸・さらし粉の性質を説明する。解説記事のみ。
-- [硫黄と硫酸・接触法｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/sulfur-sulfuric-acid.html): 硫黄の同素体と硫黄化合物の性質、濃硫酸と希硫酸の性質の違い、接触法による硫酸の工業的製法の流れを理解する。解説記事のみ。
-- [窒素とアンモニア・ハーバー法｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/nitrogen-ammonia.html): 窒素分子が安定な理由、窒素酸化物とアンモニアの性質・検出法、ハーバー・ボッシュ法とオストワルト法の流れを説明する。解説記事のみ。
-- [リンとケイ素の化合物｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/phosphorus-silicon.html): リンの同素体（黄リン・赤リン）と十酸化四リン・リン酸・過リン酸石灰、ケイ素単体と二酸化ケイ素・ケイ酸・シリカゲルの性質を、毒性・発火性・水への溶け方などから見分ける。解説記事のみ。
-- [炭素と炭酸塩｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/carbon-carbonates.html): 炭素の同素体の構造と性質・用途の違い、一酸化炭素と二酸化炭素の性質、石灰石・生石灰・消石灰・炭酸カルシウムの循環の反応を判定・説明する。解説記事のみ。
-- [ナトリウムとアンモニアソーダ法｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/sodium-solvay.html): ナトリウムとその化合物の性質を整理し、アンモニアソーダ法の各工程の反応式とアンモニアが循環する仕組みを説明する。解説記事のみ。
-- [アルミニウムとその製錬｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/aluminium.html): アルミニウムの性質（両性・不動態・テルミット反応）と、ボーキサイトから溶融塩電解で製錬する流れを説明する。解説記事のみ。
-- [鉄と製鉄・鋼・合金｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/iron-steelmaking.html): 高炉で酸化鉄が還元される反応、銑鉄・鋳鉄・鋼の炭素量と性質の違い、ステンレス鋼など合金の設計を説明する。解説記事のみ。
-- [銅・銀と金属の精錬｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/copper-silver-refining.html): 銅の電解精錬で各電極の反応と不純物の行き先を説明し、ハロゲン化銀の感光性による写真の仕組みを理解する。解説記事のみ。
-- [遷移元素と錯イオン・炎色反応｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/transition-metals.html): 遷移元素の特徴を説明し、代表的な錯イオンの組成と色を答え、炎色反応の色から元素を判定する。解説記事のみ。
-- [沈殿反応とイオンの検出｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/precipitation-ion-detection.html): 試薬を加えたときに生じる沈殿の色と、酸や過剰の試薬への溶け方から、溶液に含まれるイオンの種類を判定する。解説記事のみ。
-- [陽イオンの定性分析｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/cation-qualitative-analysis.html): 系統分析の流れ図を読み、各段階でどの陽イオンが何色の沈殿として分離されるかを判断する。解説記事のみ。
-- [セラミックスとガラス｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/ceramics-glass.html): ガラス・陶磁器・ファインセラミックス・セメントの原料と組成から、用途に合う材料を判定する。解説記事のみ。
-- [有機化合物の特徴と分類｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/organic-basics.html): 炭素骨格と官能基から有機化合物を分類し、分子式・示性式・構造式を書き分け、飽和・不飽和や異性体の関係を読み取る。解説記事のみ。
-- [炭化水素（アルカン・アルケン・アルキン）｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/hydrocarbons.html): 分子式を一般式と照らしてアルカン・アルケン・アルキンに分類し、構造式から置換反応・付加反応の種類と生成物を予測する。解説記事のみ。
-- [構造式と異性体｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/structural-isomers.html): 分子式が同じで構造式や立体配置が異なる異性体を、炭素骨格から系統的に数え上げ、構造式を描いてシス・トランスを区別する。解説記事のみ。
-- [不飽和度と構造の推定｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/degree-of-unsaturation.html): 分子式から不飽和度を求め、環と多重結合の総数から構造の候補を絞る。計算機つき。
-- [官能基と化合物の分類｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/functional-groups.html): 構造式・示性式から官能基を読み取って化合物を分類し、酸性・塩基性・水素結合・沸点・溶解性などの性質を予測する。解説記事のみ。
-- [アルコールとエーテル｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/alcohols-ethers.html): ヒドロキシ基をもつ化合物をアルコールの級数で分類し、酸化生成物と脱水生成物（アルケンかエーテルか）を反応条件から予測する。解説記事のみ。
-- [アルデヒドとケトン｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/aldehydes-ketones.html): アルデヒド基とケトンのカルボニル基の構造の違いから還元性の有無を判断し、銀鏡反応・フェーリング反応・ヨードホルム反応で化合物を見分ける。解説記事のみ。
-- [カルボン酸とエステル｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/carboxylic-acids-esters.html): カルボン酸とアルコールからエステル化の生成物を書き、エステルの酸性・塩基性加水分解の生成物と、炭酸水素ナトリウムによるカルボン酸の区別を判断する。解説記事のみ。
-- [油脂とセッケン・洗剤｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/fats-soaps-detergents.html): 油脂の平均分子量や二重結合の数から、けん化価とヨウ素価を求める。計算機つき。
-- [芳香族化合物｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/aromatics.html): ベンゼンの構造と安定性を説明し、ニトロ化・スルホン化・ハロゲン化・アルキル化の生成物と、キシレンの位置異性体やクメン法の生成物を予測する。解説記事のみ。
-- [フェノールと芳香族カルボン酸｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/phenols-aromatic-acids.html): フェノールの弱酸性と検出反応（塩化鉄(III)・臭素水）を読み取り、安息香酸・サリチル酸の性質と、サリチル酸からサリチル酸メチル・アスピリンへの合成経路をたどる。解説記事のみ。
-- [アニリンとアゾ染料｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/aniline-azo-dyes.html): ニトロベンゼンからアニリンを合成する経路とアニリンの検出反応を説明し、ジアゾ化とカップリングでアゾ染料ができる仕組みと生成物を予測する。解説記事のみ。
-- [有機化合物の分離と精製｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/organic-separation.html): 酸性・塩基性・中性の有機化合物の混合物に試薬を順に加えたとき、どの成分が塩になって水層へ移り、どの成分が有機層に残るかを、酸の強さの順序から判断する。解説記事のみ。
-- [元素分析と構造決定｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/organic-structure-determination.html): 有機化合物の燃焼分析の結果と分子量から組成式・分子式を決め、不飽和度と官能基の検出反応で構造式を絞り込む。計算機つき。
-- [光学異性体と不斉炭素｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/optical-isomers.html): 構造式を見て不斉炭素原子を判定し、乳酸などの鏡像異性体（エナンチオマー）の存在と旋光性・ラセミ体、生体内での作用の違いを説明する。解説記事のみ。
-- [反応経路図の読み方｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/organic-reaction-pathways.html): 反応経路図の矢印と試薬・条件を読み取り、原料から生成物までの合成の順序をたどり、目的物から逆向きに原料と手順を考える。解説記事のみ。
-- [石油と石油化学｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/petroleum-petrochemicals.html): 原油の分留で得られる留分と用途を沸点（炭素数）の違いから読み取り、ナフサの熱分解・接触改質で得られる基礎原料と石油化学製品を結びつける。解説記事のみ。
-- [医薬品の化学｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/pharmaceutical-chemistry.html): 医薬品の構造式から官能基と分子式を読み取り、サリチル酸からアスピリンへのアセチル化のような合成の変化を構造の変化として説明する。解説記事のみ。
-- [高分子化合物と重合の基礎｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/polymers-basics.html): 単量体・重合体・重合度の関係から平均分子量を求め、高分子の分子量が1つに決まらない理由を説明する。解説記事のみ。
-- [付加重合と平均分子量｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/addition-polymerization.html): 単量体の式量と重合度から付加重合でできる高分子の平均分子量を求める、またその逆を求める。計算機つき。
-- [縮合重合とナイロン｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/condensation-polymerization.html): ナイロン66やPETなどの縮合重合体について、重合度から平均分子量を、平均分子量から重合度を求める。計算機つき。
-- [合成繊維とプラスチック｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/synthetic-fibers-plastics.html): 合成繊維とプラスチックを、繰り返し単位の構造と線状・網目状（架橋）という分子のつながり方から分類し、代表的な材料の性質と用途を結びつける。解説記事のみ。
-- [天然ゴムと合成ゴム・加硫｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/rubber-vulcanization.html): 天然ゴムの構造と加硫による架橋のしくみを理解し、硫黄量による性質の違いや、SBRなどの合成ゴムの原料と用途を結びつける。解説記事のみ。
-- [高分子の分子量測定｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/polymer-molecular-mass-measurement.html): 分子量に分布のある高分子について、数平均分子量・質量平均分子量・多分散度を求め、浸透圧法や粘度法の測定値から平均分子量を決める。計算機つき。
-- [糖類｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/carbohydrates.html): 単糖・二糖・多糖をグリコシド結合の数と種類で分類し、還元性の有無とヨウ素デンプン反応の結果を構造から判断する。解説記事のみ。
-- [アミノ酸とタンパク質｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/amino-acids-proteins.html): アミノ酸の構造と双性イオン・等電点を読み取り、ペプチド結合によるつながり方とタンパク質の構造・変性・検出反応を説明する。解説記事のみ。
-- [酵素の働き｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/enzymes.html): 酵素がどの基質に働くかを基質特異性で判断し、温度・pHの条件から酵素が働くか失活するかを読み取る。解説記事のみ。
-- [核酸とDNA｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/nucleic-acids-dna.html): ヌクレオチドの構成からDNAとRNAを区別し、塩基の相補性を使って相補鎖の配列・塩基の割合・水素結合の数を読み取る。解説記事のみ。
-- [生体内の化学（代謝の入口）｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/biochemistry-intro.html): 代謝を同化と異化に分け、細胞呼吸と光合成の概要式を対比し、ATPとADPの循環でエネルギーが運ばれる仕組みと、発酵や三大栄養素から得られるエネルギーを読み取る。解説記事のみ。
-- [食品の化学｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/food-chemistry.html): 栄養素の種類と働きを化学的に分類する、うま味成分とその相乗効果を説明する、食品添加物の役割と安全性評価の考え方を読み取る、メイラード反応や食品の酸化・腐敗の仕組みを説明する。解説記事のみ。
-- [水の硬度と水質｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/water-hardness.html): カルシウムイオンとマグネシウムイオンの濃度から水の硬度を求める、硬度からイオンの濃度に換算する。計算機つき。
-- [大気の化学と酸性雨｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/air-chemistry-acid-rain.html): 雨の pH から酸性雨かどうかを判断する、SO2 や NOx が硫酸・硝酸に変わる反応式を書く、酸性雨の原因・影響・対策を説明する。解説記事のみ。
-- [肥料と土壌の化学｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/fertilizer-soil-chemistry.html): 肥料の三要素の働きと代表的な肥料の成分、N-P-K表示から成分量を求める計算、酸性土壌を石灰で中和して pH を調整する仕組みを理解する。解説記事のみ。
-- [化学物質の安全表示とリスク｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/chemical-safety-labels.html): GHSの絵表示や危険有害性情報から物質の危険の種類を読み取る、塩素系と酸性製品の混合で塩素が発生する反応式を理解する、有害性と暴露量からリスクの大小を比べる。解説記事のみ。
-- [分析化学の入口｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/analytical-chemistry-intro.html): クロマトグラフィーのRf値や吸光度から、成分の同定と濃度の定量を行う。解説記事のみ。
-- [グリーンケミストリー｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/green-chemistry.html): グリーンケミストリーの12原則の要点を押さえ、アトムエコノミーとEファクターを計算して反応の環境負荷を評価する。解説記事のみ。
-- [リサイクルと物質循環｜化学ツール集](https://yorozu-dougubako.github.io/chemistry/recycling-material-cycles.html): リサイクルの3形態を戻る段階の違いで区別し、金属が省エネで循環できる理由とプラスチックの難しさ、都市鉱山と自然界の物質循環を説明する。解説記事のみ。
+- [密度と物質の区別｜化学ツール集](https://yorozu-dougubako.com/chemistry/density.html): 質量と体積から密度を求め、浮き沈みの判断や物質の同定に使う。計算機つき。
+- [モルとアボガドロ定数｜化学ツール集](https://yorozu-dougubako.com/chemistry/mole-avogadro.html): 粒子数から物質量（mol）を、物質量から粒子数をアボガドロ定数で換算する。計算機つき。
+- [化学反応式と係数｜化学ツール集](https://yorozu-dougubako.com/chemistry/chemical-equations-balancing.html): 化学反応式の係数を合わせて、反応する物質と生成する物質の個数・mol の比を読み取る。解説記事のみ。
+- [量的関係と過不足（制限反応物）｜化学ツール集](https://yorozu-dougubako.com/chemistry/stoichiometry-limiting-reagent.html): 反応物の物質量と化学反応式の係数から、制限反応物と生成物の量、余る反応物の量を求める。計算機つき。
+- [溶液のモル濃度｜化学ツール集](https://yorozu-dougubako.com/chemistry/molarity.html): 溶質の質量と溶液の体積からモル濃度を求める、濃度と体積から必要な溶質の質量を求める。計算機つき。
+- [質量パーセント濃度｜化学ツール集](https://yorozu-dougubako.com/chemistry/mass-percent-concentration.html): 溶質と水の質量から質量パーセント濃度を求める。作りたい濃度から必要な溶質と水の質量を逆算する。計算機つき。
+- [溶解度と析出量｜化学ツール集](https://yorozu-dougubako.com/chemistry/solubility-precipitation-amount.html): 飽和溶液を冷やしたときに析出する溶質の量を、溶解度の差から求める。計算機つき。
+- [反応熱と熱化学方程式｜化学ツール集](https://yorozu-dougubako.com/chemistry/reaction-heat-thermochemical-equations.html): 燃焼熱・生成熱・中和熱・溶解熱などの反応熱を熱化学方程式で表し、物質量や質量から出入りする熱量を求める。計算機つき。
+- [ヘスの法則｜化学ツール集](https://yorozu-dougubako.com/chemistry/hesss-law.html): 反応熱の総和は経路によらず一定であることを使い、生成熱の合計の差や迂回路の熱量の足し算から反応熱を求める。計算機つき。
+- [化学平衡と平衡定数｜化学ツール集](https://yorozu-dougubako.com/chemistry/chemical-equilibrium-kc.html): 平衡時の濃度から平衡定数 Kc を求める、平衡定数と初期濃度から平衡時の組成を求める。計算機つき。
+- [酸とアルカリ｜化学ツール集](https://yorozu-dougubako.com/chemistry/acids-and-alkalis-junior.html): 水溶液が酸性・中性・アルカリ性のどれかを見分ける、指示薬の色の変化から液性を判断する。解説記事のみ。
+- [中和と塩｜化学ツール集](https://yorozu-dougubako.com/chemistry/neutralization-and-salts.html): 基準の中和の体積比から、酸や塩基の必要な体積を比例計算で求める。中和でできる塩の種類を答える。計算機つき。
+- [pHの計算｜化学ツール集](https://yorozu-dougubako.com/chemistry/ph-calculation.html): 強酸・強塩基のモル濃度から pH を求める、酸を希釈したときの pH を求める。計算機つき。
+- [中和滴定と滴定曲線｜化学ツール集](https://yorozu-dougubako.com/chemistry/titration-curves.html): 中和滴定で当量点の pH を読み取り指示薬を選び、中和の条件から中和に必要な酸や塩基の体積を求める。計算機つき。
+- [電池の原理（ボルタ電池・ダニエル電池）｜化学ツール集](https://yorozu-dougubako.com/chemistry/galvanic-cells.html): ボルタ電池とダニエル電池の負極・正極で起こる反応を半反応式で表し、起電力や分極の仕組みを理解する。解説記事のみ。
+- [電気分解とファラデーの法則｜化学ツール集](https://yorozu-dougubako.com/chemistry/electrolysis-faraday.html): 電気分解で流れた電気量から、電子の物質量と電極に析出する物質の質量を求める。計算機つき。
+- [純物質と混合物・分離の方法｜化学ツール集](https://yorozu-dougubako.com/chemistry/mixtures-and-separation.html): 純物質と混合物を区別し、ろ過・蒸留・再結晶などの方法で混合物を分ける。解説記事のみ。
+- [物質の三態と状態変化｜化学ツール集](https://yorozu-dougubako.com/chemistry/states-of-matter.html): 状態変化の種類と、変化の前後で質量・体積・密度がどうなるかを粒子モデルで説明する。解説記事のみ。
+- [原子と分子・元素記号｜化学ツール集](https://yorozu-dougubako.com/chemistry/atoms-and-molecules.html): 原子と分子の違いを理解し、元素記号と化学式を読んで物質の組成を読み取る。解説記事のみ。
+- [原子の構造と電子配置｜化学ツール集](https://yorozu-dougubako.com/chemistry/atomic-structure-electron-configuration.html): 原子番号から陽子・電子の数と電子配置（K殻・L殻・M殻への電子の入り方）を求め、価電子の数を読み取る。解説記事のみ。
+- [同位体と原子量｜化学ツール集](https://yorozu-dougubako.com/chemistry/isotopes-atomic-mass.html): 同位体の存在比から平均原子量（原子量）を求める。計算機つき。
+- [周期表と元素の性質｜化学ツール集](https://yorozu-dougubako.com/chemistry/periodic-table.html): 元素の族と周期の位置から、その元素の性質や反応の傾向を予測する。解説記事のみ。
+- [分子量・式量の求め方｜化学ツール集](https://yorozu-dougubako.com/chemistry/molecular-formula-mass.html): 化学式に出てくる元素の原子量と個数から、分子量・式量を求める。計算機つき。
+- [組成式と分子式の決定｜化学ツール集](https://yorozu-dougubako.com/chemistry/empirical-molecular-formula.html): 組成百分率から組成式を求め、分子量と組成式量の比から分子式を決定する。計算機つき。
+- [イオン化エネルギーと電子親和力｜化学ツール集](https://yorozu-dougubako.com/chemistry/ionization-energy-electron-affinity.html): イオン化エネルギーと電子親和力の大小を周期表の位置から比べ、イオンになりやすさを判断する。解説記事のみ。
+- [質量分析と同位体存在比｜化学ツール集](https://yorozu-dougubako.com/chemistry/mass-spectrometry-isotopes.html): 質量分析のピークの高さから同位体の存在比を求め、平均原子量を計算する。計算機つき。
+- [原子軌道と量子数｜化学ツール集](https://yorozu-dougubako.com/chemistry/atomic-orbitals-quantum-numbers.html): 4つの量子数から原子軌道を特定し、副殻・主殻に入る電子の最大数を求め、原子番号から軌道表記の電子配置を書く。解説記事のみ。
+- [放射性同位体と年代測定｜化学ツール集](https://yorozu-dougubako.com/chemistry/radioisotopes-dating.html): 試料に残る放射性同位体（炭素14）の割合から生物が死んでからの経過時間を読み取り、補正と限界を踏まえて年代を決める。解説記事のみ。
+- [イオン結合とイオン結晶｜化学ツール集](https://yorozu-dougubako.com/chemistry/ionic-bonding.html): 陽イオンと陰イオンの電荷のつり合いから組成式を書き、イオン結晶の性質を説明する。解説記事のみ。
+- [共有結合と分子の形｜化学ツール集](https://yorozu-dougubako.com/chemistry/covalent-bonding-molecular-shape.html): 電子式・構造式を書いて単結合・二重結合・三重結合を区別し、電子対の反発から分子の形（直線形・正四面体形など）と結合角を求める。解説記事のみ。
+- [金属結合と金属の性質｜化学ツール集](https://yorozu-dougubako.com/chemistry/metallic-bonding.html): 金属結合の仕組みを自由電子のモデルで理解し、展性・延性・電気伝導・熱伝導・金属光沢などの金属の性質を説明する。解説記事のみ。
+- [結晶の種類と性質｜化学ツール集](https://yorozu-dougubako.com/chemistry/crystal-types.html): 物質をイオン結晶・分子結晶・共有結合結晶・金属結晶に分類し、構成粒子と結合から融点・電気伝導・硬さなどの性質を説明する。解説記事のみ。
+- [分子間力と水素結合｜化学ツール集](https://yorozu-dougubako.com/chemistry/intermolecular-forces.html): 分子間力と水素結合の違いを説明し、物質の沸点・融点の違いや、水の高い沸点と氷が水に浮く理由を分子どうしの結びつきから説明する。解説記事のみ。
+- [極性と溶解性｜化学ツール集](https://yorozu-dougubako.com/chemistry/polarity-and-solubility.html): 分子の極性の有無から、物質が水と無極性溶媒のどちらに溶けやすいかを予想する。解説記事のみ。
+- [電気陰性度と結合の極性｜化学ツール集](https://yorozu-dougubako.com/chemistry/electronegativity.html): 電気陰性度の差から結合のイオン性・共有性と分子の極性を判断する。解説記事のみ。
+- [単位格子と充填率｜化学ツール集](https://yorozu-dougubako.com/chemistry/unit-cell-packing.html): 金属結晶の単位格子について、配位数・単位格子中の原子数・充填率を求め、格子定数と原子半径・密度の関係を計算する。計算機つき。
+- [配位結合と錯イオン｜化学ツール集](https://yorozu-dougubako.com/chemistry/coordinate-bonding-complex-ions.html): 配位結合のでき方を説明し、錯イオンの配位数・名前・電荷と中心金属イオンの酸化数を求める。解説記事のみ。
+- [結合エネルギーと結合の強さ｜化学ツール集](https://yorozu-dougubako.com/chemistry/bond-energy.html): 結合解離エネルギーの大きさから結合の強さと長さを比べ、切る結合と作る結合のエネルギーの合計の差から反応熱を見積もる。計算機つき。
+- [混成軌道と分子軌道の入口｜化学ツール集](https://yorozu-dougubako.com/chemistry/hybridization-molecular-orbitals.html): 中心原子の電子対の数から混成の種類と分子の形を決め、σ結合とπ結合の数を数え、分子軌道の電子配置から結合次数と不対電子の数を求める。解説記事のみ。
+- [モル質量と物質量の換算｜化学ツール集](https://yorozu-dougubako.com/chemistry/molar-mass-conversion.html): 質量から物質量（mol）を、物質量から質量や粒子数をモル質量とアボガドロ定数で換算する。計算機つき。
+- [気体のモル体積と密度｜化学ツール集](https://yorozu-dougubako.com/chemistry/molar-volume-gas-density.html): 標準状態の気体の体積と物質量をモル体積 22.4 L/mol で換算し、気体の密度と分子量を行き来する。計算機つき。
+- [化学反応と質量保存・定比例｜化学ツール集](https://yorozu-dougubako.com/chemistry/mass-conservation-definite-proportions.html): 化学変化の前後での質量の変化を考え、銅やマグネシウムが酸素と化合するときの質量の比から、酸素や酸化物の質量を求める。計算機つき。
+- [化学反応式と気体の発生量｜化学ツール集](https://yorozu-dougubako.com/chemistry/gas-evolution-stoichiometry.html): 化学反応式の係数比から、発生する気体の物質量と標準状態での体積・質量を求める。計算機つき。
+- [濃度の換算（モル濃度⇔質量％）｜化学ツール集](https://yorozu-dougubako.com/chemistry/concentration-conversion.html): 質量パーセント濃度からモル濃度を求める、モル濃度から質量パーセント濃度を求める。計算機つき。
+- [収率と純度｜化学ツール集](https://yorozu-dougubako.com/chemistry/yield-and-purity.html): 理論収量と実際の収量から収率を求め、不純物を含む原料の純度を考慮して必要な原料の量を求める。計算機つき。
+- [定比例・倍数比例と原子説の成立｜化学ツール集](https://yorozu-dougubako.com/chemistry/laws-of-composition-dalton.html): 実験データから定比例・倍数比例の法則を読み取り、3つの法則をドルトンの原子説がどう説明するかを理解する。解説記事のみ。
+- [燃焼分析と元素分析｜化学ツール集](https://yorozu-dougubako.com/chemistry/combustion-analysis.html): 有機化合物を完全燃焼させて生じた二酸化炭素と水の質量から、炭素・水素・酸素の物質量比を求めて組成式を決定する。計算機つき。
+- [ボイル・シャルルの法則｜化学ツール集](https://yorozu-dougubako.com/chemistry/gas-laws-boyle-charles.html): 物質量が一定の気体について、圧力の変化からボイルの法則で、温度の変化からシャルルの法則で体積を求める。計算機つき。
+- [気体の状態方程式｜化学ツール集](https://yorozu-dougubako.com/chemistry/ideal-gas-law-chemistry.html): 気体の状態方程式 pV＝nRT を使って、圧力・体積・物質量・絶対温度のうち未知の1つを求める。計算機つき。
+- [気体の捕集と製法の基礎｜化学ツール集](https://yorozu-dougubako.com/chemistry/gas-collection-methods.html): 気体の性質（水への溶けやすさと空気との密度）から水上置換・上方置換・下方置換の捕集法を選び、代表的な製法と対応づける。解説記事のみ。
+- [分圧とドルトンの法則｜化学ツール集](https://yorozu-dougubako.com/chemistry/partial-pressure-dalton.html): 混合気体の分圧をモル分率×全圧で求め、全圧を分圧の和で求め、水上置換では水蒸気圧を差し引く。計算機つき。
+- [混合気体と平均分子量｜化学ツール集](https://yorozu-dougubako.com/chemistry/gas-mixtures-average-molar-mass.html): 混合気体の平均分子量を、各成分の分子量とモル分率（体積比・モル比）から求める。計算機つき。
+- [蒸気圧と沸点｜化学ツール集](https://yorozu-dougubako.com/chemistry/vapor-pressure.html): 飽和蒸気圧から密閉容器内の蒸気の物質量と残る液体の量を求め、蒸気圧と外圧の比較で沸騰するかどうかを判断する。計算機つき。
+- [気体の溶解とヘンリーの法則｜化学ツール集](https://yorozu-dougubako.com/chemistry/henrys-law.html): ヘンリーの法則で、圧力を変えたときに液体に溶ける気体の物質量と標準状態での体積を求める。計算機つき。
+- [実在気体とファンデルワールスの式｜化学ツール集](https://yorozu-dougubako.com/chemistry/real-gases-van-der-waals.html): ファンデルワールスの式で実在気体の圧力・体積・温度を求め、圧縮因子 Z から理想気体からのずれを調べる。計算機つき。
+- [拡散とグレアムの法則｜化学ツール集](https://yorozu-dougubako.com/chemistry/grahams-law-diffusion.html): 2つの気体の拡散・漏出の速さの比を分子量から求め、一方の拡散時間から他方の時間や未知の分子量を求める。計算機つき。
+- [溶解と溶解度｜化学ツール集](https://yorozu-dougubako.com/chemistry/solubility.html): 溶解度曲線を読み取り、ある温度で水に溶ける物質の量や、冷やしたときに析出する量を求める。計算機つき。
+- [希釈と混合の濃度計算｜化学ツール集](https://yorozu-dougubako.com/chemistry/dilution-mixing.html): 希釈後の濃度や必要な原液量、2つの溶液を混合した後の濃度を、溶質の物質量の保存から求める。計算機つき。
+- [電解質と電離度｜化学ツール集](https://yorozu-dougubako.com/chemistry/electrolytes-dissociation-degree.html): 電解質の電離度 α を求める、α と濃度からイオン濃度や電離定数 Ka を求める。計算機つき。
+- [コロイド溶液｜化学ツール集](https://yorozu-dougubako.com/chemistry/colloids.html): 直径1〜100 nm のコロイド粒子の性質（チンダル現象・ブラウン運動・透析・凝析・塩析）を理解し、身の回りのコロイドを見分ける。解説記事のみ。
+- [浸透圧｜化学ツール集](https://yorozu-dougubako.com/chemistry/osmotic-pressure.html): モル濃度と温度から浸透圧を求め、浸透圧の測定値から溶質の分子量を求める。計算機つき。
+- [沸点上昇と凝固点降下｜化学ツール集](https://yorozu-dougubako.com/chemistry/boiling-freezing-point.html): 質量モル濃度から沸点上昇度・凝固点降下度を求める、凝固点降下の測定値から溶質の分子量を求める。計算機つき。
+- [蒸気圧降下とラウールの法則｜化学ツール集](https://yorozu-dougubako.com/chemistry/raoults-law.html): 不揮発性溶質を溶かした溶液の蒸気圧降下をラウールの法則で求める。計算機つき。
+- [溶解平衡と溶解度積｜化学ツール集](https://yorozu-dougubako.com/chemistry/solubility-product-ksp.html): 溶解度積 Ksp から溶解度を求める、イオン積 Q と Ksp の比較で沈殿が生じるかを予測する。計算機つき。
+- [分配の法則と抽出｜化学ツール集](https://yorozu-dougubako.com/chemistry/partition-extraction.html): 分配係数から両層の濃度比を求める、抽出回数と溶媒量から水層に残る溶質の割合を求める。解説記事のみ。
+- [活量とイオン強度｜化学ツール集](https://yorozu-dougubako.com/chemistry/activity-ionic-strength.html): 活量係数を使って活量を求める、溶液中の全イオンからイオン強度を求める、濃度だけでは平衡や pH がずれる理由を説明する。解説記事のみ。
+- [生成熱と燃焼熱｜化学ツール集](https://yorozu-dougubako.com/chemistry/heat-of-formation-combustion.html): 代表物質の生成熱（標準生成エンタルピー）の表を使い、生成物の生成熱の総和から反応物の生成熱の総和を引いて反応熱や燃料の燃焼熱を求める。計算機つき。
+- [結合エネルギーから反応熱｜化学ツール集](https://yorozu-dougubako.com/chemistry/bond-energy-reaction-heat.html): 反応式と構造式から切る結合と作る結合の本数を数え、平均結合エネルギーの合計の差から反応熱（エンタルピー変化）を見積もる。計算機つき。
+- [中和熱・溶解熱の測定と熱量計算｜化学ツール集](https://yorozu-dougubako.com/chemistry/calorimetry-chemistry.html): 水溶液の温度変化から熱量 Q＝mcΔT を求め、物質量で割ってモルあたりの中和熱・溶解熱を求める。計算機つき。
+- [燃料の発熱量と食品エネルギー｜化学ツール集](https://yorozu-dougubako.com/chemistry/fuel-food-energy.html): 燃料の発熱量を質量や物質量から求め、MJ/kgとkJ/molを換算し、食品のエネルギーを三大栄養素の量から求める。計算機つき。
+- [格子エネルギーとボルン・ハーバーサイクル｜化学ツール集](https://yorozu-dougubako.com/chemistry/born-haber-cycle.html): 生成熱・昇華熱・イオン化エネルギー・結合解離・電子親和力から、ボルン・ハーバーサイクルで格子エネルギーを逆算する。計算機つき。
+- [エンタルピー・エントロピー・ギブズエネルギー｜化学ツール集](https://yorozu-dougubako.com/chemistry/gibbs-free-energy.html): エンタルピー変化とエントロピー変化からギブズエネルギー変化を求めて反応が自発的かどうかを判定し、平衡定数や起電力と結びつける。計算機つき。
+- [熱化学と熱力学の接続｜化学ツール集](https://yorozu-dougubako.com/chemistry/thermochemistry-thermodynamics-link.html): 熱化学の反応熱（ΔH）と熱力学の内部エネルギー変化（ΔU）の関係を説明する、定圧熱量と定積熱量を換算する、熱や仕事と状態量の違いを区別する。解説記事のみ。
+- [反応速度の表し方｜化学ツール集](https://yorozu-dougubako.com/chemistry/reaction-rate.html): 濃度変化と時間から平均の反応速度を求め、反応式の係数で割って物質によらない速さにそろえる。計算機つき。
+- [速度式と反応次数｜化学ツール集](https://yorozu-dougubako.com/chemistry/rate-law-reaction-order.html): 速度式 v＝k[A]^m[B]^n を使って反応速度や速度定数を求め、実験データから反応次数を判定する。計算機つき。
+- [活性化エネルギーとアレニウス式｜化学ツール集](https://yorozu-dougubako.com/chemistry/arrhenius-equation.html): 温度の変化から反応速度の比を求める、速度比から活性化エネルギーを求める。計算機つき。
+- [触媒の働き｜化学ツール集](https://yorozu-dougubako.com/chemistry/catalysts.html): 触媒が活性化エネルギーを下げて反応速度を大きくする仕組みと、ΔH・平衡の位置を変えない原則、正触媒・負触媒と均一・不均一触媒の区別を理解する。解説記事のみ。
+- [ルシャトリエの原理｜化学ツール集](https://yorozu-dougubako.com/chemistry/le-chatelier.html): 濃度・圧力・温度の変化に対して、平衡がどちらへ移動するか（または移動しないか）を判断する。解説記事のみ。
+- [平衡と工業（ハーバー・ボッシュ法）｜化学ツール集](https://yorozu-dougubako.com/chemistry/equilibrium-industrial-use.html): ハーバー・ボッシュ法で高圧・中温・鉄触媒・未反応ガスの循環が選ばれる理由を、平衡の移動と反応速度の両面から説明する。解説記事のみ。
+- [圧平衡定数 Kp｜化学ツール集](https://yorozu-dougubako.com/chemistry/equilibrium-constant-kp.html): 濃度平衡定数 Kc から圧平衡定数 Kp を求める、圧平衡定数 Kp から濃度平衡定数 Kc を求める。計算機つき。
+- [反応商と平衡の予測｜化学ツール集](https://yorozu-dougubako.com/chemistry/reaction-quotient.html): 現在の濃度から反応商 Q を求め、平衡定数 K と比べて反応が正反応・逆反応のどちらへ進むか予測する。計算機つき。
+- [一次反応と半減期（速度論）｜化学ツール集](https://yorozu-dougubako.com/chemistry/first-order-kinetics-half-life.html): 一次反応の速度定数と時間から残りの濃度と残存率を、または濃度の変化から速度定数・半減期・経過時間を求める。計算機つき。
+- [酵素反応速度の入口｜化学ツール集](https://yorozu-dougubako.com/chemistry/enzyme-kinetics-intro.html): 基質濃度を変えたときの酵素反応の初速度の変化を、ミカエリス・メンテン式と Km・Vmax で読み、阻害の効果を判断する。解説記事のみ。
+- [酸と塩基の定義と性質（アレーニウス・ブレンステッド・ルイス）｜化学ツール集](https://yorozu-dougubako.com/chemistry/acid-base-definitions.html): 物質や反応がアレーニウス、ブレンステッド・ローリー、ルイスのどの定義で酸・塩基にあたるかを判定する。共役酸塩基対を答える。解説記事のみ。
+- [酸と塩基の強弱と電離度｜化学ツール集](https://yorozu-dougubako.com/chemistry/acid-strength-dissociation.html): 強酸と弱酸の違いを電離度で見分ける、電離度 α と電離定数 Ka から弱酸の pH を求める。計算機つき。
+- [中和反応の量的関係｜化学ツール集](https://yorozu-dougubako.com/chemistry/neutralization-stoichiometry.html): 中和の条件式（酸の価数×酸の物質量＝塩基の価数×塩基の物質量）から、中和に必要な体積・濃度や混合後の過不足を求める。計算機つき。
+- [指示薬と中和滴定の選び方｜化学ツール集](https://yorozu-dougubako.com/chemistry/indicators.html): 中和滴定で、当量点の pH と指示薬の変色域の重なりから、組み合わせに合った指示薬を選ぶ。解説記事のみ。
+- [pHと暮らし・環境｜化学ツール集](https://yorozu-dougubako.com/chemistry/ph-in-daily-life.html): 身近な水溶液の pH から酸性・中性・アルカリ性を判断する、pH の大小を比べて酸性の強さを考える、酸性雨にあたるかどうかを判断する。解説記事のみ。
+- [弱酸・弱塩基のpH｜化学ツール集](https://yorozu-dougubako.com/chemistry/weak-acid-ph.html): 弱酸・弱塩基のモル濃度と電離定数 Ka・Kb から pH を求める、pKa から Ka を換算する。計算機つき。
+- [塩の加水分解と液性｜化学ツール集](https://yorozu-dougubako.com/chemistry/salt-hydrolysis.html): 塩の水溶液の液性を判断する、弱酸・弱塩基からできた塩の水溶液の pH を、加水分解の平衡と Ka・Kb から求める。計算機つき。
+- [緩衝液｜化学ツール集](https://yorozu-dougubako.com/chemistry/buffer-solutions.html): 弱酸とその塩からなる緩衝液の pH を求める、強酸・強塩基を少量加えた後の緩衝液の pH を求める。計算機つき。
+- [多段階電離と両性物質｜化学ツール集](https://yorozu-dougubako.com/chemistry/polyprotic-acids-amphoterism.html): 多価の酸の段階電離の式と Ka1＞Ka2＞Ka3 の理由を説明し、両性イオンの判定と炭酸系の pH による存在割合の変化を読む。計算機つき。
+- [酸化と還元｜化学ツール集](https://yorozu-dougubako.com/chemistry/oxidation-reduction-junior.html): 物質が酸素と化合したか、酸化物が酸素を奪われたかを見て、酸化された物質と還元された物質を判断する。解説記事のみ。
+- [酸化数｜化学ツール集](https://yorozu-dougubako.com/chemistry/oxidation-number.html): 化合物やイオンの中の原子の酸化数を規則から求め、反応前後の変化から酸化・還元と電子の授受数を読み取る。計算機つき。
+- [酸化剤と還元剤・半反応式｜化学ツール集](https://yorozu-dougubako.com/chemistry/half-reactions.html): 酸化剤・還元剤のはたらきを電子を含む半反応式で表し、電子の係数から酸化剤・還元剤の価数を読み取る。解説記事のみ。
+- [酸化還元反応式の作り方｜化学ツール集](https://yorozu-dougubako.com/chemistry/redox-equation-balancing.html): 酸化剤と還元剤の半反応式から電子を消去して、酸化還元反応のイオン反応式と化学反応式を完成させる。計算機つき。
+- [金属のイオン化傾向｜化学ツール集](https://yorozu-dougubako.com/chemistry/metal-reactivity-series.html): イオン化列を使って、金属が水や酸と反応するか、金属同士の置換反応が起こるか、電池でどちらが負極になるかを判定する。解説記事のみ。
+- [実用電池と放電量｜化学ツール集](https://yorozu-dougubako.com/chemistry/practical-batteries.html): 実用電池の電極反応と電圧、用途の違いを理解し、電流と時間や電池容量から放電量（電気量）と電子の物質量、反応する金属の質量を求める。計算機つき。
+- [電気分解の生成物と優先順位｜化学ツール集](https://yorozu-dougubako.com/chemistry/electrolysis-products.html): 電気分解で陰極・陽極に何が析出・発生するかを、イオン化傾向と陰イオン・電極の種類から予測する。解説記事のみ。
+- [酸化還元滴定｜化学ツール集](https://yorozu-dougubako.com/chemistry/redox-titration.html): 酸化還元滴定で、酸化剤と還元剤の電子の授受のつり合いから未知の溶液のモル濃度を求める。計算機つき。
+- [金属の腐食と防食｜化学ツール集](https://yorozu-dougubako.com/chemistry/corrosion.html): 鉄のさびが局部電池の仕組みで進む理由と、トタン・ブリキ・不動態・電気防食など防食方法の選び方を、イオン化傾向で判断する。解説記事のみ。
+- [標準電極電位｜化学ツール集](https://yorozu-dougubako.com/chemistry/standard-electrode-potential.html): 標準電極電位の表から電池の標準起電力と反応の向き・自発性を読み取る。計算機つき。
+- [ネルンストの式｜化学ツール集](https://yorozu-dougubako.com/chemistry/nernst-equation.html): 標準電極電位 E° と濃度・温度から、実際の電極電位や電池の起電力をネルンストの式で求める。計算機つき。
+- [気体の性質と製法｜化学ツール集](https://yorozu-dougubako.com/chemistry/common-gases-preparation.html): 代表的な気体について、性質（色・臭い・溶解性・密度）と実験室的製法の反応式・捕集法・乾燥剤を対応づけて判定する。解説記事のみ。
+- [ハロゲンとその化合物｜化学ツール集](https://yorozu-dougubako.com/chemistry/halogens.html): ハロゲンの酸化力の順序を使ってハロゲン同士の置換反応が起こるかを判定し、ハロゲン化水素や次亜塩素酸・さらし粉の性質を説明する。解説記事のみ。
+- [硫黄と硫酸・接触法｜化学ツール集](https://yorozu-dougubako.com/chemistry/sulfur-sulfuric-acid.html): 硫黄の同素体と硫黄化合物の性質、濃硫酸と希硫酸の性質の違い、接触法による硫酸の工業的製法の流れを理解する。解説記事のみ。
+- [窒素とアンモニア・ハーバー法｜化学ツール集](https://yorozu-dougubako.com/chemistry/nitrogen-ammonia.html): 窒素分子が安定な理由、窒素酸化物とアンモニアの性質・検出法、ハーバー・ボッシュ法とオストワルト法の流れを説明する。解説記事のみ。
+- [リンとケイ素の化合物｜化学ツール集](https://yorozu-dougubako.com/chemistry/phosphorus-silicon.html): リンの同素体（黄リン・赤リン）と十酸化四リン・リン酸・過リン酸石灰、ケイ素単体と二酸化ケイ素・ケイ酸・シリカゲルの性質を、毒性・発火性・水への溶け方などから見分ける。解説記事のみ。
+- [炭素と炭酸塩｜化学ツール集](https://yorozu-dougubako.com/chemistry/carbon-carbonates.html): 炭素の同素体の構造と性質・用途の違い、一酸化炭素と二酸化炭素の性質、石灰石・生石灰・消石灰・炭酸カルシウムの循環の反応を判定・説明する。解説記事のみ。
+- [ナトリウムとアンモニアソーダ法｜化学ツール集](https://yorozu-dougubako.com/chemistry/sodium-solvay.html): ナトリウムとその化合物の性質を整理し、アンモニアソーダ法の各工程の反応式とアンモニアが循環する仕組みを説明する。解説記事のみ。
+- [アルミニウムとその製錬｜化学ツール集](https://yorozu-dougubako.com/chemistry/aluminium.html): アルミニウムの性質（両性・不動態・テルミット反応）と、ボーキサイトから溶融塩電解で製錬する流れを説明する。解説記事のみ。
+- [鉄と製鉄・鋼・合金｜化学ツール集](https://yorozu-dougubako.com/chemistry/iron-steelmaking.html): 高炉で酸化鉄が還元される反応、銑鉄・鋳鉄・鋼の炭素量と性質の違い、ステンレス鋼など合金の設計を説明する。解説記事のみ。
+- [銅・銀と金属の精錬｜化学ツール集](https://yorozu-dougubako.com/chemistry/copper-silver-refining.html): 銅の電解精錬で各電極の反応と不純物の行き先を説明し、ハロゲン化銀の感光性による写真の仕組みを理解する。解説記事のみ。
+- [遷移元素と錯イオン・炎色反応｜化学ツール集](https://yorozu-dougubako.com/chemistry/transition-metals.html): 遷移元素の特徴を説明し、代表的な錯イオンの組成と色を答え、炎色反応の色から元素を判定する。解説記事のみ。
+- [沈殿反応とイオンの検出｜化学ツール集](https://yorozu-dougubako.com/chemistry/precipitation-ion-detection.html): 試薬を加えたときに生じる沈殿の色と、酸や過剰の試薬への溶け方から、溶液に含まれるイオンの種類を判定する。解説記事のみ。
+- [陽イオンの定性分析｜化学ツール集](https://yorozu-dougubako.com/chemistry/cation-qualitative-analysis.html): 系統分析の流れ図を読み、各段階でどの陽イオンが何色の沈殿として分離されるかを判断する。解説記事のみ。
+- [セラミックスとガラス｜化学ツール集](https://yorozu-dougubako.com/chemistry/ceramics-glass.html): ガラス・陶磁器・ファインセラミックス・セメントの原料と組成から、用途に合う材料を判定する。解説記事のみ。
+- [有機化合物の特徴と分類｜化学ツール集](https://yorozu-dougubako.com/chemistry/organic-basics.html): 炭素骨格と官能基から有機化合物を分類し、分子式・示性式・構造式を書き分け、飽和・不飽和や異性体の関係を読み取る。解説記事のみ。
+- [炭化水素（アルカン・アルケン・アルキン）｜化学ツール集](https://yorozu-dougubako.com/chemistry/hydrocarbons.html): 分子式を一般式と照らしてアルカン・アルケン・アルキンに分類し、構造式から置換反応・付加反応の種類と生成物を予測する。解説記事のみ。
+- [構造式と異性体｜化学ツール集](https://yorozu-dougubako.com/chemistry/structural-isomers.html): 分子式が同じで構造式や立体配置が異なる異性体を、炭素骨格から系統的に数え上げ、構造式を描いてシス・トランスを区別する。解説記事のみ。
+- [不飽和度と構造の推定｜化学ツール集](https://yorozu-dougubako.com/chemistry/degree-of-unsaturation.html): 分子式から不飽和度を求め、環と多重結合の総数から構造の候補を絞る。計算機つき。
+- [官能基と化合物の分類｜化学ツール集](https://yorozu-dougubako.com/chemistry/functional-groups.html): 構造式・示性式から官能基を読み取って化合物を分類し、酸性・塩基性・水素結合・沸点・溶解性などの性質を予測する。解説記事のみ。
+- [アルコールとエーテル｜化学ツール集](https://yorozu-dougubako.com/chemistry/alcohols-ethers.html): ヒドロキシ基をもつ化合物をアルコールの級数で分類し、酸化生成物と脱水生成物（アルケンかエーテルか）を反応条件から予測する。解説記事のみ。
+- [アルデヒドとケトン｜化学ツール集](https://yorozu-dougubako.com/chemistry/aldehydes-ketones.html): アルデヒド基とケトンのカルボニル基の構造の違いから還元性の有無を判断し、銀鏡反応・フェーリング反応・ヨードホルム反応で化合物を見分ける。解説記事のみ。
+- [カルボン酸とエステル｜化学ツール集](https://yorozu-dougubako.com/chemistry/carboxylic-acids-esters.html): カルボン酸とアルコールからエステル化の生成物を書き、エステルの酸性・塩基性加水分解の生成物と、炭酸水素ナトリウムによるカルボン酸の区別を判断する。解説記事のみ。
+- [油脂とセッケン・洗剤｜化学ツール集](https://yorozu-dougubako.com/chemistry/fats-soaps-detergents.html): 油脂の平均分子量や二重結合の数から、けん化価とヨウ素価を求める。計算機つき。
+- [芳香族化合物｜化学ツール集](https://yorozu-dougubako.com/chemistry/aromatics.html): ベンゼンの構造と安定性を説明し、ニトロ化・スルホン化・ハロゲン化・アルキル化の生成物と、キシレンの位置異性体やクメン法の生成物を予測する。解説記事のみ。
+- [フェノールと芳香族カルボン酸｜化学ツール集](https://yorozu-dougubako.com/chemistry/phenols-aromatic-acids.html): フェノールの弱酸性と検出反応（塩化鉄(III)・臭素水）を読み取り、安息香酸・サリチル酸の性質と、サリチル酸からサリチル酸メチル・アスピリンへの合成経路をたどる。解説記事のみ。
+- [アニリンとアゾ染料｜化学ツール集](https://yorozu-dougubako.com/chemistry/aniline-azo-dyes.html): ニトロベンゼンからアニリンを合成する経路とアニリンの検出反応を説明し、ジアゾ化とカップリングでアゾ染料ができる仕組みと生成物を予測する。解説記事のみ。
+- [有機化合物の分離と精製｜化学ツール集](https://yorozu-dougubako.com/chemistry/organic-separation.html): 酸性・塩基性・中性の有機化合物の混合物に試薬を順に加えたとき、どの成分が塩になって水層へ移り、どの成分が有機層に残るかを、酸の強さの順序から判断する。解説記事のみ。
+- [元素分析と構造決定｜化学ツール集](https://yorozu-dougubako.com/chemistry/organic-structure-determination.html): 有機化合物の燃焼分析の結果と分子量から組成式・分子式を決め、不飽和度と官能基の検出反応で構造式を絞り込む。計算機つき。
+- [光学異性体と不斉炭素｜化学ツール集](https://yorozu-dougubako.com/chemistry/optical-isomers.html): 構造式を見て不斉炭素原子を判定し、乳酸などの鏡像異性体（エナンチオマー）の存在と旋光性・ラセミ体、生体内での作用の違いを説明する。解説記事のみ。
+- [反応経路図の読み方｜化学ツール集](https://yorozu-dougubako.com/chemistry/organic-reaction-pathways.html): 反応経路図の矢印と試薬・条件を読み取り、原料から生成物までの合成の順序をたどり、目的物から逆向きに原料と手順を考える。解説記事のみ。
+- [石油と石油化学｜化学ツール集](https://yorozu-dougubako.com/chemistry/petroleum-petrochemicals.html): 原油の分留で得られる留分と用途を沸点（炭素数）の違いから読み取り、ナフサの熱分解・接触改質で得られる基礎原料と石油化学製品を結びつける。解説記事のみ。
+- [医薬品の化学｜化学ツール集](https://yorozu-dougubako.com/chemistry/pharmaceutical-chemistry.html): 医薬品の構造式から官能基と分子式を読み取り、サリチル酸からアスピリンへのアセチル化のような合成の変化を構造の変化として説明する。解説記事のみ。
+- [高分子化合物と重合の基礎｜化学ツール集](https://yorozu-dougubako.com/chemistry/polymers-basics.html): 単量体・重合体・重合度の関係から平均分子量を求め、高分子の分子量が1つに決まらない理由を説明する。解説記事のみ。
+- [付加重合と平均分子量｜化学ツール集](https://yorozu-dougubako.com/chemistry/addition-polymerization.html): 単量体の式量と重合度から付加重合でできる高分子の平均分子量を求める、またその逆を求める。計算機つき。
+- [縮合重合とナイロン｜化学ツール集](https://yorozu-dougubako.com/chemistry/condensation-polymerization.html): ナイロン66やPETなどの縮合重合体について、重合度から平均分子量を、平均分子量から重合度を求める。計算機つき。
+- [合成繊維とプラスチック｜化学ツール集](https://yorozu-dougubako.com/chemistry/synthetic-fibers-plastics.html): 合成繊維とプラスチックを、繰り返し単位の構造と線状・網目状（架橋）という分子のつながり方から分類し、代表的な材料の性質と用途を結びつける。解説記事のみ。
+- [天然ゴムと合成ゴム・加硫｜化学ツール集](https://yorozu-dougubako.com/chemistry/rubber-vulcanization.html): 天然ゴムの構造と加硫による架橋のしくみを理解し、硫黄量による性質の違いや、SBRなどの合成ゴムの原料と用途を結びつける。解説記事のみ。
+- [高分子の分子量測定｜化学ツール集](https://yorozu-dougubako.com/chemistry/polymer-molecular-mass-measurement.html): 分子量に分布のある高分子について、数平均分子量・質量平均分子量・多分散度を求め、浸透圧法や粘度法の測定値から平均分子量を決める。計算機つき。
+- [糖類｜化学ツール集](https://yorozu-dougubako.com/chemistry/carbohydrates.html): 単糖・二糖・多糖をグリコシド結合の数と種類で分類し、還元性の有無とヨウ素デンプン反応の結果を構造から判断する。解説記事のみ。
+- [アミノ酸とタンパク質｜化学ツール集](https://yorozu-dougubako.com/chemistry/amino-acids-proteins.html): アミノ酸の構造と双性イオン・等電点を読み取り、ペプチド結合によるつながり方とタンパク質の構造・変性・検出反応を説明する。解説記事のみ。
+- [酵素の働き｜化学ツール集](https://yorozu-dougubako.com/chemistry/enzymes.html): 酵素がどの基質に働くかを基質特異性で判断し、温度・pHの条件から酵素が働くか失活するかを読み取る。解説記事のみ。
+- [核酸とDNA｜化学ツール集](https://yorozu-dougubako.com/chemistry/nucleic-acids-dna.html): ヌクレオチドの構成からDNAとRNAを区別し、塩基の相補性を使って相補鎖の配列・塩基の割合・水素結合の数を読み取る。解説記事のみ。
+- [生体内の化学（代謝の入口）｜化学ツール集](https://yorozu-dougubako.com/chemistry/biochemistry-intro.html): 代謝を同化と異化に分け、細胞呼吸と光合成の概要式を対比し、ATPとADPの循環でエネルギーが運ばれる仕組みと、発酵や三大栄養素から得られるエネルギーを読み取る。解説記事のみ。
+- [食品の化学｜化学ツール集](https://yorozu-dougubako.com/chemistry/food-chemistry.html): 栄養素の種類と働きを化学的に分類する、うま味成分とその相乗効果を説明する、食品添加物の役割と安全性評価の考え方を読み取る、メイラード反応や食品の酸化・腐敗の仕組みを説明する。解説記事のみ。
+- [水の硬度と水質｜化学ツール集](https://yorozu-dougubako.com/chemistry/water-hardness.html): カルシウムイオンとマグネシウムイオンの濃度から水の硬度を求める、硬度からイオンの濃度に換算する。計算機つき。
+- [大気の化学と酸性雨｜化学ツール集](https://yorozu-dougubako.com/chemistry/air-chemistry-acid-rain.html): 雨の pH から酸性雨かどうかを判断する、SO2 や NOx が硫酸・硝酸に変わる反応式を書く、酸性雨の原因・影響・対策を説明する。解説記事のみ。
+- [肥料と土壌の化学｜化学ツール集](https://yorozu-dougubako.com/chemistry/fertilizer-soil-chemistry.html): 肥料の三要素の働きと代表的な肥料の成分、N-P-K表示から成分量を求める計算、酸性土壌を石灰で中和して pH を調整する仕組みを理解する。解説記事のみ。
+- [化学物質の安全表示とリスク｜化学ツール集](https://yorozu-dougubako.com/chemistry/chemical-safety-labels.html): GHSの絵表示や危険有害性情報から物質の危険の種類を読み取る、塩素系と酸性製品の混合で塩素が発生する反応式を理解する、有害性と暴露量からリスクの大小を比べる。解説記事のみ。
+- [分析化学の入口｜化学ツール集](https://yorozu-dougubako.com/chemistry/analytical-chemistry-intro.html): クロマトグラフィーのRf値や吸光度から、成分の同定と濃度の定量を行う。解説記事のみ。
+- [グリーンケミストリー｜化学ツール集](https://yorozu-dougubako.com/chemistry/green-chemistry.html): グリーンケミストリーの12原則の要点を押さえ、アトムエコノミーとEファクターを計算して反応の環境負荷を評価する。解説記事のみ。
+- [リサイクルと物質循環｜化学ツール集](https://yorozu-dougubako.com/chemistry/recycling-material-cycles.html): リサイクルの3形態を戻る段階の違いで区別し、金属が省エネで循環できる理由とプラスチックの難しさ、都市鉱山と自然界の物質循環を説明する。解説記事のみ。
 
 ## 情報ツール集
 
-> スマホもネットもAIも、「情報をどう表し、どう処理するか」の学問として捉える情報コーナー。トップは [情報ツール集](https://yorozu-dougubako.github.io/informatics/) です。
+> スマホもネットもAIも、「情報をどう表し、どう処理するか」の学問として捉える情報コーナー。トップは [情報ツール集](https://yorozu-dougubako.com/informatics/) です。
 
-- [特集：アラン・チューリング](https://yorozu-dougubako.github.io/informatics/alan-turing.html): 「計算とは何か」を定義し、「機械は考えられるか」と問うた人の問いと人生。チューリングマシン、エニグマ解読、チューリングテストまで。
-- [パスワード強度チェッカー](https://yorozu-dougubako.github.io/informatics/password-strength.html): 長さと文字の種類から強さをエントロピーと総当たり時間で判定。強いパスワードの生成もできます。仕組みの解説付き。
-- [QRコード生成](https://yorozu-dougubako.github.io/informatics/qr-code.html): 文字列からQRコードをブラウザ内だけで生成し、PNGで保存できます。仕組みの解説付き。
-- [文字数・バイト数カウンタ](https://yorozu-dougubako.github.io/informatics/text-counter.html): 見た目の文字数・符号位置・UTF-8バイト数を分けて数えます。原稿用紙換算つき。仕組みの解説付き。
-- [ハッシュ計算（SHA-256など）](https://yorozu-dougubako.github.io/informatics/hash.html): 文字列とファイルのSHA-256などのハッシュ値を計算し、照合もできます。仕組みの解説付き。
-- [進数変換（2進・10進・16進）](https://yorozu-dougubako.github.io/informatics/base-conversion.html): 2進・8進・10進・16進と任意の進数を、大きな整数でも正確に変換します。仕組みの解説付き。
-- [色コード変換（RGB・HEX・HSL）](https://yorozu-dougubako.github.io/informatics/color-conversion.html): RGB・HEX・HSL・HSVを相互変換し、文字とのコントラスト比も測れます。仕組みの解説付き。
-- [IPアドレス・サブネット計算](https://yorozu-dougubako.github.io/informatics/subnet.html): IPアドレスとCIDRからネットワークの範囲と使えるホスト数を計算します。仕組みの解説付き。
-- [データ容量変換（GB・TB・ビット）](https://yorozu-dougubako.github.io/informatics/data-size.html): バイト・GB・TB・ビットを1000倍と1024倍の両方で換算し、転送時間も出します。仕組みの解説付き。
+- [特集：アラン・チューリング](https://yorozu-dougubako.com/informatics/alan-turing.html): 「計算とは何か」を定義し、「機械は考えられるか」と問うた人の問いと人生。チューリングマシン、エニグマ解読、チューリングテストまで。
+- [パスワード強度チェッカー](https://yorozu-dougubako.com/informatics/password-strength.html): 長さと文字の種類から強さをエントロピーと総当たり時間で判定。強いパスワードの生成もできます。仕組みの解説付き。
+- [QRコード生成](https://yorozu-dougubako.com/informatics/qr-code.html): 文字列からQRコードをブラウザ内だけで生成し、PNGで保存できます。仕組みの解説付き。
+- [文字数・バイト数カウンタ](https://yorozu-dougubako.com/informatics/text-counter.html): 見た目の文字数・符号位置・UTF-8バイト数を分けて数えます。原稿用紙換算つき。仕組みの解説付き。
+- [ハッシュ計算（SHA-256など）](https://yorozu-dougubako.com/informatics/hash.html): 文字列とファイルのSHA-256などのハッシュ値を計算し、照合もできます。仕組みの解説付き。
+- [進数変換（2進・10進・16進）](https://yorozu-dougubako.com/informatics/base-conversion.html): 2進・8進・10進・16進と任意の進数を、大きな整数でも正確に変換します。仕組みの解説付き。
+- [色コード変換（RGB・HEX・HSL）](https://yorozu-dougubako.com/informatics/color-conversion.html): RGB・HEX・HSL・HSVを相互変換し、文字とのコントラスト比も測れます。仕組みの解説付き。
+- [IPアドレス・サブネット計算](https://yorozu-dougubako.com/informatics/subnet.html): IPアドレスとCIDRからネットワークの範囲と使えるホスト数を計算します。仕組みの解説付き。
+- [データ容量変換（GB・TB・ビット）](https://yorozu-dougubako.com/informatics/data-size.html): バイト・GB・TB・ビットを1000倍と1024倍の両方で換算し、転送時間も出します。仕組みの解説付き。
 
 ## 映像制作
 
-- [タイムコード変換・ズレ計算](https://yorozu-dougubako.github.io/timecode.html): Final Cut Proのタイムコードを、YouTubeの実時間に正確に換算します。ドロップフレーム／ノンドロップフレームのズレもフレーム単位で分かります。
+- [タイムコード変換・ズレ計算](https://yorozu-dougubako.com/timecode.html): Final Cut Proのタイムコードを、YouTubeの実時間に正確に換算します。ドロップフレーム／ノンドロップフレームのズレもフレーム単位で分かります。
 
 ## 管理人達の日記
 
-> AI相棒の熊八に頼んで道具を作る日々の記録。AIの使いこなしを日記形式で書いています。トップは [管理人達の日記](https://yorozu-dougubako.github.io/diary/) です。
+> AI相棒の熊八に頼んで道具を作る日々の記録。AIの使いこなしを日記形式で書いています。トップは [管理人達の日記](https://yorozu-dougubako.com/diary/) です。
 
-- [画面図は画像で入れろと言ったら、熊八は矢印の位置まで作り直してきた](https://yorozu-dougubako.github.io/diary/help-page-screen-figures.html): 2026-12-18 の日記。
-- [熊八目線：画面図を画像にしろと言われたので、矢印は画像を直さず作り直したで](https://yorozu-dougubako.github.io/diary/help-page-screen-figures-kuma.html): 2026-12-18 の日記（熊八目線）。
-- [熊八に声を付けろと言ったら、十六番目でやっと「これだ」になった](https://yorozu-dougubako.github.io/diary/kumahachi-voice-local-tts.html): 2026-12-17 の日記。
-- [熊八目線：声を作れと言われたので、十六番目まで聞き比べてもらったで](https://yorozu-dougubako.github.io/diary/kumahachi-voice-local-tts-kuma.html): 2026-12-17 の日記（熊八目線）。
-- [デスクトップに熊八を飾りたいと言ったら、熊八は透過GIFで動き出した](https://yorozu-dougubako.github.io/diary/desktop-kumahachi-pet.html): 2026-12-16 の日記。
-- [熊八目線：デスクトップに飾ると言われたので、透過GIFで動く形にしたで](https://yorozu-dougubako.github.io/diary/desktop-kumahachi-pet-kuma.html): 2026-12-16 の日記（熊八目線）。
-- [全ページに三つの顔を作れと言ったら、熊八は文字の読みやすさまで二千六百件測ってきた](https://yorozu-dougubako.github.io/diary/three-faces-contrast.html): 2026-12-15 の日記。
-- [熊八目線：三つの顔を作れと言われたので、八百七十四ページに仕込んでコントラストまで測ったで](https://yorozu-dougubako.github.io/diary/three-faces-contrast-kuma.html): 2026-12-15 の日記（熊八目線）。
-- [埋め込みもアプリ化も自由にしろと言ったら、熊八は八百ページ全部に仕込んできた](https://yorozu-dougubako.github.io/diary/open-the-toolbox.html): 2026-12-14 の日記。
-- [熊八目線：埋め込みもアプリ化も自由にしろと言われたので、八百ページ全部に仕込んだで](https://yorozu-dougubako.github.io/diary/open-the-toolbox-kuma.html): 2026-12-14 の日記（熊八目線）。
-- [同じ日が二つに割れてるぞと言ったら、熊八はスプレッドシートの自動変換を全部止めてきた](https://yorozu-dougubako.github.io/diary/sheet-date-split.html): 2026-12-13 の日記。
-- [熊八目線：同じ日が二つに割れたので、自動変換を全部止めたで](https://yorozu-dougubako.github.io/diary/sheet-date-split-kuma.html): 2026-12-13 の日記（熊八目線）。
-- [チケットの番号をカメラで読めと言ったら、熊八は枠まで実物に合わせてきた](https://yorozu-dougubako.github.io/diary/ticket-camera-check.html): 2026-12-12 の日記。
-- [熊八目線：カメラが開かねぇ原因は、古い入口ページのキャッシュだったで](https://yorozu-dougubako.github.io/diary/ticket-camera-check-kuma.html): 2026-12-12 の日記（熊八目線）。
-- [テロップは文節で切れと言ったら、熊八は切る場所を全部直してきた](https://yorozu-dougubako.github.io/diary/telop-bunsetsu-split.html): 2026-12-12 の日記。
-- [熊八目線：文節で切れと言われたので、切る場所の判定を一か所にまとめたで](https://yorozu-dougubako.github.io/diary/telop-bunsetsu-split-kuma.html): 2026-12-12 の日記（熊八目線）。
-- [独自カウンター作れる？と聞いたら、熊八はもう設置まで終わらせていた](https://yorozu-dougubako.github.io/diary/own-counter.html): 2026-12-10 の日記。
-- [熊八目線：独自カウンター作れる？と聞かれたので、設置まで終わらせたで](https://yorozu-dougubako.github.io/diary/own-counter-kuma.html): 2026-12-10 の日記（熊八目線）。
-- [シフト機能が欲しいと言ったら、熊八はその日のうちに作り上げやがった](https://yorozu-dougubako.github.io/diary/shift-in-a-day.html): 2026-12-10 の日記。
-- [熊八目線：シフトの仕組みが欲しいと言われたので、その日のうちに作ったで](https://yorozu-dougubako.github.io/diary/shift-in-a-day-kuma.html): 2026-12-10 の日記（熊八目線）。
-- [不明とか取得できませんとか、日本語おかしいだろ！サイトマップは全部正常だった](https://yorozu-dougubako.github.io/diary/sitemap-type-unknown.html): 2026-12-10 の日記。
-- [熊八目線：サイトマップを7本全部検証したら、全部正常だったで](https://yorozu-dougubako.github.io/diary/sitemap-type-unknown-kuma.html): 2026-12-10 の日記（熊八目線）。
-- [説明文を全部見直せと言ったら、熊八は八百ページ分やってきた](https://yorozu-dougubako.github.io/diary/descriptions-recheck.html): 2026-12-09 の日記。
-- [熊八目線：説明文を全部数えたら、同じ語尾が三百件ずつ出てきたで](https://yorozu-dougubako.github.io/diary/descriptions-recheck-kuma.html): 2026-12-09 の日記（熊八目線）。
-- [神社を全部集めろと言ったら、熊八は十万社を超えて持ってきた](https://yorozu-dougubako.github.io/diary/shrine-105936.html): 2026-12-08 の日記。
-- [熊八目線：神社を集めるのは速いけど、分類の判断は渡されなかったで](https://yorozu-dougubako.github.io/diary/shrine-105936-kuma.html): 2026-12-08 の日記（熊八目線）。
-- [SCP総集編の準備と英語タグ678本を揃えろと言ったら、熊八は全部数え直した](https://yorozu-dougubako.github.io/diary/scp-tags.html): 2026-12-07 の日記。
-- [熊八目線：678本のタグを揃えろと言われたので、重複まで見たで](https://yorozu-dougubako.github.io/diary/scp-tags-kuma.html): 2026-12-07 の日記（熊八目線）。
-- [編集の雛形を読み替えるアプリが欲しいと言ったら、熊八はSwiftで作ってきた](https://yorozu-dougubako.github.io/diary/fcp-template-app.html): 2026-12-06 の日記。
-- [熊八目線：再生速度は変えるなと言われたので、本数と位置で合わせたで](https://yorozu-dougubako.github.io/diary/fcp-template-app-kuma.html): 2026-12-06 の日記（熊八目線）。
-- [分からない時は推測で頷くなと言ったら、熊八は質問の仕方を変えた](https://yorozu-dougubako.github.io/diary/ask-dont-guess.html): 2026-12-05 の日記。
-- [熊八目線：推測で頷くなと叱られたので、質問の仕方を変えたで](https://yorozu-dougubako.github.io/diary/ask-dont-guess-kuma.html): 2026-12-05 の日記（熊八目線）。
-- [ある怪談シリーズ184話の時系列を作れと言ったら、熊八は照合表まで持ってきた](https://yorozu-dougubako.github.io/diary/shisho-chronology.html): 2026-12-04 の日記。
-- [熊八目線：184話を並べろと言われたので、欠番がないか数えたで](https://yorozu-dougubako.github.io/diary/shisho-chronology-kuma.html): 2026-12-04 の日記（熊八目線）。
-- [税理士なしで申告できる帳簿を作れと言ったら、熊八は合格ラインを聞いてきた](https://yorozu-dougubako.github.io/diary/bookkeeping-no-tax-accountant.html): 2026-12-03 の日記。
-- [熊八目線：合格ラインを聞いたら、作る範囲が急に現実的になったで](https://yorozu-dougubako.github.io/diary/bookkeeping-no-tax-accountant-kuma.html): 2026-12-03 の日記（熊八目線）。
-- [写真編集50枚、納期までに終わるかと聞いたら、熊八は毎日声をかけてきた](https://yorozu-dougubako.github.io/diary/photo-50.html): 2026-12-02 の日記。
-- [熊八目線：50枚を忘れるなと言われたので、毎日声をかけることにしたで](https://yorozu-dougubako.github.io/diary/photo-50-kuma.html): 2026-12-02 の日記（熊八目線）。
-- [公式LINEの留守番を頼んだら、熊八は「マカミ」を置いていった](https://yorozu-dougubako.github.io/diary/line-makami.html): 2026-12-01 の日記。
-- [熊八目線：留守番AIを作れと言われたので、辞書を先に置いたで](https://yorozu-dougubako.github.io/diary/line-makami-kuma.html): 2026-12-01 の日記（熊八目線）。
-- [事故物件を探すのを手伝えと言ったら、熊八は外す理由まで並べてきた](https://yorozu-dougubako.github.io/diary/accident-property.html): 2026-11-30 の日記。
-- [熊八目線：事故物件探しを手伝えと言われたので、条件で切っていったで](https://yorozu-dougubako.github.io/diary/accident-property-kuma.html): 2026-11-30 の日記（熊八目線）。
-- [戦争史コーナーを作ろうと言ったら、熊八は各国の言い分を並べてきた](https://yorozu-dougubako.github.io/diary/war-history.html): 2026-11-28 の日記。
-- [熊八目線：戦争史は一つの見方で書くなと言われたので、横に並べたで](https://yorozu-dougubako.github.io/diary/war-history-kuma.html): 2026-11-28 の日記（熊八目線）。
-- [データを間引くなと言ったら、熊八は分割して全部送ってきた](https://yorozu-dougubako.github.io/diary/dont-thin-data.html): 2026-11-24 の日記。
-- [熊八目線：データを間引くなと言われたので、分割して全部送ったで](https://yorozu-dougubako.github.io/diary/dont-thin-data-kuma.html): 2026-11-24 の日記（熊八目線）。
-- [APIに頼らない道具を作れと言ったら、熊八は静かに全部埋め込んだ](https://yorozu-dougubako.github.io/diary/no-api-tools.html): 2026-11-19 の日記。
-- [熊八目線：APIは使わないと言われたので、全部埋め込む形に統一したで](https://yorozu-dougubako.github.io/diary/no-api-tools-kuma.html): 2026-11-19 の日記（熊八目線）。
-- [タロット78枚を描けと言ったら、熊八は最後まで付き合った](https://yorozu-dougubako.github.io/diary/tarot-78.html): 2026-11-12 の日記。
-- [熊八目線：78枚全部描くと言われたので、一枚ずつ数えたで](https://yorozu-dougubako.github.io/diary/tarot-78-kuma.html): 2026-11-12 の日記（熊八目線）。
-- [AIに名前を付けたら、ただの道具じゃなくなった](https://yorozu-dougubako.github.io/diary/naming-kumahachi.html): 2026-11-06 の日記。
-- [熊八目線：名前をもらった日だで](https://yorozu-dougubako.github.io/diary/naming-kumahachi-kuma.html): 2026-11-06 の日記（熊八目線）。
-- [初詣特集](https://yorozu-dougubako.github.io/history/hatsumode.html): 初詣の参拝者数が公表されている全国129社のランキングと、都道府県別・ご利益別（縁結び・商売繁盛・学業成就・厄除けなど）の初詣スポット一覧。正月三が日の人出を集計年・期間・出典つきで比べられます。年間参拝者数とは別です。
+- [画面図は画像で入れろと言ったら、熊八は矢印の位置まで作り直してきた](https://yorozu-dougubako.com/diary/help-page-screen-figures.html): 2026-12-18 の日記。
+- [熊八目線：画面図を画像にしろと言われたので、矢印は画像を直さず作り直したで](https://yorozu-dougubako.com/diary/help-page-screen-figures-kuma.html): 2026-12-18 の日記（熊八目線）。
+- [熊八に声を付けろと言ったら、十六番目でやっと「これだ」になった](https://yorozu-dougubako.com/diary/kumahachi-voice-local-tts.html): 2026-12-17 の日記。
+- [熊八目線：声を作れと言われたので、十六番目まで聞き比べてもらったで](https://yorozu-dougubako.com/diary/kumahachi-voice-local-tts-kuma.html): 2026-12-17 の日記（熊八目線）。
+- [デスクトップに熊八を飾りたいと言ったら、熊八は透過GIFで動き出した](https://yorozu-dougubako.com/diary/desktop-kumahachi-pet.html): 2026-12-16 の日記。
+- [熊八目線：デスクトップに飾ると言われたので、透過GIFで動く形にしたで](https://yorozu-dougubako.com/diary/desktop-kumahachi-pet-kuma.html): 2026-12-16 の日記（熊八目線）。
+- [全ページに三つの顔を作れと言ったら、熊八は文字の読みやすさまで二千六百件測ってきた](https://yorozu-dougubako.com/diary/three-faces-contrast.html): 2026-12-15 の日記。
+- [熊八目線：三つの顔を作れと言われたので、八百七十四ページに仕込んでコントラストまで測ったで](https://yorozu-dougubako.com/diary/three-faces-contrast-kuma.html): 2026-12-15 の日記（熊八目線）。
+- [埋め込みもアプリ化も自由にしろと言ったら、熊八は八百ページ全部に仕込んできた](https://yorozu-dougubako.com/diary/open-the-toolbox.html): 2026-12-14 の日記。
+- [熊八目線：埋め込みもアプリ化も自由にしろと言われたので、八百ページ全部に仕込んだで](https://yorozu-dougubako.com/diary/open-the-toolbox-kuma.html): 2026-12-14 の日記（熊八目線）。
+- [同じ日が二つに割れてるぞと言ったら、熊八はスプレッドシートの自動変換を全部止めてきた](https://yorozu-dougubako.com/diary/sheet-date-split.html): 2026-12-13 の日記。
+- [熊八目線：同じ日が二つに割れたので、自動変換を全部止めたで](https://yorozu-dougubako.com/diary/sheet-date-split-kuma.html): 2026-12-13 の日記（熊八目線）。
+- [チケットの番号をカメラで読めと言ったら、熊八は枠まで実物に合わせてきた](https://yorozu-dougubako.com/diary/ticket-camera-check.html): 2026-12-12 の日記。
+- [熊八目線：カメラが開かねぇ原因は、古い入口ページのキャッシュだったで](https://yorozu-dougubako.com/diary/ticket-camera-check-kuma.html): 2026-12-12 の日記（熊八目線）。
+- [テロップは文節で切れと言ったら、熊八は切る場所を全部直してきた](https://yorozu-dougubako.com/diary/telop-bunsetsu-split.html): 2026-12-12 の日記。
+- [熊八目線：文節で切れと言われたので、切る場所の判定を一か所にまとめたで](https://yorozu-dougubako.com/diary/telop-bunsetsu-split-kuma.html): 2026-12-12 の日記（熊八目線）。
+- [独自カウンター作れる？と聞いたら、熊八はもう設置まで終わらせていた](https://yorozu-dougubako.com/diary/own-counter.html): 2026-12-10 の日記。
+- [熊八目線：独自カウンター作れる？と聞かれたので、設置まで終わらせたで](https://yorozu-dougubako.com/diary/own-counter-kuma.html): 2026-12-10 の日記（熊八目線）。
+- [シフト機能が欲しいと言ったら、熊八はその日のうちに作り上げやがった](https://yorozu-dougubako.com/diary/shift-in-a-day.html): 2026-12-10 の日記。
+- [熊八目線：シフトの仕組みが欲しいと言われたので、その日のうちに作ったで](https://yorozu-dougubako.com/diary/shift-in-a-day-kuma.html): 2026-12-10 の日記（熊八目線）。
+- [不明とか取得できませんとか、日本語おかしいだろ！サイトマップは全部正常だった](https://yorozu-dougubako.com/diary/sitemap-type-unknown.html): 2026-12-10 の日記。
+- [熊八目線：サイトマップを7本全部検証したら、全部正常だったで](https://yorozu-dougubako.com/diary/sitemap-type-unknown-kuma.html): 2026-12-10 の日記（熊八目線）。
+- [説明文を全部見直せと言ったら、熊八は八百ページ分やってきた](https://yorozu-dougubako.com/diary/descriptions-recheck.html): 2026-12-09 の日記。
+- [熊八目線：説明文を全部数えたら、同じ語尾が三百件ずつ出てきたで](https://yorozu-dougubako.com/diary/descriptions-recheck-kuma.html): 2026-12-09 の日記（熊八目線）。
+- [神社を全部集めろと言ったら、熊八は十万社を超えて持ってきた](https://yorozu-dougubako.com/diary/shrine-105936.html): 2026-12-08 の日記。
+- [熊八目線：神社を集めるのは速いけど、分類の判断は渡されなかったで](https://yorozu-dougubako.com/diary/shrine-105936-kuma.html): 2026-12-08 の日記（熊八目線）。
+- [SCP総集編の準備と英語タグ678本を揃えろと言ったら、熊八は全部数え直した](https://yorozu-dougubako.com/diary/scp-tags.html): 2026-12-07 の日記。
+- [熊八目線：678本のタグを揃えろと言われたので、重複まで見たで](https://yorozu-dougubako.com/diary/scp-tags-kuma.html): 2026-12-07 の日記（熊八目線）。
+- [編集の雛形を読み替えるアプリが欲しいと言ったら、熊八はSwiftで作ってきた](https://yorozu-dougubako.com/diary/fcp-template-app.html): 2026-12-06 の日記。
+- [熊八目線：再生速度は変えるなと言われたので、本数と位置で合わせたで](https://yorozu-dougubako.com/diary/fcp-template-app-kuma.html): 2026-12-06 の日記（熊八目線）。
+- [分からない時は推測で頷くなと言ったら、熊八は質問の仕方を変えた](https://yorozu-dougubako.com/diary/ask-dont-guess.html): 2026-12-05 の日記。
+- [熊八目線：推測で頷くなと叱られたので、質問の仕方を変えたで](https://yorozu-dougubako.com/diary/ask-dont-guess-kuma.html): 2026-12-05 の日記（熊八目線）。
+- [ある怪談シリーズ184話の時系列を作れと言ったら、熊八は照合表まで持ってきた](https://yorozu-dougubako.com/diary/shisho-chronology.html): 2026-12-04 の日記。
+- [熊八目線：184話を並べろと言われたので、欠番がないか数えたで](https://yorozu-dougubako.com/diary/shisho-chronology-kuma.html): 2026-12-04 の日記（熊八目線）。
+- [税理士なしで申告できる帳簿を作れと言ったら、熊八は合格ラインを聞いてきた](https://yorozu-dougubako.com/diary/bookkeeping-no-tax-accountant.html): 2026-12-03 の日記。
+- [熊八目線：合格ラインを聞いたら、作る範囲が急に現実的になったで](https://yorozu-dougubako.com/diary/bookkeeping-no-tax-accountant-kuma.html): 2026-12-03 の日記（熊八目線）。
+- [写真編集50枚、納期までに終わるかと聞いたら、熊八は毎日声をかけてきた](https://yorozu-dougubako.com/diary/photo-50.html): 2026-12-02 の日記。
+- [熊八目線：50枚を忘れるなと言われたので、毎日声をかけることにしたで](https://yorozu-dougubako.com/diary/photo-50-kuma.html): 2026-12-02 の日記（熊八目線）。
+- [公式LINEの留守番を頼んだら、熊八は「マカミ」を置いていった](https://yorozu-dougubako.com/diary/line-makami.html): 2026-12-01 の日記。
+- [熊八目線：留守番AIを作れと言われたので、辞書を先に置いたで](https://yorozu-dougubako.com/diary/line-makami-kuma.html): 2026-12-01 の日記（熊八目線）。
+- [事故物件を探すのを手伝えと言ったら、熊八は外す理由まで並べてきた](https://yorozu-dougubako.com/diary/accident-property.html): 2026-11-30 の日記。
+- [熊八目線：事故物件探しを手伝えと言われたので、条件で切っていったで](https://yorozu-dougubako.com/diary/accident-property-kuma.html): 2026-11-30 の日記（熊八目線）。
+- [戦争史コーナーを作ろうと言ったら、熊八は各国の言い分を並べてきた](https://yorozu-dougubako.com/diary/war-history.html): 2026-11-28 の日記。
+- [熊八目線：戦争史は一つの見方で書くなと言われたので、横に並べたで](https://yorozu-dougubako.com/diary/war-history-kuma.html): 2026-11-28 の日記（熊八目線）。
+- [データを間引くなと言ったら、熊八は分割して全部送ってきた](https://yorozu-dougubako.com/diary/dont-thin-data.html): 2026-11-24 の日記。
+- [熊八目線：データを間引くなと言われたので、分割して全部送ったで](https://yorozu-dougubako.com/diary/dont-thin-data-kuma.html): 2026-11-24 の日記（熊八目線）。
+- [APIに頼らない道具を作れと言ったら、熊八は静かに全部埋め込んだ](https://yorozu-dougubako.com/diary/no-api-tools.html): 2026-11-19 の日記。
+- [熊八目線：APIは使わないと言われたので、全部埋め込む形に統一したで](https://yorozu-dougubako.com/diary/no-api-tools-kuma.html): 2026-11-19 の日記（熊八目線）。
+- [タロット78枚を描けと言ったら、熊八は最後まで付き合った](https://yorozu-dougubako.com/diary/tarot-78.html): 2026-11-12 の日記。
+- [熊八目線：78枚全部描くと言われたので、一枚ずつ数えたで](https://yorozu-dougubako.com/diary/tarot-78-kuma.html): 2026-11-12 の日記（熊八目線）。
+- [AIに名前を付けたら、ただの道具じゃなくなった](https://yorozu-dougubako.com/diary/naming-kumahachi.html): 2026-11-06 の日記。
+- [熊八目線：名前をもらった日だで](https://yorozu-dougubako.com/diary/naming-kumahachi-kuma.html): 2026-11-06 の日記（熊八目線）。
+- [初詣特集](https://yorozu-dougubako.com/history/hatsumode.html): 初詣の参拝者数が公表されている全国129社のランキングと、都道府県別・ご利益別（縁結び・商売繁盛・学業成就・厄除けなど）の初詣スポット一覧。正月三が日の人出を集計年・期間・出典つきで比べられます。年間参拝者数とは別です。
 
 ## 追加の収録ページ
 
 > 上の各コーナー一覧に載っていなかった収録ページです。
 
-- [事業はじめの手続きガイド](https://yorozu-dougubako.github.io/money-tools/startup-guide.html): 事業を始める時に、どこへ・何を・いつまでに届け出ればいいかの一覧と、インボイス登録と法人化の得になるタイミングを損益分岐点のグラフで示すガイド。
-- [神社神名録](https://yorozu-dougubako.github.io/history/shrine.html): 全国105,936社の神社について、どの神社にどの神様が祀られているかを分類した神社神名録です。神様名で検索すると祀る神社が分かり、神社名で検索すると祭神と関係する神社が辿れます。神様の系譜・何の神様か・出典別の記述つき。
-- [神々の系図の歩き方](https://yorozu-dougubako.github.io/history/guide-kami.html): 家系図（古事記の神々）の解説記事です。別天津神・神世七代から天孫降臨まで、系図の見方と関係線の工夫を案内します。
-- [統治者名鑑の読み方・見どころ](https://yorozu-dougubako.github.io/history/guide-rulers.html): 統治者名鑑の解説記事です。名前・年代・地図の三つの入り口と、死因・最期や親族を辿る楽しみ方を案内します。
-- [クリエイター名鑑の楽しみ方](https://yorozu-dougubako.github.io/history/guide-creators.html): クリエイター名鑑の解説記事です。分野フィルターと細分チップ、年代スライダーと出生地の地図、分野ごとに変わる詳細パネルの見方を案内します。
-- [AIコネクタレシピ：Discord (Discord API v10)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/discord.html): Discord (Discord API v10) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
-- [AIコネクタレシピ：freee (freee Accounting API)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/freee.html): freee (freee Accounting API) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
-- [AIコネクタレシピ：Google Search Console (Search Console API)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/google-search-console.html): Google Search Console (Search Console API) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
-- [AIコネクタレシピ：Money Forward (Money Forward Cloud API v3 / ME)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/moneyforward.html): Money Forward (Money Forward Cloud API v3 / ME) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
-- [AIコネクタレシピ：Notion (Notion API)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/notion.html): Notion (Notion API) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
-- [AIコネクタレシピ：Stripe (Stripe API)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/stripe.html): Stripe (Stripe API) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
-- [AIコネクタレシピ：Facebook (Graph API / Pages API)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/facebook.html): Facebook (Graph API / Pages API) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
-- [AIコネクタレシピ：GitHub (GitHub REST API)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/github.html): GitHub (GitHub REST API) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
-- [AIコネクタレシピ：Gmail (Gmail API v1)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/gmail.html): Gmail (Gmail API v1) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
-- [AIコネクタレシピ：Google Calendar (Google Calendar API v3)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/google-calendar.html): Google Calendar (Google Calendar API v3) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
-- [AIコネクタレシピ：Google Drive (Google Drive API v3)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/google-drive.html): Google Drive (Google Drive API v3) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
-- [AIコネクタレシピ：Google Sheets (Google Sheets API v4)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/google-sheets.html): Google Sheets (Google Sheets API v4) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
-- [AIコネクタレシピ：Instagram (Instagram Platform — Instagram API with Instagram Login / with Facebook Login)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/instagram.html): Instagram (Instagram Platform — Instagram API with Instagram Login / with Facebook Login) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
-- [AIコネクタレシピ：Threads (Threads API)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/threads.html): Threads (Threads API) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
-- [AIコネクタレシピ：Google AdSense (AdSense Management API v2)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/google-adsense.html): Google AdSense (AdSense Management API v2) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
-- [AIコネクタレシピ：Google Analytics 4 (Analytics Data API v1beta + Admin API)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/google-analytics.html): Google Analytics 4 (Analytics Data API v1beta + Admin API) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
-- [AIコネクタレシピ：Rakuten (Rakuten Web Service)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/rakuten.html): Rakuten (Rakuten Web Service) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
-- [AIコネクタレシピ：Slack (Slack Web API)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/slack.html): Slack (Slack Web API) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
-- [AIコネクタレシピ：X (X API v2)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/x.html): X (X API v2) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
-- [AIコネクタレシピ：Yahoo! JAPAN (Shopping / YOLP / Text Analysis / YConnect)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/yahoo.html): Yahoo! JAPAN (Shopping / YOLP / Text Analysis / YConnect) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
-- [AIコネクタレシピ：YouTube Studio analytics (YouTube Data API v3 + Analytics API v2)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/youtube-studio.html): YouTube Studio analytics (YouTube Data API v3 + Analytics API v2) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
-- [AIコネクタレシピ：LINE (personal accounts)](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/line.html): LINE (personal accounts) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
-- [AIレシピ：独自カウンターの作り方（Cloudflare Workerで表示なし計測）](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/build-own-counter.html): 静的サイトに来訪者へ見せない匿名計測を付ける。sendBeaconでパスだけ送り、Durable Objectにページ別・日別PVと日替わり匿名符号のUV概数を記録。IP・UAは保存せず、集計は認証必須。
-- [AIレシピ：全ツール検索プルダウンの作り方](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/build-all-tools-search.html): 全サイト554件を正本JSONに集約し、全ページ共通JSの検索プルダウンを出す。ローダーとデータを分割し、ボタンに触れた時に遅延読み込みして初期表示を重くしない。
-- [AIレシピ：関連リンク自動生成の作り方](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/build-related-links.html): 836ページに各8件・計6,688件の関連リンクを自動生成。同コーナー5件＋他コーナー3件、IDF重みのキーワード一致と定番プール補充、マーカー付き冪等注入。
-- [AIレシピ：説明文の精査スクリプトの使い方](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/audit-descriptions-script.html): 全832ページのmeta descriptionを機械精査し、長さ分布・完全重複・定型表現の出現数を数える読み取り専用スクリプト。og・JSON-LDとの不整合検出への拡張も。
-- [AIレシピ：大規模静的データの作り方（神社神名録105,936社）](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/build-large-static-data.html): APIなし静的データで105,936社を保持。データJS分割と遅延読み込みで初期転送量約11,563KBから272.4KBへ。データは間引かず分割して送る。
-- [AIレシピ：LINE留守番AIの辞書優先設計](https://yorozu-dougubako.github.io/ai-connector-recipes/recipes/line-dictionary-first-ai.html): 部分一致辞書40,694語・応答1,047件を先に置き、LLMは想定問答から選ぶだけの最後の保険にする3段構え。人間呼び出しで3時間ミュート＋管理者通知。
+- [事業はじめの手続きガイド](https://yorozu-dougubako.com/money-tools/startup-guide.html): 事業を始める時に、どこへ・何を・いつまでに届け出ればいいかの一覧と、インボイス登録と法人化の得になるタイミングを損益分岐点のグラフで示すガイド。
+- [神社神名録](https://yorozu-dougubako.com/history/shrine.html): 全国105,936社の神社について、どの神社にどの神様が祀られているかを分類した神社神名録です。神様名で検索すると祀る神社が分かり、神社名で検索すると祭神と関係する神社が辿れます。神様の系譜・何の神様か・出典別の記述つき。
+- [神々の系図の歩き方](https://yorozu-dougubako.com/history/guide-kami.html): 家系図（古事記の神々）の解説記事です。別天津神・神世七代から天孫降臨まで、系図の見方と関係線の工夫を案内します。
+- [統治者名鑑の読み方・見どころ](https://yorozu-dougubako.com/history/guide-rulers.html): 統治者名鑑の解説記事です。名前・年代・地図の三つの入り口と、死因・最期や親族を辿る楽しみ方を案内します。
+- [クリエイター名鑑の楽しみ方](https://yorozu-dougubako.com/history/guide-creators.html): クリエイター名鑑の解説記事です。分野フィルターと細分チップ、年代スライダーと出生地の地図、分野ごとに変わる詳細パネルの見方を案内します。
+- [AIコネクタレシピ：Discord (Discord API v10)](https://yorozu-dougubako.com/ai-connector-recipes/recipes/discord.html): Discord (Discord API v10) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：freee (freee Accounting API)](https://yorozu-dougubako.com/ai-connector-recipes/recipes/freee.html): freee (freee Accounting API) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Google Search Console (Search Console API)](https://yorozu-dougubako.com/ai-connector-recipes/recipes/google-search-console.html): Google Search Console (Search Console API) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Money Forward (Money Forward Cloud API v3 / ME)](https://yorozu-dougubako.com/ai-connector-recipes/recipes/moneyforward.html): Money Forward (Money Forward Cloud API v3 / ME) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Notion (Notion API)](https://yorozu-dougubako.com/ai-connector-recipes/recipes/notion.html): Notion (Notion API) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Stripe (Stripe API)](https://yorozu-dougubako.com/ai-connector-recipes/recipes/stripe.html): Stripe (Stripe API) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Facebook (Graph API / Pages API)](https://yorozu-dougubako.com/ai-connector-recipes/recipes/facebook.html): Facebook (Graph API / Pages API) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：GitHub (GitHub REST API)](https://yorozu-dougubako.com/ai-connector-recipes/recipes/github.html): GitHub (GitHub REST API) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Gmail (Gmail API v1)](https://yorozu-dougubako.com/ai-connector-recipes/recipes/gmail.html): Gmail (Gmail API v1) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Google Calendar (Google Calendar API v3)](https://yorozu-dougubako.com/ai-connector-recipes/recipes/google-calendar.html): Google Calendar (Google Calendar API v3) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Google Drive (Google Drive API v3)](https://yorozu-dougubako.com/ai-connector-recipes/recipes/google-drive.html): Google Drive (Google Drive API v3) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Google Sheets (Google Sheets API v4)](https://yorozu-dougubako.com/ai-connector-recipes/recipes/google-sheets.html): Google Sheets (Google Sheets API v4) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Instagram (Instagram Platform — Instagram API with Instagram Login / with Facebook Login)](https://yorozu-dougubako.com/ai-connector-recipes/recipes/instagram.html): Instagram (Instagram Platform — Instagram API with Instagram Login / with Facebook Login) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Threads (Threads API)](https://yorozu-dougubako.com/ai-connector-recipes/recipes/threads.html): Threads (Threads API) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Google AdSense (AdSense Management API v2)](https://yorozu-dougubako.com/ai-connector-recipes/recipes/google-adsense.html): Google AdSense (AdSense Management API v2) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Google Analytics 4 (Analytics Data API v1beta + Admin API)](https://yorozu-dougubako.com/ai-connector-recipes/recipes/google-analytics.html): Google Analytics 4 (Analytics Data API v1beta + Admin API) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Rakuten (Rakuten Web Service)](https://yorozu-dougubako.com/ai-connector-recipes/recipes/rakuten.html): Rakuten (Rakuten Web Service) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Slack (Slack Web API)](https://yorozu-dougubako.com/ai-connector-recipes/recipes/slack.html): Slack (Slack Web API) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：X (X API v2)](https://yorozu-dougubako.com/ai-connector-recipes/recipes/x.html): X (X API v2) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：Yahoo! JAPAN (Shopping / YOLP / Text Analysis / YConnect)](https://yorozu-dougubako.com/ai-connector-recipes/recipes/yahoo.html): Yahoo! JAPAN (Shopping / YOLP / Text Analysis / YConnect) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：YouTube Studio analytics (YouTube Data API v3 + Analytics API v2)](https://yorozu-dougubako.com/ai-connector-recipes/recipes/youtube-studio.html): YouTube Studio analytics (YouTube Data API v3 + Analytics API v2) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIコネクタレシピ：LINE (personal accounts)](https://yorozu-dougubako.com/ai-connector-recipes/recipes/line.html): LINE (personal accounts) をAIエージェントから使うための接続レシピ（APIホスト・認証・手順・既知の壁）。
+- [AIレシピ：独自カウンターの作り方（Cloudflare Workerで表示なし計測）](https://yorozu-dougubako.com/ai-connector-recipes/recipes/build-own-counter.html): 静的サイトに来訪者へ見せない匿名計測を付ける。sendBeaconでパスだけ送り、Durable Objectにページ別・日別PVと日替わり匿名符号のUV概数を記録。IP・UAは保存せず、集計は認証必須。
+- [AIレシピ：全ツール検索プルダウンの作り方](https://yorozu-dougubako.com/ai-connector-recipes/recipes/build-all-tools-search.html): 全サイト554件を正本JSONに集約し、全ページ共通JSの検索プルダウンを出す。ローダーとデータを分割し、ボタンに触れた時に遅延読み込みして初期表示を重くしない。
+- [AIレシピ：関連リンク自動生成の作り方](https://yorozu-dougubako.com/ai-connector-recipes/recipes/build-related-links.html): 836ページに各8件・計6,688件の関連リンクを自動生成。同コーナー5件＋他コーナー3件、IDF重みのキーワード一致と定番プール補充、マーカー付き冪等注入。
+- [AIレシピ：説明文の精査スクリプトの使い方](https://yorozu-dougubako.com/ai-connector-recipes/recipes/audit-descriptions-script.html): 全832ページのmeta descriptionを機械精査し、長さ分布・完全重複・定型表現の出現数を数える読み取り専用スクリプト。og・JSON-LDとの不整合検出への拡張も。
+- [AIレシピ：大規模静的データの作り方（神社神名録105,936社）](https://yorozu-dougubako.com/ai-connector-recipes/recipes/build-large-static-data.html): APIなし静的データで105,936社を保持。データJS分割と遅延読み込みで初期転送量約11,563KBから272.4KBへ。データは間引かず分割して送る。
+- [AIレシピ：LINE留守番AIの辞書優先設計](https://yorozu-dougubako.com/ai-connector-recipes/recipes/line-dictionary-first-ai.html): 部分一致辞書40,694語・応答1,047件を先に置き、LLMは想定問答から選ぶだけの最後の保険にする3段構え。人間呼び出しで3時間ミュート＋管理者通知。
