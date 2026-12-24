@@ -176,7 +176,7 @@ gtag('config', 'G-QQ4435VBMK');
   </div>
 
   <section class="card">
-    <h2>どんな問題に使うか</h2>
+    <h2>どこで効くか</h2>
     <p>気体の状態方程式 pV ＝ nRT は、分子を大きさのない点で、分子どうしに力が働かないと仮定した<strong>理想気体</strong>の式です。実際の気体（<strong>実在気体</strong>）は、低圧・高温ではよく理想気体に近づきますが、高圧や低温ではこの仮定が崩れて答えがずれます。次のような場面で使います。</p>
     <ul>
       <li>高圧に圧縮した気体の圧力を、理想気体の式より現実に近く求める問題</li>
@@ -187,7 +187,7 @@ gtag('config', 'G-QQ4435VBMK');
   </section>
 
   <section class="card">
-    <h2>公式・考え方</h2>
+    <h2>考え方の芯</h2>
     <p>理想気体の式に2つの補正を入れたものが<strong>ファンデルワールスの式</strong>（ファン・デル・ワールスの式）です。</p>
     <div class="formula">(p ＋ a n<sup>2</sup> ÷ V<sup>2</sup>)(V − n b) ＝ n R T</div>
     <p>各記号の意味と単位は次の通りです。本ページと計算機では、圧力を [Pa]、体積を [L] でそろえた単位系を使います。</p>
@@ -220,7 +220,7 @@ gtag('config', 'G-QQ4435VBMK');
   </section>
 
   <section class="card">
-    <h2>解き方の手順</h2>
+    <h2>解き筋</h2>
     <ol class="steps">
       <li><strong>気体の a・b を確認する。</strong>気体の種類から a・b の値を読み取ります。単位は a が [Pa・L<sup>2</sup>/mol<sup>2</sup>]、b が [L/mol] でそろえます。</li>
       <li><strong>求める量について式を変形する。</strong>圧力なら p ＝ nRT ÷ (V − nb) − a n<sup>2</sup> ÷ V<sup>2</sup>、温度なら T ＝ (p ＋ a n<sup>2</sup> ÷ V<sup>2</sup>)(V − nb) ÷ (nR) と解きます。体積を求める場合は三次方程式になるため、数値計算で解きます（計算機はこの解法です）。</li>
@@ -230,7 +230,7 @@ gtag('config', 'G-QQ4435VBMK');
   </section>
 
   <section class="card">
-    <h2>例題</h2>
+    <h2>練習問題</h2>
     <div class="example">
       <p class="ex-q">問題1：二酸化炭素（a ＝ 3.64×10<sup>5</sup> Pa・L<sup>2</sup>/mol<sup>2</sup>、b ＝ 0.0427 L/mol）1.00 mol を、体積 1.00 L、温度 300 K の容器に入れたときの圧力を、ファンデルワールスの式と理想気体の式でそれぞれ求め、圧縮因子 Z も求めよ。問題2：同じ二酸化炭素 1.00 mol を 300 K で 0.300 L まで圧縮すると、圧力と Z はどうなるか。</p>
       <details class="ans-fold">
@@ -247,7 +247,7 @@ gtag('config', 'G-QQ4435VBMK');
   </section>
 
   <section class="card">
-    <h2>現場での使われ方</h2>
+    <h2>仕事で出てくる形</h2>
     <h3>高圧ガスボンベ・ガスタンクの充填量の見積もり</h3>
     <p>酸素や窒素、水素などを高圧で詰めるガスボンベや貯蔵タンクでは、圧力から中身の量を求めるときに理想気体の式だけでは誤差が大きくなります。実務では圧縮因子 Z を取り入れた状態方程式で補正して、充填量や残量を見積もります。ファンデルワールスの式は、その補正の考え方の出発点です。</p>
     <h3>液化天然ガス（LNG）と気体の液化</h3>
@@ -259,7 +259,7 @@ gtag('config', 'G-QQ4435VBMK');
   </section>
 
   <section class="card">
-    <h2>考え出した人</h2>
+    <h2>名前の由来</h2>
     <p class="who"><strong>ヨハネス・ディーデリク・ファン・デル・ワールス</strong>（1837〜1923、オランダの物理学者）</p>
     <p>オランダの物理学者<strong>ヨハネス・ディーデリク・ファン・デル・ワールス</strong>（1837〜1923）は、1873年の学位論文「液体と気体の連続性について」で、分子間の引力と分子自身の体積という2つの補正を理想気体の式に入れた状態方程式を発表しました。この式は気体が液化するふるまいまで説明でき、分子の間に働く弱い引力は今も「ファンデルワールス力」と呼ばれています。この業績により、1910年にノーベル物理学賞を受賞しました。</p>
   </section>
@@ -270,7 +270,7 @@ gtag('config', 'G-QQ4435VBMK');
   </a>
 
   <section class="card">
-    <h2>関連項目</h2>
+    <h2>近い項目</h2>
     <p>出発点になる理想気体の式は<a href="ideal-gas-law-chemistry.html">気体の状態方程式</a>、気体の拡散の速さは<a href="grahams-law-diffusion.html">グレアムの法則（拡散・漏出）</a>、気体が液体に溶ける量は<a href="henrys-law.html">ヘンリーの法則</a>が役立ちます。分子間の引力そのものについては<a href="intermolecular-forces.html">分子間力</a>、物理コーナーの<a href="https://yorozu-dougubako.github.io/physics/ideal-gas-equation.html">気体の状態方程式</a>もあわせてどうぞ。<a href="./">化学ツール集トップへ戻る</a></p>
   </section>
 </div>
