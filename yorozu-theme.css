@@ -43,7 +43,7 @@ html[data-yd-theme="shinto"]:not([data-theme="andy"]) header{
 }
 html[data-yd-theme="shinto"]:not([data-theme="andy"]) header h1{text-shadow:none}
 html[data-yd-theme="shinto"]:not([data-theme="andy"]) header h1 .accent{color:#9c2f1d}
-html[data-yd-theme="shinto"]:not([data-theme="andy"]) header p{color:#6f6a60; text-shadow:none; opacity:1}
+html[data-yd-theme="shinto"]:not([data-theme="andy"]) header p{color:#4a463e; text-shadow:none; opacity:1}
 html[data-yd-theme="shinto"]:not([data-theme="andy"]) .sitebar,
 html[data-yd-theme="shinto"]:not([data-theme="andy"]) .ido-sitebar{
   background:#faf8f2; border-bottom:1px solid #e3ded2;
@@ -507,3 +507,54 @@ html[data-yd-theme="shinto"] .ido-toolnav a[aria-current="page"]{
 html[data-theme="andy"] textarea[style*="background:#fff"]{
   background:#0a1a29 !important;
 }
+
+/* 第7弾（2026-12-25 全ページコントラスト検査。WCAG AA 通常4.5:1/大文字3:1） */
+/* 赤い特集カードの見出しがREDのリンク色に潰れる問題 */
+.hatsumode-banner .hb-title{color:#ffffff}
+html[data-yd-theme="shinto"] a.hatsumode-banner{color:#ffffff}
+/* 淡い緑の「楽しみ方」バッジがREDの .badge{color:#fff} に潰れる問題 */
+html[data-yd-theme="shinto"] .badge.badge-kind-guide{color:#33582c}
+/* 暗い結果カード上の金額・数値（REDでamberが朱になり沈む） */
+html[data-yd-theme="shinto"] .sumcard .val,
+html[data-yd-theme="shinto"] .mooninfo .pname,
+html[data-yd-theme="shinto"] .stickybar .amt{color:#f2c14e}
+html[data-yd-theme="shinto"] .sumcard.white .val{color:#9c2f1d}
+html:not([data-theme="andy"]):not([data-yd-theme="shinto"])
+  .sumcard.white .val{color:#966000}
+html[data-yd-theme="shinto"] .stickybar .sub{color:#ffe8d6}
+html[data-yd-theme="shinto"] .sumcard .sub{color:#d8d2c4}
+/* 朱地に濃色文字が乗るボタン・札類は白文字へ */
+html[data-yd-theme="shinto"] :is(.mini.dai,.plan-badge,button.geo-btn,
+  .discount-tag,button.rollbtn,button.cast,button.ask,button.dtab.on,
+  button.chip.on,.seg button.on){color:#ffffff}
+html:not([data-yd-theme="shinto"]) button.dtab.on{color:#ffffff}
+html[data-yd-theme="shinto"] .ido-steps li{
+  background:#f3efe4; border-color:#e3ded2; color:#26231f;
+}
+html[data-yd-theme="shinto"] .ido-steps span{color:#4a463e}
+html[data-yd-theme="shinto"] .sitebar span{color:#4a463e !important}
+html[data-yd-theme="shinto"] .rk{color:#5a554b}
+/* DEF/HUD共通の不足 */
+html button.lchip.on{background:#437c26; color:#ffffff}
+button.draw{background:#9a6200; color:#ffffff}
+.badge.best-b,span.badge.best{color:#231a00}
+span.best{color:#176b3a}
+html .lgfold[open]>summary{color:#ffffff}
+html[data-theme="andy"] button.dtab.on{color:#03222e}
+html[data-theme="andy"] button.draw{color:#ffffff}
+html .mooninfo .mstat .val{color:#f2c14e !important}
+html[data-yd-theme="shinto"] .sumcard.white .sub{color:#6f6a60}
+html[data-yd-theme="shinto"] .result-card .yen,
+html[data-yd-theme="shinto"] .result-card .val{color:#f2c14e}
+html[data-yd-theme="shinto"] .pricebox .val,
+html[data-yd-theme="shinto"] .pricebox .yen{color:#9c2f1d}
+html[data-yd-theme="shinto"] footer a{color:#8f2d1a !important; opacity:1}
+html[data-yd-theme="shinto"] .result-card h2{color:#ffffff !important}
+html button.lchip.on{background-image:linear-gradient(rgba(0,0,0,.30),rgba(0,0,0,.30)) !important}
+html[data-theme="andy"] button.draw{color:#ffffff !important}
+html[data-theme="andy"] .lgfold[open]>summary{color:#03222e}
+html[data-yd-theme="shinto"] .ai-summary{opacity:1 !important}
+html[data-yd-theme="shinto"] .bignum .val,
+html[data-yd-theme="shinto"] .stickybar .yen,
+html[data-yd-theme="shinto"] .sticky-bar .val,
+html[data-yd-theme="shinto"] .result .yen{color:#f2c14e}
