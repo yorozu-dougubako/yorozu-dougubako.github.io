@@ -60,6 +60,14 @@ h2{margin:0;font-size:30px;letter-spacing:.14em;text-indent:.14em;font-weight:70
 .credit{font-size:12px;color:var(--mut);margin:6px 0;font-family:"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.9}
 .credit a{color:var(--mut)}
 @media(max-width:640px){h1{font-size:32px}h2{font-size:23px}.appicon{width:104px;height:104px}}
+/* スマホでは縦スクロールに戻す（PC版が本命） */
+@media(max-width:760px){
+  body{overflow:auto}
+  .track{flex-direction:column;height:auto;overflow-x:hidden;overflow-y:visible;scroll-snap-type:none}
+  .panel{flex:none;width:100%;min-height:calc(100dvh - 41px);padding:48px 24px 64px}
+  .hint{display:none}
+  .dots{display:none}
+}
 </style>
 </head>
 <body>
@@ -132,6 +140,7 @@ h2{margin:0;font-size:30px;letter-spacing:.14em;text-indent:.14em;font-weight:70
   }
   track.addEventListener('scroll',update,{passive:true});
   track.addEventListener('wheel',function(e){
+    if(window.matchMedia('(max-width:760px)').matches)return;
     if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){
       e.preventDefault();
       track.scrollLeft+=e.deltaY;
