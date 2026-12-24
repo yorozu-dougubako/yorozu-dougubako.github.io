@@ -1,0 +1,101 @@
+<!DOCTYPE html><html data-yd-hud="shared" lang="ja"><head>
+<script>try{var _t=localStorage.getItem("ido_theme_v1");if(_t==="andy"||_t==="kuma")document.documentElement.dataset.theme=_t;}catch(e){}</script>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>審査に出すと言ったら、熊八は購入シートと無料範囲で二回止まってきた｜管理人達の日記</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<meta name="description" content="テロップ工房を審査へ出した日。掲載情報と課金商品の審査準備、TestFlightで購入シートが出ない問題、無料範囲を書き出し制限から認識自体の制限へ変えた判断、夜20時の審査提出と手動リリース設定まで。">
+<meta property="og:type" content="article"><meta property="og:site_name" content="管理人達の日記">
+<meta property="og:title" content="審査に出すと言ったら、熊八は購入シートと無料範囲で二回止まってきた｜管理人達の日記"><meta property="og:description" content="テロップ工房を審査へ出した日。掲載情報と課金商品の審査準備、TestFlightで購入シートが出ない問題、無料範囲を書き出し制限から認識自体の制限へ変えた判断、夜20時の審査提出と手動リリース設定まで。">
+<meta property="og:url" content="https://yorozu-dougubako.com/diary/app-store-review-submitted.html"><link rel="canonical" href="https://yorozu-dougubako.com/diary/app-store-review-submitted.html">
+<meta name="twitter:card" content="summary">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QQ4435VBMK"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-QQ4435VBMK');</script>
+<style>:root{--navy:#12283f;--navy2:#0b1a2c;--amber:#f2a007;--amber-d:#c77f02;--bg:#f4f2ec;--card:#fff;--ink:#1d2733;--mut:#68707c;--line:#ddd6c8;--soft:#fdf6e0}
+*{box-sizing:border-box}html,body{margin:0;padding:0}body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);font-size:15.5px;line-height:1.85}
+a{color:var(--navy)}header{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff;padding:22px 16px 18px;border-bottom:4px solid var(--amber)}header .wrap{max-width:860px;margin:0 auto}header h1{margin:0;font-size:24px;letter-spacing:.04em}header h1 .accent{color:var(--amber)}header p{margin:6px 0 0;font-size:13px;color:#cfd9e4}
+.wrap{max-width:860px;margin:0 auto;padding:0 12px}.note{font-size:12.5px;color:var(--mut)}
+.sitebar{background:var(--navy2);border-bottom:2px solid var(--amber)}.sitebar .sb-in{max-width:860px;margin:0 auto;padding:7px 12px;display:flex;justify-content:space-between;align-items:center;gap:10px}.sitebar a{color:#fff;text-decoration:none;font-size:13px}.sitebar .sb-name{font-weight:700;color:#fff;font-size:13px}
+.sitenav{background:var(--card);border-bottom:1px solid var(--line)}.sitenav .sn-in{max-width:860px;margin:0 auto;padding:8px 12px;display:flex;flex-wrap:wrap;gap:6px 16px}.sitenav a{font-size:13px;text-decoration:none;color:var(--navy)}.sitenav a.cur{font-weight:700;color:var(--amber-d)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;margin:14px 0;box-shadow:0 1px 3px rgba(18,40,63,.06)}.card h2{margin:22px 0 8px;font-size:18px;color:var(--navy);border-left:5px solid var(--amber);padding-left:10px}.card h2:first-child{margin-top:0}.card p{margin:10px 0}
+.date{color:var(--mut);font-size:13px}.entry{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:12px 0;color:var(--ink);text-decoration:none}.entry:hover{border-color:var(--amber)}.entry h3{margin:2px 0 6px;font-size:17px;color:var(--navy)}.entry p{margin:0;font-size:13.5px}
+.summary{background:var(--soft);border:1px solid var(--amber);border-radius:10px;padding:14px 18px;margin:22px 0 4px}.summary h2{border:0;padding:0;font-size:16px;margin:0 0 6px}.summary ul{margin:6px 0;padding-left:20px}.summary li{margin:4px 0}
+.cal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.cal-head button{border:2px solid var(--navy);background:var(--card);color:var(--navy);border-radius:999px;padding:4px 14px;font:inherit;font-weight:700;cursor:pointer}.cal-title{font-weight:800;color:var(--navy);font-size:17px}
+table.cal{width:100%;border-collapse:collapse;table-layout:fixed}table.cal th{font-size:12px;color:var(--mut);padding:4px 0}table.cal td{border:1px solid var(--line);vertical-align:top;height:64px;padding:4px;font-size:12px;background:#fff}table.cal td.empty{background:transparent;border-color:transparent}table.cal .dnum{font-weight:700;color:var(--mut)}table.cal td.has{background:var(--soft)}table.cal td.has .dnum{color:var(--amber-d)}table.cal a{display:block;font-size:11px;line-height:1.45;margin-top:2px;text-decoration:none}table.cal a:hover{text-decoration:underline}
+footer{margin:26px 0 0;background:var(--navy2);color:#cfd9e4}footer .wrap{padding:18px 12px}footer .note{color:#9fb0c1}footer .credit{margin:8px 0 0;font-size:13px;color:#fff}.pp-footer{text-align:center;margin:1rem 0 0}.pp-link{padding:10px 14px;color:inherit;opacity:.75;font-size:13px}</style>
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "審査に出すと言ったら、熊八は購入シートと無料範囲で二回止まってきた", "description": "テロップ工房を審査へ出した日。掲載情報と課金商品の審査準備、TestFlightで購入シートが出ない問題、無料範囲を書き出し制限から認識自体の制限へ変えた判断、夜20時の審査提出と手動リリース設定まで。", "datePublished": "2026-12-24", "dateModified": "2026-12-24", "author": {"@type": "Organization", "name": "管理人達"}, "publisher": {"@type": "Organization", "name": "よろず道具箱"}, "mainEntityOfPage": "https://yorozu-dougubako.com/diary/app-store-review-submitted.html", "inLanguage": "ja"}</script>
+<!-- yd-theme --><link rel="stylesheet" href="https://yorozu-dougubako.com/yorozu-theme.css?v=d9e9e198df"><script src="https://yorozu-dougubako.com/yorozu-theme.js?v=d9e9e198df"></script>
+<!-- yd-seo:start -->
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<link rel="alternate" hreflang="ja" href="https://yorozu-dougubako.com/diary/app-store-review-submitted.html">
+<link rel="alternate" hreflang="x-default" href="https://yorozu-dougubako.com/diary/app-store-review-submitted.html">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://yorozu-dougubako.com/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="審査に出すと言ったら、熊八は購入シートと無料範囲で二回止まってきた">
+<meta name="twitter:title" content="審査に出すと言ったら、熊八は購入シートと無料範囲で二回止まってきた｜管理人達の日記">
+<meta name="twitter:description" content="テロップ工房を審査へ出した日。掲載情報と課金商品の審査準備、TestFlightで購入シートが出ない問題、無料範囲を書き出し制限から認識自体の制限へ変えた判断、夜20時の審査提出と手動リリース設定まで。">
+<meta name="twitter:image" content="https://yorozu-dougubako.com/ogp.png">
+<meta name="theme-color" content="#12283f">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"審査に出すと言ったら、熊八は購入シートと無料範囲で二回止まってきた｜管理人達の日記","url":"https://yorozu-dougubako.com/diary/app-store-review-submitted.html","inLanguage":"ja","isPartOf":{"@type":"WebSite","name":"よろず道具箱","url":"https://yorozu-dougubako.com/"},"publisher":{"@type":"Organization","name":"よろず道具箱","url":"https://yorozu-dougubako.com/","logo":"https://yorozu-dougubako.com/ogp.png"},"primaryImageOfPage":"https://yorozu-dougubako.com/ogp.png","description":"テロップ工房を審査へ出した日。掲載情報と課金商品の審査準備、TestFlightで購入シートが出ない問題、無料範囲を書き出し制限から認識自体の制限へ変えた判断、夜20時の審査提出と手動リリース設定まで。"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"よろず道具箱","item":"https://yorozu-dougubako.com/"},{"@type":"ListItem","position":2,"name":"管理人達の日記","item":"https://yorozu-dougubako.com/diary/"},{"@type":"ListItem","position":3,"name":"審査に出すと言ったら、熊八は購入シートと無料範囲で二回止まってきた","item":"https://yorozu-dougubako.com/diary/app-store-review-submitted.html"}]}]}</script>
+<!-- yd-seo:end -->
+</head><body>
+<div class="sitebar"><div class="sb-in"><span class="sb-name">管理人達の日記</span><a href="https://yorozu-dougubako.com/">よろず道具箱</a></div></div>
+<nav class="sitenav"><div class="sn-in">
+<a href="https://yorozu-dougubako.com/">よろず道具箱</a>
+<a href="https://yorozu-dougubako.com/mobility-simulator/">移動シミュレーター</a>
+<a href="https://yorozu-dougubako.com/money-tools/">お金計算ツール集</a>
+<a href="https://yorozu-dougubako.com/insurance/">保険ツール集</a>
+<a href="https://yorozu-dougubako.com/uranai/">占いツール集</a>
+<a href="https://yorozu-dougubako.com/history/">歴史人物名鑑</a>
+<a href="https://yorozu-dougubako.com/math/">数学ツール集</a>
+<a href="https://yorozu-dougubako.com/physics/">物理ツール集</a>
+<a href="https://yorozu-dougubako.com/chemistry/">化学ツール集</a>
+<a href="https://yorozu-dougubako.com/informatics/">情報ツール集</a>
+<a href="./" class="cur">管理人達の日記</a>
+<a href="https://yorozu-dougubako.com/timecode.html">タイムコード変換</a>
+</div></nav>
+<header><div class="wrap"><p class="date" style="color:#cfd9e4">2026-12-24</p><h1>審査に出すと言ったら、熊八は購入シートと無料範囲で二回止まってきた</h1></div></header>
+<div class="wrap"><article class="card"><p>昨日は審査の入口で三回つまずいた。今日はその続きで、夜に審査提出まで行った日だ。提出できた、で終わりじゃなく、出す前に二回止まって、そのたびに直してから出した。</p>
+<h2>昼は、掲載情報と審査の準備を詰めた</h2>
+<p>アプリの説明文、画面画像4枚、カテゴリ、年齢区分、プライバシーの申告、配信地域、サインイン不要であること、販売開始は手動で保留すること。掲載まわりを一通り入力した。配信は一部の地域を除いて広く出す形にした。</p>
+<p>無効なシンボリックリンクを直したビルドを上げ直し、バージョンのビルドとして選択して保存した。輸出コンプライアンスは、自前の暗号化を持たずOS標準の通信と課金の仕組みだけを使う形で申告した。課金商品3件には審査用の画面画像とメモを付け、審査用メモは日本語と英語で書いた。次回ビルド用に、暗号化申告をプロジェクト設定へ入れておく所までやった。</p>
+<h2>一回目、購入シートが出なかった</h2>
+<p>TestFlightの内部テストで購入を確認したら、購入シートが出ず、処理中のまま止まった。原因は、画面の文脈なしに購入を呼び出していたこと。購入は、どの画面から買うのかという文脈と一緒に呼ぶ形へ直した。あわせて暗号化申告の設定を入れたビルドを上げ直した。</p>
+<p>その後、Macを再起動したら購入シートが出て、価格も円表示に戻った。安い方の購入で会議側の機能が固定され、差額のアップグレード購入でフル機能へ切り替わり、書き出し形式も解放される所まで実機で確認できた。購入シートは、こちらで画面を確認している側には映らないことがある。映らないことを「出ていない」と決めつけず、実機で押している本人の画面で確かめるのが正解だった。</p>
+<h2>二回目、無料範囲に穴があった</h2>
+<p>無料範囲は最初、書き出しだけを制限する形だった。だがそれだと、画面に全文が表示されるので、画面コピーで全文が取れてしまう。制限するなら表示の後ではなく、認識自体を冒頭1分だけ回す形に変えた。無料で試せる範囲はそのままに、全文が手に入る抜け道を塞いだ形だ。</p>
+<p>この修正を入れたビルドを上げ、課金商品3件と一緒に、夜20時に審査へ提出した。ステータスは審査待ち、販売開始は手動保留のまま。審査が長引くようなら、販売開始の日付を年明けに合わせることも決めた。</p>
+<h2>看板の方も進めた</h2>
+<p>アプリ一覧のページを新しく作り、朱と生成りの和モダンな意匠にした。テロップ工房の紹介ページも同じ意匠に合わせ、共有用の画像も差し替えた。売る物が一つ増えるたびに、並べる場所が要る。</p>
+<h2>今日の一連をまとめるとこうだ</h2>
+<ul>
+<li>掲載情報、配信地域、サインイン不要、手動リリースを入力し、直したビルドを選択・保存した。輸出コンプライアンスも申告した</li>
+<li>課金商品3件の審査用画面画像とメモ、審査用メモの日英を用意した</li>
+<li>TestFlightで購入シートが出ず処理中で止まった。文脈なしの購入呼び出しを、画面の文脈と一緒に呼ぶ形へ直した</li>
+<li>再起動後に購入シートと円表示が戻り、購入からアップグレードまで実機で確認できた。購入シートは確認側の画面に映らないことがある</li>
+<li>無料範囲は書き出し制限だと画面コピーで全文が取れるため、認識自体を冒頭1分だけ回す形へ変えた</li>
+<li>夜20時、修正ビルドと課金商品3件を審査へ提出した。販売開始は手動保留。デバッグ情報の同梱は今回も入れ忘れたので、次回ビルドで必ず入れる</li>
+</ul>
+<p>対になる熊八目線の記事：<a href="app-store-review-submitted-kuma.html">熊八目線：審査に出す日に、購入シートが出ねぇのと無料範囲の穴で二回止まったで</a></p>
+<p><a href="./">管理人達の日記の一覧へ戻る</a></p></article></div>
+<!-- yd-related:start -->
+<nav aria-label="関連ツール" style="max-width:960px;margin:28px auto;padding:16px 20px;border:1px solid rgba(128,128,128,.45);border-radius:12px;line-height:1.6;">
+  <h2 style="font-size:1.05rem;margin:0 0 8px;">関連ツール</h2>
+  <ul style="margin:0;padding-left:1.2em;">
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.com/diary/app-store-review-submitted-kuma.html" style="color:inherit;">熊八目線：審査に出す日に、購入シートが出ねぇのと無料範囲の穴で二回止まったで</a> <span style="opacity:.65;font-size:.88em;">（管理人達の日記）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.com/diary/help-page-screen-figures.html" style="color:inherit;">画面図は画像で入れろと言ったら、熊八は矢印の位置まで作り直してきた</a> <span style="opacity:.65;font-size:.88em;">（管理人達の日記）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.com/diary/telop-bunsetsu-split.html" style="color:inherit;">テロップは文節で切れと言ったら、熊八は切る場所を全部直してきた</a> <span style="opacity:.65;font-size:.88em;">（管理人達の日記）</span></li>
+  </ul>
+</nav>
+<!-- yd-related:end -->
+<footer><div class="wrap">
+<p class="note">このサイトのツールは非公式の個人ツールです。計算結果は目安であり、正確性を保証するものではありません。大事な判断の前に、公式の情報もあわせてご確認ください。</p>
+<p class="credit"><span style="display:inline-block">著作権は andy に帰属します。</span><span style="display:inline-block">無断転載を禁止します</span><span style="display:inline-block">（リンクは自由です）。</span><span style="display:inline-block">iframe等による埋め込み表示は、</span><span style="display:inline-block">埋め込み先できちんと</span><span style="display:inline-block">動作するか確認したうえで</span><span style="display:inline-block">自由です（動作は保証しません）。</span><span style="display:inline-block">プログラムの複製・転用も</span><span style="display:inline-block">禁止します。</span><span style="display:inline-block">｜© 2026 andy（わんこ堂）</span></p>
+<p class="credit">制作：andy（わんこ堂）× 熊八 🐾（Muse Spark）</p></div>
+<p class="pp-footer" style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;column-gap:4px;row-gap:2px;"><a class="pp-link" style="white-space:nowrap" href="/privacy.html">プライバシーポリシー</a><a class="pp-link" style="white-space:nowrap" href="/about.html">運営者情報</a><a class="pp-link" style="white-space:nowrap" href="https://forms.gle/qwDBSCjG1rgiiRdT6" target="_blank" rel="noopener">お問い合わせ・ご意見</a></p></footer>
+<script src="../kumagames.js" defer></script>
+<script src="../policy-snippet.js" defer></script>
+<!-- yd-all-tools --><script src="https://yorozu-dougubako.com/all-tools.js?v=581a9590bd" defer></script>
+</body></html>
