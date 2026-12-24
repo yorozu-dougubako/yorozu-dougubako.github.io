@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#fbf9f8">
+<meta name="theme-color" content="#f7f1e5">
 <meta name="color-scheme" content="light only">
 <title>アプリ一覧｜よろず道具箱</title>
-<link rel="icon" type="image/png" href="../telop-kobo/icon-192.png">
-<link rel="apple-touch-icon" href="../telop-kobo/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icon-telop-512.png">
+<link rel="apple-touch-icon" href="icon-telop-512.png">
 <meta name="description" content="よろず道具箱のMac向けアプリ一覧。自動文字起こしテロップ工房ほか、自動○○工房シリーズの説明とサポートへの入口です。">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="よろず道具箱">
@@ -17,32 +17,62 @@
 <link rel="canonical" href="https://yorozu-dougubako.github.io/apps/">
 <meta property="og:image" content="https://yorozu-dougubako.github.io/telop-kobo/ogp.png">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="../telop-kobo/telop-kobo.css">
 <style>
-.apps{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
-@media(max-width:640px){.apps{grid-template-columns:1fr}}
-.appcard{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;text-decoration:none;color:var(--ink);box-shadow:0 1px 3px rgba(20,16,14,.06)}
-a.appcard:hover{border-color:var(--shu)}
-.appcard img{width:72px;height:72px;border-radius:10px;flex:none}
-.seal{width:72px;height:72px;border-radius:10px;flex:none;background:var(--shu);color:#fbf9f8;font-size:38px;font-weight:800;display:flex;align-items:center;justify-content:center}
-.appcard h3{margin:0 0 4px;font-size:17px}
-.appcard p{margin:0;font-size:13.5px;color:#5d5348}
-.appcard .status{display:inline-block;margin-top:8px;font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px;background:var(--shu);color:#fff}
-.appcard .status.soon{background:var(--soft);color:var(--mut);border:1px solid var(--line)}
+:root{--shu:#c43624;--shu-d:#9d2c1f;--kinari:#f7f1e5;--paper:#fffdf7;--ink:#2a2118;--mut:#7a6a58;--line:#e0d2b8;--gold:#b98a3e}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;color:var(--ink);line-height:1.8;
+background:
+ radial-gradient(circle at 20% 10%,rgba(185,138,62,.10),transparent 40%),
+ radial-gradient(circle at 85% 30%,rgba(196,54,36,.06),transparent 45%),
+ repeating-linear-gradient(0deg,rgba(122,106,88,.025) 0 1px,transparent 1px 5px),
+ var(--kinari)}
+a{color:var(--shu-d)}
+.wrap{max-width:920px;margin:0 auto;padding:0 16px}
+.sitebar{background:#1d1712;border-bottom:3px solid var(--shu)}
+.sitebar .sb-in{max-width:920px;margin:0 auto;padding:8px 16px;display:flex;justify-content:space-between;align-items:center}
+.sitebar a{color:#f3e9d7;text-decoration:none;font-size:13px;letter-spacing:.12em}
+.sitebar a:hover{color:#f0b8ac}
+.sitebar .sb-name{font-weight:700}
+header{position:relative;padding:52px 0 40px;text-align:center;overflow:hidden;border-bottom:1px solid var(--line)}
+header::before{content:"";position:absolute;inset:auto -10% -70px -10%;height:140px;opacity:.16;
+background:radial-gradient(circle at 50% 100%,transparent 58px,var(--shu) 59px,var(--shu) 60px,transparent 61px);
+background-size:120px 60px;background-repeat:repeat-x}
+header .kicker{letter-spacing:.5em;font-size:12px;color:var(--gold);font-weight:700;margin:0 0 10px;text-indent:.5em}
+header h1{margin:0;font-size:38px;letter-spacing:.18em;text-indent:.18em;font-weight:700}
+header h1 .shu{color:var(--shu)}
+header .rule{width:120px;height:2px;background:linear-gradient(90deg,transparent,var(--shu),transparent);margin:18px auto}
+header .tagline{margin:0 auto;max-width:560px;font-size:15px;color:#5d4f3d}
+main{padding:34px 0 14px}
+.apps{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:640px){.apps{grid-template-columns:1fr}header h1{font-size:30px}}
+.appcard{position:relative;display:flex;gap:18px;align-items:flex-start;background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:24px 22px;text-decoration:none;color:var(--ink);box-shadow:0 2px 10px rgba(42,33,24,.07);transition:border-color .15s,transform .15s}
+.appcard::before{content:"";position:absolute;top:0;left:22px;right:22px;height:4px;background:repeating-linear-gradient(90deg,var(--shu) 0 14px,transparent 14px 20px);border-radius:0 0 3px 3px;opacity:.85}
+a.appcard:hover{border-color:var(--shu);transform:translateY(-2px)}
+.appcard img{width:84px;height:84px;border-radius:14px;flex:none;filter:drop-shadow(0 3px 5px rgba(42,33,24,.25))}
+.appcard h3{margin:2px 0 6px;font-size:18px;letter-spacing:.06em}
+.appcard p{margin:0;font-size:13.5px;color:#5d4f3d;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;line-height:1.75}
+.status{display:inline-block;margin-top:12px;font-size:12px;font-weight:700;letter-spacing:.14em;border-radius:999px;padding:3px 14px;background:var(--shu);color:#fff;font-family:"Hiragino Kaku Gothic ProN",sans-serif}
+.status.soon{background:transparent;color:var(--mut);border:1px solid var(--line)}
+footer{margin-top:40px;padding:26px 0 34px;border-top:1px solid var(--line);text-align:center}
+footer .credit{font-size:12px;color:var(--mut);margin:4px 0;font-family:"Hiragino Kaku Gothic ProN",sans-serif}
+footer a{color:var(--mut)}
 </style>
 </head>
 <body>
 <div class="sitebar"><div class="sb-in"><a class="sb-name" href="index.html">アプリ一覧</a><a href="https://yorozu-dougubako.github.io/">よろず道具箱</a></div></div>
 <header>
   <div class="wrap">
-    <h1>アプリ一覧</h1>
-    <p class="tagline">よろず道具箱のMac向けアプリ「自動○○工房」シリーズです。アプリを選ぶと、それぞれの説明ページへ行きます。</p>
+    <p class="kicker">よろず道具箱</p>
+    <h1>自動<span class="shu">○○</span>工房</h1>
+    <div class="rule"></div>
+    <p class="tagline">Macの中で仕事を片付ける、小さな工房の道具たち。<br>アプリを選ぶと、それぞれの説明ページへ行きます。</p>
   </div>
 </header>
 <main><div class="wrap">
 <div class="apps">
   <a class="appcard" href="../telop-kobo/">
-    <img src="../telop-kobo/icon-page-512.png" alt="自動文字起こしテロップ工房 アイコン">
+    <img src="icon-telop-512.png" alt="自動文字起こしテロップ工房 アイコン">
     <div>
       <h3>自動文字起こしテロップ工房</h3>
       <p>動画のテロップ作成と会議録音の文字起こし。複数の音声認識エンジンが候補を出し、割れた区間だけあなたが決めます。</p>
@@ -50,7 +80,7 @@ a.appcard:hover{border-color:var(--shu)}
     </div>
   </a>
   <div class="appcard">
-    <div class="seal">笑</div>
+    <img src="icon-laugh-512.png" alt="自動笑い検出工房 アイコン">
     <div>
       <h3>自動笑い検出工房</h3>
       <p>動画の中の笑い声を検出して、編集の目印にする道具です。</p>
@@ -58,7 +88,7 @@ a.appcard:hover{border-color:var(--shu)}
     </div>
   </div>
   <div class="appcard">
-    <div class="seal">型</div>
+    <img src="icon-template-512.png" alt="自動雛形編集工房 アイコン">
     <div>
       <h3>自動雛形編集工房</h3>
       <p>テロップやエモートの雛形を編集する道具です。</p>
@@ -71,7 +101,7 @@ a.appcard:hover{border-color:var(--shu)}
   <div class="wrap">
     <p class="credit"><span style="display:inline-block">著作権は andy に帰属します。</span><span style="display:inline-block">無断転載を禁止します</span><span style="display:inline-block">（リンクは自由です）。</span><span style="display:inline-block">iframe等による埋め込み表示は、</span><span style="display:inline-block">埋め込み先できちんと</span><span style="display:inline-block">動作するか確認したうえで</span><span style="display:inline-block">自由です（動作は保証しません）。</span><span style="display:inline-block">プログラムの複製・転用も</span><span style="display:inline-block">禁止します。</span><span style="display:inline-block">｜© 2026 andy</span></p>
     <p class="credit">制作：andy × 熊八 🐾</p>
-    <p class="pp-footer" style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;column-gap:4px;row-gap:2px;"><a class="pp-link" style="white-space:nowrap" href="https://yorozu-dougubako.github.io/privacy.html">プライバシーポリシー</a><a class="pp-link" style="white-space:nowrap" href="https://yorozu-dougubako.github.io/about.html">運営者情報</a><a class="pp-link" style="white-space:nowrap" href="https://forms.gle/qwDBSCjG1rgiiRdT6" target="_blank" rel="noopener">お問い合わせ・ご意見</a></p>
+    <p class="credit"><a href="https://yorozu-dougubako.github.io/privacy.html">プライバシーポリシー</a>　<a href="https://yorozu-dougubako.github.io/about.html">運営者情報</a>　<a href="https://forms.gle/qwDBSCjG1rgiiRdT6" target="_blank" rel="noopener">お問い合わせ・ご意見</a></p>
   </div>
 </footer>
 </body>
