@@ -23,7 +23,7 @@
 html,body{margin:0;padding:0}
 body{min-height:100svh}
 body{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;color:var(--ink);line-height:1.9;overflow:hidden;background:var(--kinari)}
-.panel::before{content:"";position:absolute;inset:0;z-index:-1;
+.panel:first-child::before{content:"";position:absolute;inset:0;z-index:-1;
 background:
  linear-gradient(to bottom,var(--kinari),transparent 14%,transparent 86%,var(--kinari)),
  linear-gradient(to right,var(--kinari),transparent 10%,transparent 90%,var(--kinari)),
