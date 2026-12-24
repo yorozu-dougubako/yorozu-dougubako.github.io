@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fbf9f8">
+<meta name="color-scheme" content="light only">
+<title>アプリ一覧｜よろず道具箱</title>
+<link rel="icon" type="image/png" href="../telop-kobo/icon-192.png">
+<link rel="apple-touch-icon" href="../telop-kobo/apple-touch-icon.png">
+<meta name="description" content="よろず道具箱のMac向けアプリ一覧。自動文字起こしテロップ工房ほか、自動○○工房シリーズの説明とサポートへの入口です。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="よろず道具箱">
+<meta property="og:title" content="アプリ一覧｜よろず道具箱">
+<meta property="og:description" content="よろず道具箱のMac向けアプリ一覧です。">
+<meta property="og:url" content="https://yorozu-dougubako.github.io/apps/">
+<link rel="canonical" href="https://yorozu-dougubako.github.io/apps/">
+<meta property="og:image" content="https://yorozu-dougubako.github.io/telop-kobo/ogp.png">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../telop-kobo/telop-kobo.css">
+<style>
+.apps{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+@media(max-width:640px){.apps{grid-template-columns:1fr}}
+.appcard{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;text-decoration:none;color:var(--ink);box-shadow:0 1px 3px rgba(20,16,14,.06)}
+a.appcard:hover{border-color:var(--shu)}
+.appcard img{width:72px;height:72px;border-radius:10px;flex:none}
+.seal{width:72px;height:72px;border-radius:10px;flex:none;background:var(--shu);color:#fbf9f8;font-size:38px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.appcard h3{margin:0 0 4px;font-size:17px}
+.appcard p{margin:0;font-size:13.5px;color:#5d5348}
+.appcard .status{display:inline-block;margin-top:8px;font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px;background:var(--shu);color:#fff}
+.appcard .status.soon{background:var(--soft);color:var(--mut);border:1px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="sitebar"><div class="sb-in"><a class="sb-name" href="index.html">アプリ一覧</a><a href="https://yorozu-dougubako.github.io/">よろず道具箱</a></div></div>
+<header>
+  <div class="wrap">
+    <h1>アプリ一覧</h1>
+    <p class="tagline">よろず道具箱のMac向けアプリ「自動○○工房」シリーズです。アプリを選ぶと、それぞれの説明ページへ行きます。</p>
+  </div>
+</header>
+<main><div class="wrap">
+<div class="apps">
+  <a class="appcard" href="../telop-kobo/">
+    <img src="../telop-kobo/icon-page-512.png" alt="自動文字起こしテロップ工房 アイコン">
+    <div>
+      <h3>自動文字起こしテロップ工房</h3>
+      <p>動画のテロップ作成と会議録音の文字起こし。複数の音声認識エンジンが候補を出し、割れた区間だけあなたが決めます。</p>
+      <span class="status">説明・使い方を見る</span>
+    </div>
+  </a>
+  <div class="appcard">
+    <div class="seal">笑</div>
+    <div>
+      <h3>自動笑い検出工房</h3>
+      <p>動画の中の笑い声を検出して、編集の目印にする道具です。</p>
+      <span class="status soon">準備中</span>
+    </div>
+  </div>
+  <div class="appcard">
+    <div class="seal">型</div>
+    <div>
+      <h3>自動雛形編集工房</h3>
+      <p>テロップやエモートの雛形を編集する道具です。</p>
+      <span class="status soon">準備中</span>
+    </div>
+  </div>
+</div>
+</div></main>
+<footer>
+  <div class="wrap">
+    <p class="credit"><span style="display:inline-block">著作権は andy に帰属します。</span><span style="display:inline-block">無断転載を禁止します</span><span style="display:inline-block">（リンクは自由です）。</span><span style="display:inline-block">iframe等による埋め込み表示は、</span><span style="display:inline-block">埋め込み先できちんと</span><span style="display:inline-block">動作するか確認したうえで</span><span style="display:inline-block">自由です（動作は保証しません）。</span><span style="display:inline-block">プログラムの複製・転用も</span><span style="display:inline-block">禁止します。</span><span style="display:inline-block">｜© 2026 andy</span></p>
+    <p class="credit">制作：andy × 熊八 🐾</p>
+    <p class="pp-footer" style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;column-gap:4px;row-gap:2px;"><a class="pp-link" style="white-space:nowrap" href="https://yorozu-dougubako.github.io/privacy.html">プライバシーポリシー</a><a class="pp-link" style="white-space:nowrap" href="https://yorozu-dougubako.github.io/about.html">運営者情報</a><a class="pp-link" style="white-space:nowrap" href="https://forms.gle/qwDBSCjG1rgiiRdT6" target="_blank" rel="noopener">お問い合わせ・ご意見</a></p>
+  </div>
+</footer>
+</body>
+</html>
