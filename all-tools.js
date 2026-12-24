@@ -5,13 +5,13 @@
 "use strict";
 /* 独自アクセスカウンター（表示なし・匿名集計のみ。詳細はプライバシーポリシー） */
 try{
- if(location.hostname==="yorozu-dougubako.github.io"&&!navigator.doNotTrack){
+ if(location.hostname==="yorozu-dougubako.com"&&!navigator.doNotTrack){
   var ydHit=JSON.stringify({p:location.pathname});
   if(navigator.sendBeacon){navigator.sendBeacon("https://yorozu-counter.wankodo01.workers.dev/hit",new Blob([ydHit],{type:"text/plain"}));}
   else{fetch("https://yorozu-counter.wankodo01.workers.dev/hit",{method:"POST",headers:{"Content-Type":"text/plain"},body:ydHit,keepalive:true}).catch(function(){});}
  }
 }catch(e){}
-var TOOLS=null,COUNT=569,DATA_URL="https://yorozu-dougubako.github.io/all-tools-data.js?v=d6921e5071",loading=false,loadFailed=false;
+var TOOLS=null,COUNT=569,DATA_URL="https://yorozu-dougubako.com/all-tools-data.js?v=d6921e5071",loading=false,loadFailed=false;
 var css=".yd-at-btn{font:inherit;font-size:13px;font-weight:700;color:#12283f;background:#f2a81d;border:0;border-radius:999px;padding:5px 14px;cursor:pointer;white-space:nowrap}"
 +".yd-at-btn:hover{background:#ffc14d}"
 +".yd-at-bar{background:#12283f;padding:7px 12px;display:flex;justify-content:flex-end}"
@@ -69,7 +69,7 @@ function init(){
    for(var j=0;j<toks.length;j++){if(hay.indexOf(toks[j])<0){ok=false;break;}}
    if(!ok)continue;
    if(t[0]!==lastCorner){html+='<div class="yd-at-corner">'+t[0]+'</div>';lastCorner=t[0];}
-   html+='<a class="yd-at-item" href="https://yorozu-dougubako.github.io/'+t[2]+'">'+t[1].replace(/</g,"&lt;")+'</a>';shown++;
+   html+='<a class="yd-at-item" href="https://yorozu-dougubako.com/'+t[2]+'">'+t[1].replace(/</g,"&lt;")+'</a>';shown++;
   }
   list.innerHTML=shown?html:'<div class="yd-at-none">見つかりませんでした。別の言葉で探してみてください。</div>';
   count.textContent=shown+" / "+TOOLS.length+" 件";
