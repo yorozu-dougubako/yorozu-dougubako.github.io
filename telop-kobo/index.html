@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#fbf9f8">
+<meta name="theme-color" content="#f7f1e5">
 <meta name="color-scheme" content="light only">
 <title>自動文字起こしテロップ工房｜使い方・サポート｜よろず道具箱</title>
 <link rel="icon" type="image/png" href="icon-192.png">
@@ -17,7 +17,96 @@
 <link rel="canonical" href="https://yorozu-dougubako.github.io/telop-kobo/">
 <meta property="og:image" content="https://yorozu-dougubako.github.io/telop-kobo/ogp.png">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="telop-kobo.css?v=20261218-workflow-figs">
+<style>
+:root{--shu:#c43624;--shu-d:#9d2c1f;--kinari:#f7f1e5;--paper:#fffdf7;--ink:#2a2118;--mut:#7a6a58;--line:#e0d2b8;--gold:#b98a3e;--dark:#1d1712;color-scheme:light only}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;background:var(--kinari);color:var(--ink);font-size:15.5px;line-height:1.95}
+a{color:var(--shu-d)}a:hover{color:var(--shu)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--shu);outline-offset:2px;border-radius:4px}
+img{max-width:100%}ul{padding-left:1.4em}::selection{background:#f3c6bb}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+.sitebar{background:var(--dark);border-bottom:3px solid var(--shu);position:relative;z-index:5}
+.sitebar .sb-in{max-width:none;margin:0 auto;padding:8px 20px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.sitebar a{color:#f3e9d7;text-decoration:none;font-size:13px;letter-spacing:.12em}
+.sitebar a:hover{color:#f0b8ac}.sitebar .sb-name{font-weight:700}
+/* 最初の画面だけ和紙を一枚敷く（繰り返し・固定・全体引き伸ばしはしない） */
+header{position:relative;text-align:center;padding:72px 0 64px}
+header::before{content:"";position:absolute;inset:0;z-index:-1;
+background:
+ linear-gradient(to bottom,var(--kinari),transparent 14%,transparent 86%,var(--kinari)),
+ linear-gradient(to right,var(--kinari),transparent 10%,transparent 90%,var(--kinari)),
+ radial-gradient(circle at 20% 10%,rgba(185,138,62,.10),transparent 40%),
+ radial-gradient(circle at 85% 30%,rgba(196,54,36,.06),transparent 45%),
+ url("washi.webp") center/cover no-repeat,
+ var(--kinari)}
+header .hero{display:block}
+header img.appicon{width:118px;height:118px;border-radius:20px;filter:drop-shadow(0 6px 12px rgba(42,33,24,.28));margin-bottom:26px}
+.kicker{letter-spacing:.5em;text-indent:.5em;font-size:12px;color:var(--gold);font-weight:700;margin:0 0 14px}
+header h1{margin:0;font-size:38px;letter-spacing:.16em;text-indent:.16em;line-height:1.6;font-weight:700}
+header h1 .shu{color:var(--shu)}
+.rule{width:120px;height:2px;background:linear-gradient(90deg,transparent,var(--shu),transparent);margin:26px auto}
+header .tagline{margin:0 auto;max-width:620px;font-size:15.5px;color:#5d4f3d;letter-spacing:.06em}
+header .note{margin:16px auto 0;max-width:620px}
+header .price{margin:26px 0 0;display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.badge{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;border-radius:999px;padding:8px 22px;line-height:1.7;font-family:"Hiragino Kaku Gothic ProN",sans-serif}
+.badge-shu{background:var(--shu);color:#fff}
+.badge-kinari{background:transparent;color:var(--shu-d);border:1px solid var(--line)}
+nav.pagenav{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+nav.pagenav .wrap{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;padding-top:12px;padding-bottom:12px}
+nav.pagenav a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:700;letter-spacing:.1em;padding:7px 20px;border-radius:999px;border:1px solid transparent}
+nav.pagenav a:hover{border-color:var(--line)}
+nav.pagenav a[aria-current="page"]{border-color:var(--shu);color:var(--shu-d)}
+main{padding:36px 0 16px}
+main h2{font-size:26px;letter-spacing:.14em;margin:64px 0 18px;text-align:center;font-weight:700;line-height:1.6}
+main h2 .en{display:block;letter-spacing:.35em;text-indent:.35em;font-size:11px;color:var(--mut);text-transform:uppercase;font-weight:400;margin-bottom:8px}
+main h2 .no{display:block;font-size:13px;color:var(--mut);letter-spacing:.2em;font-weight:400;margin-bottom:12px}
+main h2::after{content:"";display:block;width:120px;height:2px;background:linear-gradient(90deg,transparent,var(--shu),transparent);margin:20px auto 0}
+main h3{font-size:17px;letter-spacing:.08em;margin:36px 0 10px}
+.lead{font-size:16px;max-width:680px;margin:0 auto;text-align:center;color:#5d4f3d;letter-spacing:.04em}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:22px 26px;margin:16px 0}
+.card h3{margin-top:0}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}
+.step{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--shu);border-radius:6px;padding:20px 22px}
+.step .no{display:block;font-size:12px;color:var(--gold);letter-spacing:.3em;font-weight:700}
+.step h3{margin:6px 0 8px;font-size:17px;letter-spacing:.12em}
+.step p{margin:0;font-size:13.5px;line-height:1.9}
+.telop-sample{background:#222;border-radius:6px;padding:34px 16px;text-align:center;margin:28px 0}
+.telop-sample .t{font-size:25px;font-weight:800;color:#fff;letter-spacing:.06em;font-family:"Hiragino Kaku Gothic ProN",sans-serif;
+text-shadow:2px 0 0 var(--shu),-2px 0 0 var(--shu),0 2px 0 var(--shu),0 -2px 0 var(--shu),2px 2px 0 var(--shu),-2px -2px 0 var(--shu),2px -2px 0 var(--shu),-2px 2px 0 var(--shu)}
+.telop-sample .cap{color:#f0b8ac;margin-top:12px;font-size:12.5px}
+table{border-collapse:collapse;width:100%;margin:16px 0;background:var(--paper)}
+th,td{border:1px solid var(--line);padding:11px 14px;font-size:13.5px;text-align:left;vertical-align:top;line-height:1.85}
+th{background:#f3ead6;letter-spacing:.08em}
+details.fold{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:18px 24px;margin:14px 0}
+details.fold summary{font-weight:700;cursor:pointer;letter-spacing:.06em}
+details.fold p{margin:10px 0 2px;font-size:14px}
+details.workflow summary{font-size:16px;color:var(--shu-d)}
+details.workflow .wf-lead{color:var(--mut)}
+details.workflow ol{margin:12px 0;padding-left:1.6em;font-size:14px}
+details.workflow li{margin:10px 0}
+details.workflow .wf-tip{background:#f7efe0;border-left:4px solid var(--shu);border-radius:4px;padding:10px 14px}
+.note{font-size:12.5px;color:var(--mut)}
+.btn{display:inline-block;background:var(--shu);color:#fff;text-decoration:none;font-weight:700;letter-spacing:.14em;border-radius:999px;padding:11px 34px;font-family:"Hiragino Kaku Gothic ProN",sans-serif;font-size:13.5px}
+.btn:hover{background:var(--shu-d);color:#fff}
+footer{margin:64px 0 0;border-top:1px solid var(--line);text-align:center}
+footer .wrap{padding-top:34px;padding-bottom:40px}
+footer .note{color:var(--mut)}
+footer .credit{font-size:12px;color:var(--mut);margin:8px 0;font-family:"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.9}
+.pp-footer a{color:var(--mut)}
+figure.mockfig{margin:22px 0}
+figure.mockfig figcaption{font-size:12.5px;color:var(--mut);margin-top:8px;text-align:center;line-height:1.85}
+a.mockzoom{display:block;cursor:zoom-in}
+img.mockimg{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px;box-shadow:0 10px 30px rgba(42,33,24,.16);background:#17191f}
+@media(max-width:640px){
+ .steps{grid-template-columns:1fr}
+ header{padding:52px 0 48px}
+ header h1{font-size:27px}
+ header img.appicon{width:96px;height:96px}
+ main h2{font-size:22px;margin-top:52px}
+ .wrap{padding:0 16px}
+}
+</style>
 </head>
 <body>
 <div class="sitebar"><div class="sb-in"><a class="sb-name" href="index.html">自動文字起こしテロップ工房</a><a href="https://yorozu-dougubako.github.io/">よろず道具箱</a></div></div>
@@ -25,7 +114,9 @@
   <div class="wrap hero">
     <img class="appicon" src="icon-page-512.png" alt="自動文字起こしテロップ工房 アイコン">
     <div>
-      <h1>自動文字起こしテロップ工房</h1>
+      <p class="kicker">よろず道具箱</p>
+      <h1>自動文字起こし<span class="shu">テロップ工房</span></h1>
+      <div class="rule"></div>
       <p class="tagline">すべての処理がMacの中で完結するから速く、どこでも編集を続けられて、素材が外へ出ることもありません。</p>
       <p class="note">※エンジンによっては初回利用時に認識モデルのダウンロードでHugging Faceへ接続します。ダウンロード後はMacの中で処理し、素材や文字起こし結果を外部サーバーへ送る作りではありません。</p>
       <p class="price"><span class="badge badge-kinari">まずは素材1分まで、無料で全部の機能を試せます</span><span class="badge badge-shu">議事録用 ¥2,600／フル機能 ¥4,300・買い切り（月額料金はありません）</span></p>
@@ -43,7 +134,7 @@
 
 <div class="telop-sample"><div class="t">テロップは、こう出ます</div><div class="cap">既定スタイル：太め白文字＋赤アウトライン（フォント・色・位置は変更できます）</div></div>
 
-<h2>使い方の流れ</h2>
+<h2><span class="en">How to use</span><span class="no">( 01 )</span>使い方の流れ</h2>
 <div class="steps">
   <div class="step"><span class="no">工程1</span><h3>読み込み</h3><p>動画・音声ファイルを読み込みます。用途はメニューバーの「表示」＞「用途」で「動画のテロップを作る」と「録音を文字起こしする」を切り替え、それぞれの用途の画面が表示されます。議事録用だけを購入済みの場合は「用途」欄は表示されず、会議側の画面に固定されます。未購入の無料試用とフル機能購入済みの場合は切り替えられます。話者ごとに分かれた素材はトラックとして並べられます。テロップ側ではプロジェクト解像度とフレームレートもここで決めます。会議側では解像度・フレームレート設定は表示されません。フレームレートは23.98p／24p／25p／29.97p／30p／50p／59.94p／60p／90p／100p／120pと「素材に合わせる」から選べ、既定は29.97pです。解像度は既定が素材に合わせる形で、1080p HD（1920×1080、1440×1080、1280×1080）、720p HD（1280×720、960×720）、NTSC SD（720×480 DV、720×480 DV Anamorphic、720×486、720×486 Anamorphic）、2K（2048×1024、2048×1080、2048×1152、2048×1536、2048×1556）、4K（3840×2160、4096×2048、4096×2160、4096×2304、4096×3112）、5K（5120×2160、5120×2560、5120×2700、5760×2880）、8K（7680×3840、7680×4320、8192×4320）、縦（720×1280、1080×1920、2160×3840）、スクエア（720×720、1080×1080）、カスタムから選べます）。</p></div>
   <div class="step"><span class="no">工程2</span><h3>認識</h3><p>エンジンを選んで処理します。時刻の刻みは全エンジン共通の仕組みで揃えるため、候補同士を同じ区間で比べられます。</p></div>
@@ -56,7 +147,7 @@
 <h3>画面イメージ</h3>
 <p>左パネルの工程、中央の各工程画面、工程3・5の右パネル「スタイル」まで、実際の画面構成に寄せて描いています。下の図は説明用に描いた画面イメージで、実際の画面とは細部が異なります。文字起こし結果の本文は、実素材ではなく無記名の例文に置き換えています。画像はタップ／クリックで拡大表示できます。</p>
 <figure class="mockfig"><a class="mockzoom" href="screen-step2-recognition.webp"><picture><source srcset="screen-step2-recognition.webp" type="image/webp"><img class="mockimg" src="screen-step2-recognition.png" alt="工程2・認識の画面イメージ。左に工程とトラック、中央に分割方法、話者分離、処理順に並んだエンジン一覧と認識中ポップアップがあります" loading="lazy"></picture></a><figcaption>工程2・認識の画面イメージ。左パネル、分割方法、話者分離、処理順のエンジン一覧、認識中ポップアップ（画面イメージ図。実際の画面とは細部が異なります）。画像をタップ／クリックで拡大表示できます</figcaption></figure><figure class="mockfig"><a class="mockzoom" href="screen-step3-compare.webp"><picture><source srcset="screen-step3-compare.webp" type="image/webp"><img class="mockimg" src="screen-step3-compare.png" alt="工程3・比較モードの画面イメージ。プレビュー、全体シーク、採用列とエンジン候補列、右のスタイルパネルがあります" loading="lazy"></picture></a><figcaption>工程3・比較モードの画面イメージ。採用列の判定バッジと候補列、選択枠は朱、未確定は黄色の薄重ねと破線（画面イメージ図。実際の画面とは細部が異なります）。画像をタップ／クリックで拡大表示できます</figcaption></figure><figure class="mockfig"><a class="mockzoom" href="screen-step5-retiming.webp"><picture><source srcset="screen-step5-retiming.webp" type="image/webp"><img class="mockimg" src="screen-step5-retiming.png" alt="工程5・リタイミングの画面イメージ。プレビュー、全体シーク、操作ボタン、タイミング微調整、区間一覧、右のスタイルパネルがあります" loading="lazy"></picture></a><figcaption>工程5・リタイミングの画面イメージ。プレビュー比例表示、タイミング微調整の区間帯、選択行は生成り地に朱枠（画面イメージ図。実際の画面とは細部が異なります）。画像をタップ／クリックで拡大表示できます</figcaption></figure><figure class="mockfig"><a class="mockzoom" href="screen-step6-export.webp"><picture><source srcset="screen-step6-export.webp" type="image/webp"><img class="mockimg" src="screen-step6-export.png" alt="工程6・書き出しの画面イメージ。書き出し形式の選択、形式ごとの説明カード、書き出す範囲、書き出すボタンがあります" loading="lazy"></picture></a><figcaption>工程6・書き出しの画面イメージ。形式選択と説明カード、書き出す範囲（画面イメージ図。実際の画面とは細部が異なります）。画像をタップ／クリックで拡大表示できます</figcaption></figure>
-<h2>代表的なワークフロー</h2>
+<h2><span class="en">Workflow</span><span class="no">( 02 )</span>代表的なワークフロー</h2>
 <p>よくある編集の進め方を3種類にまとめました。題名を押すと手順が開きます。</p>
 
 <details class="fold workflow">
@@ -104,7 +195,7 @@
 <p class="wf-tip">目安：削除は「二度と要らないもの」、字幕スキップは「判断を後回しにするもの」。この線引きで迷いが減ります。</p>
 </details>
 
-<h2>エンジンの布陣</h2>
+<h2><span class="en">Engines</span><span class="no">( 03 )</span>エンジンの布陣</h2>
 <table>
 <tr><th>役割</th><th>エンジン</th><th>備考</th></tr>
 <tr><td>常時</td><td>Appleの音声認識、Cohere</td><td>まずこの2つで認識します</td></tr>
@@ -114,14 +205,14 @@
 </table>
 <p>エンジンごとに得意な素材が違うため、候補を並べて比べる形にしています。モデルは初回にHugging Faceからダウンロードする場合があり、以降はMacの中で処理します。素材や文字起こし結果を外部サーバーへ送る作りではありません。</p>
 
-<h2>字幕スキップと削除の使い分け</h2>
+<h2><span class="en">Skip or delete</span><span class="no">( 04 )</span>字幕スキップと削除の使い分け</h2>
 <div class="card">
 <p><strong>字幕スキップ</strong>は、区間を残したまま字幕を出さない指定です。後から「やっぱりここ入れたい」と言われたら、スキップを外すだけで戻せます。</p>
 <p><strong>削除</strong>は、音を話し声と誤認識した区間など、そもそも要らない枠を消す操作です。削除は⌘Zで戻せます。</p>
 <p>一旦全部作ってスキップで調整し、確認後に直す、という進め方ができます。</p>
 </div>
 
-<h2>無料範囲と購入</h2>
+<h2><span class="en">Price</span><span class="no">( 05 )</span>無料範囲と購入</h2>
 <p>まずは素材1分まで、無料で全部の機能を試せます。無料範囲は素材冒頭0:00〜1:00で、開始時刻が1分未満の区間が書き出し対象になり、1分をまたぐ区間は1分で切って書き出します。開始時刻が1分以降の区間は、購入するまで書き出しに含まれません。</p>
 <p>購入は買い切りの二段階課金で、月額料金はありません。議事録用¥2,600（機能制限あり）は会議録TXT／Word用RTFを素材の全範囲書き出せます。テロップ編集補助¥4,300（フル機能）は議事録用も含め、全形式を全範囲書き出せます。議事録用を購入済みの方は、差額¥1,700の追加購入でフル機能へ移れます。価格はApp Storeの表示をご覧ください。</p>
 
