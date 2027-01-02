@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script>try{var _t=localStorage.getItem("ido_theme_v1");if(_t==="andy"||_t==="kuma")document.documentElement.dataset.theme=_t;}catch(e){}</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>タイピング速度テスト（日本語・文字/分・正確率）｜情報ツール集</title>
+<link rel="icon" type="image/svg+xml" href="favicon-informatics.svg">
+<meta name="description" content="日本語タイピングの速度と正確率を測る無料テスト。30秒・60秒・120秒の時間選択とランク判定付き。入力は送信されません。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="情報ツール集">
+<meta property="og:title" content="タイピング速度テスト（日本語・文字/分・正確率）｜情報ツール集">
+<meta property="og:description" content="日本語タイピングの速度と正確率を測る無料テスト。30秒・60秒・120秒の時間選択とランク判定付き。入力は送信されません。">
+<meta property="og:url" content="https://yorozu-dougubako.com/informatics/typing-test.html">
+<meta property="og:image" content="https://yorozu-dougubako.com/informatics/ogp-informatics.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="canonical" href="https://yorozu-dougubako.com/informatics/typing-test.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://yorozu-dougubako.com/informatics/ogp-informatics.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QQ4435VBMK"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-QQ4435VBMK');
+</script>
+<style>
+:root{
+  --navy:#12283f; --navy2:#0b1a2c; --amber:#f2a007; --amber-d:#c77f02;
+  --bg:#f4f2ec; --card:#ffffff; --ink:#1d2733; --mut:#68707c;
+  --line:#ddd6c8; --red:#b03a2e; --green:#1e7d46; --soft:#fdf6e0;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.7}
+a{color:var(--navy)}
+header{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff;padding:22px 16px 18px;border-bottom:4px solid var(--amber)}
+header .wrap{max-width:980px;margin:0 auto}
+header h1{margin:0;font-size:24px;letter-spacing:.04em}
+header h1 .accent{color:var(--amber)}
+header p{margin:6px 0 0;font-size:13px;color:#cfd9e4}
+.wrap{max-width:980px;margin:0 auto;padding:0 12px}
+.note{font-size:12.5px;color:var(--mut)}
+.sitebar{background:var(--navy2);border-bottom:2px solid var(--amber)}
+.sitebar .sb-in{max-width:980px;margin:0 auto;padding:7px 12px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.sitebar a{color:#fff;text-decoration:none;font-size:13px}
+.sitebar a:hover{color:var(--amber)}
+.sitebar .sb-name{font-weight:700;letter-spacing:.03em;color:#fff;font-size:13px}
+.sitenav{background:var(--card);border-bottom:1px solid var(--line)}
+.sitenav .sn-in{max-width:980px;margin:0 auto;padding:8px 12px;display:flex;flex-wrap:wrap;gap:6px 16px}
+.sitenav a{font-size:13px;text-decoration:none;color:var(--navy)}
+.sitenav a:hover{text-decoration:underline;color:var(--amber-d)}
+.sitenav a.cur{font-weight:700;color:var(--amber-d)}
+.crumb{font-size:12.5px;color:var(--mut);margin:14px 0 2px}
+.crumb a{color:var(--navy);text-decoration:none}
+.crumb a:hover{text-decoration:underline}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;margin:14px 0;box-shadow:0 1px 3px rgba(18,40,63,.06)}
+.card h2{margin:0 0 10px;font-size:19px;color:var(--navy);border-left:5px solid var(--amber);padding-left:10px}
+.card h3{margin:16px 0 6px;font-size:16px;color:var(--navy)}
+.card p{margin:8px 0}
+.badge{display:inline-block;font-size:11.5px;font-weight:700;border-radius:999px;padding:1px 9px;line-height:1.7}
+.badge-lv{background:var(--navy);color:#fff}
+.badge-genre{background:var(--amber);color:#231a00}
+.badge-calc{background:var(--green);color:#fff}
+.tool-card{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;box-shadow:0 1px 3px rgba(18,40,63,.06);color:var(--ink);margin:12px 0}
+.tool-card:hover{border-color:var(--amber);box-shadow:0 2px 10px rgba(18,40,63,.13)}
+.tool-card h3{margin:0;font-size:17px;color:var(--navy)}
+.tool-card h3 a{color:var(--navy);text-decoration:none}
+.tool-card h3 a:hover{text-decoration:underline}
+.tool-card p{margin:8px 0 0;font-size:13.5px}
+.tool-card .tc-links{margin-top:10px;font-size:13.5px;display:flex;gap:18px;flex-wrap:wrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:2px 0 4px}
+.chip{border:2px solid var(--navy);background:var(--card);color:var(--navy);border-radius:999px;padding:6px 16px;font:inherit;font-size:13.5px;font-weight:700;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--navy);color:#fff}
+#searchResults h3{margin:14px 0 4px;font-size:16px;color:var(--navy)}
+.result-group-head{margin:18px 0 2px;font-size:16px;color:var(--navy);border-left:5px solid var(--amber);padding-left:10px}
+.result-group-head .rg-note{font-size:12.5px;font-weight:400;color:var(--mut);margin-left:8px}
+.jump-link{display:block;background:var(--soft);border:1px solid var(--amber);border-radius:10px;padding:12px 16px;margin:10px 0;color:var(--ink);text-decoration:none;font-weight:700}
+.jump-link:hover{border-color:var(--amber-d);text-decoration:underline}
+section.card{scroll-margin-top:12px}
+.summary-box{background:var(--soft);border:1px solid var(--amber);border-radius:10px;padding:14px 16px;font-size:15px;margin:12px 0}
+.summary-box .sb-lab{font-weight:700;color:var(--amber-d);font-size:12.5px;display:block;margin-bottom:4px}
+.formula{font-size:21px;text-align:center;padding:16px 10px;background:#fbfcfd;border:1px solid var(--line);border-radius:10px;margin:12px 0;letter-spacing:.03em}
+ol.steps{margin:8px 0;padding-left:22px}
+ol.steps li{margin-bottom:7px}
+.example{background:#fbfcfd;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:12px 0}
+.example .ex-q{font-weight:700}
+.tri-fig{text-align:center;margin:10px 0;color:var(--navy)}
+.linkcard{display:block;background:var(--navy);color:#fff;border-radius:10px;padding:16px;text-decoration:none;margin:14px 0}
+.linkcard:hover{background:var(--navy2)}
+.linkcard .lc-t{font-weight:700;font-size:16px}
+.linkcard .lc-d{font-size:13px;color:#cfd9e4;margin-top:4px}
+.field{margin:0 0 14px}
+.field label{display:block;font-weight:700;margin-bottom:5px}
+.field .fl-note{font-weight:400;font-size:12.5px;color:var(--mut)}
+.field input{width:100%;padding:12px 14px;font-size:17px;border:2px solid var(--navy);border-radius:10px;background:#fff;color:var(--ink)}
+.field input:focus{outline:3px solid var(--amber);outline-offset:0;border-color:var(--amber-d)}
+.btn{display:block;width:100%;min-height:50px;border:0;border-radius:10px;background:linear-gradient(180deg,#ffc44d,var(--amber));color:#231a00;font-size:16px;font-weight:800;cursor:pointer}
+.btn:hover{filter:brightness(1.05)}
+.err{display:none;background:#fdecea;border:1px solid var(--red);color:var(--red);border-radius:10px;padding:12px 14px;margin:14px 0;font-size:14px}
+.result{display:none;background:var(--card);border:2px solid var(--amber);border-radius:10px;padding:16px;margin:14px 0}
+.result .ans{font-size:23px;font-weight:800;color:var(--navy);margin:0 0 8px}
+footer{margin:26px 0 0;background:var(--navy2);color:#cfd9e4}
+footer .wrap{max-width:980px;margin:0 auto;padding:18px 12px}
+footer .note{color:#9fb0c1}
+footer .credit{margin:8px 0 0;font-size:13px;color:#fff}
+
+
+/* 数学コーナー固有のHUD調整 */
+html[data-theme="andy"] .sitenav{background:#0a1e30}
+html[data-theme="andy"] :is(.formula,.example){background:#0a1e30;color:#d8f1f6;border-color:rgba(110,205,230,.32)}
+html[data-theme="andy"] .badge-lv{color:#fff}
+html[data-theme="andy"] .badge-calc{color:#fff}
+html[data-theme="andy"] .tri-fig{color:#d8f1f6}
+html[data-theme="andy"] .linkcard{background:#0d2a42}
+html[data-theme="andy"] .err{background:rgba(255,82,82,.13);color:#ff9d94}
+html[data-theme="andy"] .chip[aria-pressed="true"]{background:linear-gradient(180deg,#8ff2ff,#46d9ec);color:#03222e;border-color:#46d9ec}
+html[data-theme="andy"] .jump-link{background:rgba(70,217,236,.10);color:#d8f1f6}
+html[data-theme="andy"] .result-group-head{color:#d8f1f6}
+
+
+/* プライバシーポリシー（共通・移動サイトと同一文面/同一流儀） */
+.pp-footer{text-align:center;margin:1rem 0 0;}
+.pp-link{background:none;border:0;padding:10px 14px;min-height:44px;color:inherit;opacity:.75;font-size:13px;text-decoration:underline;cursor:pointer;}
+.pp-overlay{position:fixed;inset:0;z-index:10001;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(8,18,30,.55);}
+.pp-overlay.open{display:flex;}
+.pp-dialog{width:100%;max-width:640px;max-height:min(86dvh,760px);display:flex;flex-direction:column;overflow:hidden;background:#fff;border:1px solid #d7dee6;border-radius:14px;box-shadow:0 12px 40px rgba(0,0,0,.25);color:#1c2b3a;text-align:left;}
+.pp-scroll{overflow-y:auto;padding:22px 22px 8px;-webkit-overflow-scrolling:touch;}
+.pp-actions{border-top:1px solid #d7dee6;padding:12px 22px 14px;}
+.pp-btn-row{display:flex;gap:10px;}
+.pp-close-btn{flex:1;min-height:48px;border:0;border-radius:9px;cursor:pointer;background:#16324f;color:#fff;font-size:15px;font-weight:700;}
+.privacy-policy h2{font-size:16px;margin:0 0 6px;}
+.privacy-policy p{font-size:13px;color:#42566b;line-height:1.8;}
+
+.article-lead{font-size:16px}
+.card ul{margin:8px 0;padding-left:22px}
+.card li{margin-bottom:7px}
+
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;word-break:break-all}
+.field textarea,.field select{width:100%;padding:12px 14px;font-size:16px;border:2px solid var(--navy);border-radius:10px;background:#fff;color:var(--ink);font-family:inherit}
+.field textarea:focus,.field select:focus{outline:3px solid var(--amber);border-color:var(--amber-d)}
+.field input[type="color"]{height:52px;padding:4px}
+.field input[type="range"]{padding:0;border:0}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+@media(max-width:640px){.row2,.row3{grid-template-columns:1fr}}
+table.tbl{width:100%;border-collapse:collapse;margin:10px 0;font-size:14px}
+table.tbl th,table.tbl td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+table.tbl th{background:var(--soft);color:var(--navy);white-space:nowrap}
+.meter{height:16px;border-radius:999px;background:rgba(127,127,127,.25);overflow:hidden;margin:8px 0}
+.meter>i{display:block;height:100%;width:0;background:var(--red);transition:width .25s}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:10px 0}
+.kv dt{font-weight:700;color:var(--navy)}
+.kv dd{margin:0}
+.copy-btn{border:2px solid var(--navy);background:var(--card);color:var(--navy);border-radius:999px;padding:4px 14px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.copy-btn:hover{border-color:var(--amber-d)}
+.swatch{height:110px;border-radius:10px;border:1px solid var(--line);margin:10px 0}
+#qrCanvas{display:block;margin:12px auto;max-width:100%;height:auto;background:#fff;border:1px solid var(--line)}
+.checks label{display:inline-flex;gap:6px;align-items:center;margin:0 14px 8px 0;font-weight:400}
+.checks input{width:auto}
+html[data-theme="andy"] .field textarea,html[data-theme="andy"] .field select,html[data-theme="andy"] .field input{background:#0a1e30;color:#d8f1f6}
+html[data-theme="andy"] table.tbl th{background:#0d2a42;color:#d8f1f6}
+html[data-theme="andy"] .kv dt{color:#d8f1f6}
+
+/* informatics-theme-fix */
+/* DEF/HUD 共通（既存ページの hud-theme-style と同一） */
+/* ===== DEF/HUD テーマ切替（共通） ===== */
+.ido-theme-switch{position:relative;z-index:1;display:flex;gap:4px;padding:4px;border:1px solid rgba(255,255,255,.18);border-radius:999px;background:rgba(255,255,255,.07);flex:none}
+.ido-theme-switch button{border:0;border-radius:999px;padding:6px 13px;background:transparent;box-shadow:none;color:#cfe2f3;font:inherit;font-size:12.5px;font-weight:800;line-height:1.25;cursor:pointer}
+.ido-theme-switch button[aria-pressed="true"]{background:linear-gradient(180deg,#ffc44d,var(--amber));color:#14273c}
+html[data-theme="andy"] .ido-theme-switch button[aria-pressed="true"]{background:linear-gradient(180deg,#8ff2ff,#46d9ec);color:#03222e;box-shadow:0 0 16px rgba(70,217,236,.55)}
+:root[data-theme="andy"]{color-scheme:dark;--navy:#1d4568;--navy2:#02070d;--amber:#46d9ec;--amber-d:#8ff2ff;--bg:#04090f;--card:#081623;--ink:#d8f1f6;--mut:#a9c9d9;--line:rgba(110,205,230,.32);--red:#ff6b61;--green:#3ddc97;--soft:rgba(70,217,236,.10);--good:#3ddc97;--bad:#ff6b61;--sat:#7cc7ff;--sun:#ff6b61}
+html[data-theme="andy"]{background:#04090f}
+html[data-theme="andy"] body{background:radial-gradient(900px 480px at 85% -120px,rgba(70,217,236,.13),rgba(70,217,236,0) 60%),repeating-linear-gradient(0deg,rgba(140,230,255,.022) 0 1px,transparent 1px 4px),linear-gradient(rgba(110,205,230,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(110,205,230,.045) 1px,transparent 1px),linear-gradient(180deg,#030a12,#04090f);background-size:auto,auto,52px 52px,52px 52px,auto}
+html[data-theme="andy"] a{color:#ffcf4d}
+html[data-theme="andy"] .sitebar a{color:#fff}
+html[data-theme="andy"] :is(.card h2,.card h3,.tool-card h3,.tool-card h3 a,.result .ans){color:#d8f1f6}
+html[data-theme="andy"] :is(.suggest,.chip,.plan,.rank li,.dir-cell,.hexbox.sub,.result .action,.checks label,.badges span,.rank-num,.prod .cond,.prod .nodatabox,.chips button,.tabs button,.cal-nav button,.btn-ghost,.btn.ghost,.presets button,.lp-line .lp,button.dbtn,.plan.dim){background:#0a1e30;color:#d8f1f6;border-color:rgba(110,205,230,.32)}
+html[data-theme="andy"] input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),html[data-theme="andy"] select,html[data-theme="andy"] textarea{background-color:#0a1a29;color:#d8f1f6;border-color:rgba(110,205,230,.42)}
+html[data-theme="andy"] :is(.badge,.best-b,.birthday-banner,.rank-num.top,.chip.active,button.draw,.mini.kyo,.mini.kichi){color:#03222e}
+html[data-theme="andy"] :is(.badge.badge-ins,.badge.badge-uranai,.badge.badge-mob,.badge.na,.badge.agency){color:#fff}
+/* 情報コーナー固有の調整 */
+:root{--mut:#5b6470;--amber-d:#966000}
+.ido-theme-switch .yd-theme-btn{border:0;border-radius:999px;padding:6px 13px;background:transparent;color:#cfe2f3}
+::placeholder{color:var(--mut);opacity:1}
+html[data-theme="andy"] .badge-lv{color:#fff}
+html[data-theme="andy"] .badge-calc{color:#03222e}
+html[data-theme="andy"] .copy-btn{background:#0a1e30;color:#d8f1f6;border-color:rgba(110,205,230,.42)}
+html[data-theme="andy"] .copy-btn:hover{border-color:#46d9ec}
+html[data-theme="andy"] .chip{border-color:rgba(110,205,230,.42)}
+html[data-theme="andy"] .checks label{background:transparent;color:#d8f1f6}
+html[data-theme="andy"] :is(.field input,.field textarea,.field select){border-color:rgba(110,205,230,.42)}
+html[data-theme="andy"] .meter{background:rgba(110,205,230,.18)}
+
+.drop{border:2px dashed var(--navy);border-radius:10px;padding:22px 14px;text-align:center;background:var(--soft);cursor:pointer}
+.drop.over{border-color:var(--amber-d);background:rgba(242,160,7,.18)}
+.drop input{display:none}
+.btn2{display:inline-block;min-height:46px;border:2px solid var(--navy);border-radius:10px;background:var(--card);color:var(--navy);font:inherit;font-weight:800;padding:9px 18px;cursor:pointer}
+.btn2:hover{border-color:var(--amber-d)}
+.btn2:disabled,.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn-danger{border-color:var(--red);color:var(--red)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+.btnrow .btn{width:auto;flex:1 1 200px;padding:0 18px}
+.filelist{list-style:none;margin:10px 0;padding:0}
+.filelist li{display:flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0;background:var(--card);flex-wrap:wrap}
+.filelist .fn{flex:1 1 180px;word-break:break-all;font-weight:700}
+.filelist img{width:56px;height:56px;object-fit:cover;border-radius:6px;border:1px solid var(--line)}
+.mini{border:1px solid var(--navy);background:var(--card);color:var(--navy);border-radius:8px;padding:4px 10px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.dl{display:inline-block;background:var(--green);color:#fff;border-radius:8px;padding:6px 14px;text-decoration:none;font-weight:800}
+.status{font-size:14px;margin:10px 0;white-space:pre-wrap}
+.bigstat{font-size:30px;font-weight:800;color:var(--navy)}
+canvas.view{width:100%;height:auto;background:#101820;border-radius:10px;border:1px solid var(--line)}
+video.view{width:100%;height:auto;background:#101820;border-radius:10px;border:1px solid var(--line)}
+.levelwrap{height:22px;border-radius:999px;background:rgba(127,127,127,.25);overflow:hidden}
+.levelwrap>i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--green),var(--amber),var(--red))}
+.kb{overflow-x:auto;padding:6px 0}
+.kb-row{display:flex;gap:5px;margin:5px 0;min-width:640px}
+.key{flex:1;text-align:center;border:1px solid var(--line);border-bottom-width:3px;border-radius:7px;padding:8px 2px;font-size:12.5px;background:var(--card);color:var(--ink);user-select:none}
+.key.wide{flex:1.8}.key.xwide{flex:2.6}.key.space{flex:6}
+.key.on{background:var(--amber);color:#231a00;border-color:var(--amber-d);font-weight:800}
+.key.seen{box-shadow:inset 0 0 0 2px var(--amber)}
+#reactBox{height:300px;border-radius:12px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:24px;font-weight:800;color:#fff;background:var(--navy);cursor:pointer;user-select:none;padding:16px;touch-action:manipulation}
+#reactBox.wait{background:#b03a2e}#reactBox.go{background:#1e7d46}#reactBox.early{background:#7d3c98}
+.type-target{font-size:21px;line-height:2;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:16px;letter-spacing:.04em}
+.type-target .ok{color:var(--green);font-weight:700}
+.type-target .ng{color:var(--red);text-decoration:underline}
+.type-target .cur{background:rgba(242,160,7,.45);border-radius:3px}
+.seg{display:inline-flex;flex-direction:column;gap:2px;margin:4px;padding:6px;border:1px solid var(--line);border-radius:8px;vertical-align:top;background:var(--card)}
+.seg .base{font-size:19px;text-align:center;font-weight:700}
+.seg input{width:110px;padding:6px;font-size:14px;border:1px solid var(--navy);border-radius:6px;background:var(--card);color:var(--ink)}
+.ruby-preview{font-size:22px;line-height:2.2;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:16px}
+.outbox{width:100%;min-height:90px;padding:12px;font-size:14px;border:2px solid var(--navy);border-radius:10px;background:var(--card);color:var(--ink);font-family:ui-monospace,Menlo,Consolas,monospace}
+html[data-theme="andy"] .bigstat{color:#d8f1f6}
+html[data-theme="andy"] .drop{background:rgba(70,217,236,.08)}
+html[data-theme="andy"] .seg input{background:#0a1e30}
+</style>
+<!-- yd-jsonld:start -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "タイピング速度テスト（日本語・文字/分・正確率）", "url": "https://yorozu-dougubako.com/informatics/typing-test.html", "inLanguage": "ja", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web browser", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "description": "日本語タイピングの速度と正確率を測る無料テスト。30秒・60秒・120秒の時間選択とランク判定付き。入力は送信されません。"}</script>
+<!-- yd-jsonld:end -->
+<!-- yd-preconnect --><link rel="preconnect" href="https://www.googletagmanager.com">
+<!-- yd-theme --><link rel="stylesheet" href="https://yorozu-dougubako.com/yorozu-theme.css?v=1126379260"><script src="https://yorozu-dougubako.com/yorozu-theme.js?v=1126379260"></script>
+<!-- yd-seo:start -->
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<link rel="alternate" hreflang="ja" href="https://yorozu-dougubako.com/informatics/typing-test.html">
+<link rel="alternate" hreflang="x-default" href="https://yorozu-dougubako.com/informatics/typing-test.html">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:title" content="タイピング速度テスト（日本語・文字/分・正確率）｜情報ツール集">
+<meta name="twitter:description" content="日本語タイピングの速度と正確率を測る無料テスト。30秒・60秒・120秒の時間選択とランク判定付き。入力は送信されません。">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "タイピング速度テスト（日本語・文字/分・正確率）｜情報ツール集", "url": "https://yorozu-dougubako.com/informatics/typing-test.html", "inLanguage": "ja", "isPartOf": {"@type": "WebSite", "name": "よろず道具箱", "url": "https://yorozu-dougubako.com/"}, "publisher": {"@type": "Organization", "name": "よろず道具箱", "url": "https://yorozu-dougubako.com/", "logo": "https://yorozu-dougubako.com/ogp.png"}, "primaryImageOfPage": "https://yorozu-dougubako.com/informatics/ogp-informatics.png", "description": "日本語タイピングの速度と正確率を測る無料テスト。30秒・60秒・120秒の時間選択とランク判定付き。入力は送信されません。"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "よろず道具箱", "item": "https://yorozu-dougubako.com/"}, {"@type": "ListItem", "position": 2, "name": "情報ツール集", "item": "https://yorozu-dougubako.com/informatics/"}, {"@type": "ListItem", "position": 3, "name": "タイピング速度テスト（日本語・文字/分・正確率）", "item": "https://yorozu-dougubako.com/informatics/typing-test.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "漢字変換はどう数えますか？", "acceptedAnswer": {"@type": "Answer", "text": "変換を確定した文字を数えます。変換途中の文字は数えません。表示どおりの漢字・かなで確定してください。"}}, {"@type": "Question", "name": "英字タイピングのWPMと比べられますか？", "acceptedAnswer": {"@type": "Answer", "text": "日本語入力は変換の手間があるため直接は比べられません。このページでは正しく入力できた文字数/分で表示します。"}}]}]}</script>
+<!-- yd-seo:end -->
+</head>
+<body>
+<div class="sitebar"><div class="sb-in"><span class="sb-name">情報ツール集</span><span style="display:flex;align-items:center;gap:12px;"><a href="https://yorozu-dougubako.com/">よろず道具箱</a><div class="ido-theme-switch" role="group" aria-label="表示モード切替"><button type="button" data-ido-theme="kuma" aria-pressed="true">DEF</button><button type="button" data-ido-theme="andy" aria-pressed="false">HUD</button></div></span></div></div>
+<nav class="sitenav"><div class="sn-in">
+<a href="https://yorozu-dougubako.com/">よろず道具箱</a>
+<a href="https://yorozu-dougubako.com/mobility-simulator/">移動シミュレーター</a>
+<a href="https://yorozu-dougubako.com/money-tools/">お金計算ツール集</a>
+<a href="https://yorozu-dougubako.com/insurance/">保険ツール集</a>
+<a href="https://yorozu-dougubako.com/uranai/">占いツール集</a>
+<a href="https://yorozu-dougubako.com/history/">歴史人物名鑑</a>
+<a href="https://yorozu-dougubako.com/math/">数学ツール集</a>
+<a href="https://yorozu-dougubako.com/physics/">物理ツール集</a>
+<a href="https://yorozu-dougubako.com/chemistry/">化学ツール集</a>
+<a href="./" class="cur">情報ツール集</a>
+<a href="https://yorozu-dougubako.com/timecode.html">タイムコード変換</a>
+</div></nav>
+<header><div class="wrap"><h1>タイピング速度<span class="accent">テスト</span></h1><p>日本語の文章を入力して、1分あたりの文字数と正確率を測ります。30秒・60秒・120秒から選べます。</p></div></header>
+<div class="wrap">
+<p class="crumb"><a href="./">情報ツール集トップ</a> ＞ デバイス確認 ＞ タイピング速度テスト（日本語・文字/分・正確率）</p>
+<p><span class="badge badge-genre">デバイス確認</span> <span class="badge badge-calc">ブラウザ内処理・アップロードなし</span></p>
+
+<section class="card">
+<h2>タイピング速度を測る</h2>
+<p>表示された日本語の文章を、そのまま入力してください。制限時間内の入力から、1分あたりの文字数と正確率を出します。入力内容は送信されません。</p>
+<div class="row2">
+<div class="field"><label for="duration">制限時間</label>
+<select id="duration"><option value="30">30秒</option><option value="60" selected>60秒</option><option value="120">120秒</option></select></div>
+<div class="field"><label>残り時間</label><p class="bigstat" id="remain" style="margin:0">60.0秒</p></div>
+</div>
+<div class="btnrow">
+<button class="btn" id="start">スタート</button>
+<button class="btn2" id="finish" disabled>途中で終了して結果を見る</button>
+</div>
+<p class="type-target" id="target">スタートを押すと文章が表示されます。</p>
+<div class="field"><label for="input">ここに入力 <span class="fl-note">（漢字変換も含め、表示どおりに入力してください）</span></label>
+<textarea id="input" rows="3" disabled placeholder="スタート後にここへ入力します"></textarea></div>
+<table class="tbl">
+<tr><th>速度</th><td id="speed">−</td></tr>
+<tr><th>正確率</th><td id="acc">−</td></tr>
+<tr><th>正しく入力した文字</th><td id="correct">−</td></tr>
+<tr><th>ミスした文字</th><td id="miss">−</td></tr>
+<tr><th>ランク</th><td id="rank">−</td></tr>
+</table>
+<p class="status" id="status" role="status"></p>
+</section>
+<section class="card">
+<h2>測り方と目安</h2>
+<h3>何を数えているか</h3>
+<p>速度は「正しく入力できた文字数 ÷ 経過時間」で、1分あたりに換算した値です。正確率は、確定した入力文字のうち正しかった割合です。文章を最後まで入力すると次の文章に切り替わります。漢字変換の確定（Enter）も含めて入力してください。変換途中の文字は数えません。</p>
+<h3>目安（日本語入力・このページの定義）</h3>
+<table class="tbl">
+<tr><th>120文字/分以上</th><td>Sランク（非常に速い）</td></tr>
+<tr><th>90〜119文字/分</th><td>Aランク（速い）</td></tr>
+<tr><th>65〜89文字/分</th><td>Bランク（実務で困らない）</td></tr>
+<tr><th>45〜64文字/分</th><td>Cランク（平均的）</td></tr>
+<tr><th>30〜44文字/分</th><td>Dランク（練習中）</td></tr>
+<tr><th>30文字/分未満</th><td>Eランク（まずはホームポジションから）</td></tr>
+</table>
+<p>日本語入力は変換の手間があるため、英字タイピングのWPM（単語/分）とは直接比べられません。正確率が95%を下回る場合は、速度を落として正確さを優先したほうが、結果的に速くなります。ミスの修正に時間がかかるためです。</p>
+</section>
+<script>
+(function(){
+"use strict";
+var SENTENCES=[
+ "朝の光が窓から差し込み、部屋の中が少しずつ明るくなっていった。",
+ "駅前の広場では、週末になると小さな市場が開かれてにぎわう。",
+ "新しい道具を使いこなすには、まず基本の動きを体に覚えさせることが大切だ。",
+ "山道を登りきると、眼下に広がる海と港町が見えてきた。",
+ "彼女は古い手紙を読み返しながら、遠い日の出来事を思い出していた。",
+ "天気予報によれば、明日は全国的に晴れて洗濯日和になるそうだ。",
+ "料理の味付けは、塩加減ひとつで大きく変わるものだ。",
+ "図書館の静かな閲覧室で、彼は分厚い本をゆっくりと読み進めた。",
+ "電車が橋を渡るたびに、川面の光が車内に反射して揺れた。",
+ "小さな工房では、職人たちが一つひとつ丁寧に品物を作っている。",
+ "春になると公園の桜が咲き、人々は花の下で弁当を広げる。",
+ "彼は毎朝六時に起きて、近くの川沿いを三十分ほど走ることにしている。",
+ "会議の資料は前日までに配布され、参加者は事前に目を通しておく。",
+ "雨上がりの庭では、濡れた葉が日に光ってきらきらと輝いていた。",
+ "旅先で出会った人々の親切が、この旅行を忘れられないものにした。",
+ "コンピュータの性能は年々上がり、できることの幅が広がっている。"
+];
+var targetEl=document.getElementById("target"),input=document.getElementById("input"),
+startBtn=document.getElementById("start"),finishBtn=document.getElementById("finish"),
+remainEl=document.getElementById("remain"),status=document.getElementById("status"),
+durationSel=document.getElementById("duration");
+var running=false,current="",startTime=0,duration=60,timer=null;
+var totalCorrect=0,totalTyped=0,lastValue="",usedIdx=[];
+function pickSentence(){
+  if(usedIdx.length>=SENTENCES.length)usedIdx=[];
+  var i;
+  do{i=Math.floor(Math.random()*SENTENCES.length);}while(usedIdx.indexOf(i)>=0);
+  usedIdx.push(i);
+  return SENTENCES[i];
+}
+function renderTarget(){
+  var v=input.value,html="";
+  for(var i=0;i<current.length;i++){
+    var ch=current[i].replace(/&/g,"&amp;").replace(/</g,"&lt;");
+    if(i<v.length)html+='<span class="'+(v[i]===current[i]?"ok":"ng")+'">'+ch+"</span>";
+    else if(i===v.length)html+='<span class="cur">'+ch+"</span>";
+    else html+=ch;
+  }
+  targetEl.innerHTML=html;
+}
+function rankOf(cpm){
+  if(cpm>=120)return "Sランク（非常に速い）";
+  if(cpm>=90)return "Aランク（速い）";
+  if(cpm>=65)return "Bランク（実務で困らない）";
+  if(cpm>=45)return "Cランク（平均的）";
+  if(cpm>=30)return "Dランク（練習中）";
+  return "Eランク（まずはホームポジションから）";
+}
+function showResult(elapsedSec,final){
+  var cpm=elapsedSec>0?totalCorrect/elapsedSec*60:0;
+  var acc=totalTyped>0?totalCorrect/totalTyped*100:100;
+  document.getElementById("speed").textContent=cpm.toFixed(1)+" 文字/分";
+  document.getElementById("acc").textContent=acc.toFixed(1)+" %";
+  document.getElementById("correct").textContent=totalCorrect+" 文字";
+  document.getElementById("miss").textContent=(totalTyped-totalCorrect)+" 文字";
+  document.getElementById("rank").textContent=final?rankOf(cpm):"（計測中）";
+  return cpm;
+}
+function endTest(reason){
+  if(!running)return;
+  running=false;clearInterval(timer);
+  var elapsed=Math.min(duration,(performance.now()-startTime)/1000);
+  input.disabled=true;startBtn.disabled=false;finishBtn.disabled=true;durationSel.disabled=false;
+  var cpm=showResult(elapsed,true);
+  status.textContent=reason+" 速度 "+cpm.toFixed(1)+" 文字/分、正確率 "+
+    (totalTyped>0?(totalCorrect/totalTyped*100).toFixed(1):"100.0")+"%。もう一度測る場合はスタートを押してください。";
+}
+startBtn.addEventListener("click",function(){
+  duration=Number(durationSel.value);
+  totalCorrect=0;totalTyped=0;usedIdx=[];
+  current=pickSentence();input.value="";lastValue="";
+  renderTarget();
+  running=true;startTime=performance.now();
+  input.disabled=false;startBtn.disabled=true;finishBtn.disabled=false;durationSel.disabled=true;
+  input.focus();
+  status.textContent="入力中…文章を最後まで打つと次の文章に切り替わります。";
+  timer=setInterval(function(){
+    var elapsed=(performance.now()-startTime)/1000;
+    var remain=Math.max(0,duration-elapsed);
+    remainEl.textContent=remain.toFixed(1)+"秒";
+    showResult(elapsed,false);
+    if(remain<=0)endTest("時間切れです。");
+  },100);
+});
+finishBtn.addEventListener("click",function(){endTest("終了しました。");});
+durationSel.addEventListener("change",function(){remainEl.textContent=Number(durationSel.value).toFixed(1)+"秒";});
+input.addEventListener("paste",function(e){e.preventDefault();status.textContent="貼り付けはできません。キーボードで入力してください。";});
+input.addEventListener("input",function(e){
+  if(!running)return;
+  if(e.isComposing){renderTarget();return;}
+  var v=input.value;
+  // 新しく確定した文字だけを数える（削除は数えない）
+  if(v.length>lastValue.length){
+    for(var i=lastValue.length;i<v.length;i++){
+      totalTyped++;
+      if(v[i]===current[i])totalCorrect++;
+    }
+  }
+  lastValue=v;
+  renderTarget();
+  if(v.length>=current.length){
+    current=pickSentence();input.value="";lastValue="";
+    renderTarget();
+  }
+});
+})();
+</script>
+
+<section class="card"><h2>よくある質問</h2>
+<h3>漢字変換はどう数えますか？</h3><p>変換を確定した文字を数えます。変換途中の文字は数えません。表示どおりの漢字・かなで確定してください。</p>
+<h3>英字タイピングのWPMと比べられますか？</h3><p>日本語入力は変換の手間があるため直接は比べられません。このページでは正しく入力できた文字数/分で表示します。</p>
+</section>
+</div>
+<!-- yd-related:start -->
+<nav aria-label="関連ツール" style="max-width:960px;margin:28px auto;padding:16px 20px;border:1px solid rgba(128,128,128,.45);border-radius:12px;line-height:1.6;">
+  <h2 style="font-size:1.05rem;margin:0 0 8px;">関連ツール</h2>
+  <ul style="margin:0;padding-left:1.2em;">
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.com/informatics/reaction-test.html" style="color:inherit;">反応速度テスト</a> <span style="opacity:.65;font-size:.88em;">（情報）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.com/informatics/keyboard-test.html" style="color:inherit;">キーボードテスト</a> <span style="opacity:.65;font-size:.88em;">（情報）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.com/informatics/text-counter.html" style="color:inherit;">文字数・バイト数カウンタ</a> <span style="opacity:.65;font-size:.88em;">（情報）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.com/informatics/ruby.html" style="color:inherit;">ルビ振り（ふりがな）</a> <span style="opacity:.65;font-size:.88em;">（情報）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.com/informatics/kyujitai.html" style="color:inherit;">旧字体・新字体変換</a> <span style="opacity:.65;font-size:.88em;">（情報）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.com/informatics/mic-test.html" style="color:inherit;">マイクテスト</a> <span style="opacity:.65;font-size:.88em;">（情報）</span></li>
+  </ul>
+</nav>
+<!-- yd-related:end -->
+<footer>
+  <div class="wrap">
+    <p class="note">このサイトのツールは非公式の個人ツールです。計算結果は目安であり、正確性を保証するものではありません。大事な判断の前に、公式の情報もあわせてご確認ください。</p>
+    <p class="credit"><span style="display:inline-block">著作権は andy に帰属します。</span><span style="display:inline-block">無断転載を禁止します</span><span style="display:inline-block">（リンクは自由です）。</span><span style="display:inline-block">iframe等による埋め込み表示は、</span><span style="display:inline-block">埋め込み先できちんと</span><span style="display:inline-block">動作するか確認したうえで</span><span style="display:inline-block">自由です（動作は保証しません）。</span><span style="display:inline-block">プログラムの複製・転用も</span><span style="display:inline-block">禁止します。</span><span style="display:inline-block">｜© 2026-2027 andy</span></p>
+    <p class="credit">制作：andy × 熊八 🐾</p>
+  </div>
+  <p class="pp-footer" style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;column-gap:4px;row-gap:2px;"><a class="pp-link" style="white-space:nowrap" href="/privacy.html">プライバシーポリシー</a><a class="pp-link" style="white-space:nowrap" href="/about.html">運営者情報</a><a class="pp-link" style="white-space:nowrap" href="https://forms.gle/qwDBSCjG1rgiiRdT6" target="_blank" rel="noopener">お問い合わせ・ご意見</a></p>
+</footer>
+<script>
+(function(){
+  var btns=document.querySelectorAll("[data-ido-theme]");
+  function sync(){var cur=document.documentElement.dataset.theme||"kuma";btns.forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.idoTheme===cur));});}
+  btns.forEach(function(b){b.addEventListener("click",function(){document.documentElement.dataset.theme=b.dataset.idoTheme;try{localStorage.setItem("ido_theme_v1",b.dataset.idoTheme);}catch(e){}sync();});});
+  sync();
+})();
+</script>
+<!-- yd-all-tools --><script src="https://yorozu-dougubako.com/all-tools.js?v=581a9590bd" defer></script>
+</body>
+</html>

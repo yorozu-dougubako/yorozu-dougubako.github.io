@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script>try{var _t=localStorage.getItem("ido_theme_v1");if(_t==="andy"||_t==="kuma")document.documentElement.dataset.theme=_t;}catch(e){}</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ルビ振り（ふりがな・HTML rubyタグ／青空文庫形式）｜情報ツール集</title>
+<link rel="icon" type="image/svg+xml" href="favicon-informatics.svg">
+<meta name="description" content="文章の漢字にルビ（ふりがな）を振る無料ツール。内蔵辞書の読み候補＋手動編集で、HTML rubyタグと青空文庫形式（｜漢字《よみ》）で出力。外部API不使用。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="情報ツール集">
+<meta property="og:title" content="ルビ振り（ふりがな・HTML rubyタグ／青空文庫形式）｜情報ツール集">
+<meta property="og:description" content="文章の漢字にルビ（ふりがな）を振る無料ツール。内蔵辞書の読み候補＋手動編集で、HTML rubyタグと青空文庫形式（｜漢字《よみ》）で出力。外部API不使用。">
+<meta property="og:url" content="https://yorozu-dougubako.com/informatics/ruby.html">
+<meta property="og:image" content="https://yorozu-dougubako.com/informatics/ogp-informatics.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="canonical" href="https://yorozu-dougubako.com/informatics/ruby.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://yorozu-dougubako.com/informatics/ogp-informatics.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QQ4435VBMK"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-QQ4435VBMK');
+</script>
+<style>
+:root{
+  --navy:#12283f; --navy2:#0b1a2c; --amber:#f2a007; --amber-d:#c77f02;
+  --bg:#f4f2ec; --card:#ffffff; --ink:#1d2733; --mut:#68707c;
+  --line:#ddd6c8; --red:#b03a2e; --green:#1e7d46; --soft:#fdf6e0;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.7}
+a{color:var(--navy)}
+header{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff;padding:22px 16px 18px;border-bottom:4px solid var(--amber)}
+header .wrap{max-width:980px;margin:0 auto}
+header h1{margin:0;font-size:24px;letter-spacing:.04em}
+header h1 .accent{color:var(--amber)}
+header p{margin:6px 0 0;font-size:13px;color:#cfd9e4}
+.wrap{max-width:980px;margin:0 auto;padding:0 12px}
+.note{font-size:12.5px;color:var(--mut)}
+.sitebar{background:var(--navy2);border-bottom:2px solid var(--amber)}
+.sitebar .sb-in{max-width:980px;margin:0 auto;padding:7px 12px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.sitebar a{color:#fff;text-decoration:none;font-size:13px}
+.sitebar a:hover{color:var(--amber)}
+.sitebar .sb-name{font-weight:700;letter-spacing:.03em;color:#fff;font-size:13px}
+.sitenav{background:var(--card);border-bottom:1px solid var(--line)}
+.sitenav .sn-in{max-width:980px;margin:0 auto;padding:8px 12px;display:flex;flex-wrap:wrap;gap:6px 16px}
+.sitenav a{font-size:13px;text-decoration:none;color:var(--navy)}
+.sitenav a:hover{text-decoration:underline;color:var(--amber-d)}
+.sitenav a.cur{font-weight:700;color:var(--amber-d)}
+.crumb{font-size:12.5px;color:var(--mut);margin:14px 0 2px}
+.crumb a{color:var(--navy);text-decoration:none}
+.crumb a:hover{text-decoration:underline}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;margin:14px 0;box-shadow:0 1px 3px rgba(18,40,63,.06)}
+.card h2{margin:0 0 10px;font-size:19px;color:var(--navy);border-left:5px solid var(--amber);padding-left:10px}
+.card h3{margin:16px 0 6px;font-size:16px;color:var(--navy)}
+.card p{margin:8px 0}
+.badge{display:inline-block;font-size:11.5px;font-weight:700;border-radius:999px;padding:1px 9px;line-height:1.7}
+.badge-lv{background:var(--navy);color:#fff}
+.badge-genre{background:var(--amber);color:#231a00}
+.badge-calc{background:var(--green);color:#fff}
+.tool-card{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;box-shadow:0 1px 3px rgba(18,40,63,.06);color:var(--ink);margin:12px 0}
+.tool-card:hover{border-color:var(--amber);box-shadow:0 2px 10px rgba(18,40,63,.13)}
+.tool-card h3{margin:0;font-size:17px;color:var(--navy)}
+.tool-card h3 a{color:var(--navy);text-decoration:none}
+.tool-card h3 a:hover{text-decoration:underline}
+.tool-card p{margin:8px 0 0;font-size:13.5px}
+.tool-card .tc-links{margin-top:10px;font-size:13.5px;display:flex;gap:18px;flex-wrap:wrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:2px 0 4px}
+.chip{border:2px solid var(--navy);background:var(--card);color:var(--navy);border-radius:999px;padding:6px 16px;font:inherit;font-size:13.5px;font-weight:700;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--navy);color:#fff}
+#searchResults h3{margin:14px 0 4px;font-size:16px;color:var(--navy)}
+.result-group-head{margin:18px 0 2px;font-size:16px;color:var(--navy);border-left:5px solid var(--amber);padding-left:10px}
+.result-group-head .rg-note{font-size:12.5px;font-weight:400;color:var(--mut);margin-left:8px}
+.jump-link{display:block;background:var(--soft);border:1px solid var(--amber);border-radius:10px;padding:12px 16px;margin:10px 0;color:var(--ink);text-decoration:none;font-weight:700}
+.jump-link:hover{border-color:var(--amber-d);text-decoration:underline}
+section.card{scroll-margin-top:12px}
+.summary-box{background:var(--soft);border:1px solid var(--amber);border-radius:10px;padding:14px 16px;font-size:15px;margin:12px 0}
+.summary-box .sb-lab{font-weight:700;color:var(--amber-d);font-size:12.5px;display:block;margin-bottom:4px}
+.formula{font-size:21px;text-align:center;padding:16px 10px;background:#fbfcfd;border:1px solid var(--line);border-radius:10px;margin:12px 0;letter-spacing:.03em}
+ol.steps{margin:8px 0;padding-left:22px}
+ol.steps li{margin-bottom:7px}
+.example{background:#fbfcfd;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:12px 0}
+.example .ex-q{font-weight:700}
+.tri-fig{text-align:center;margin:10px 0;color:var(--navy)}
+.linkcard{display:block;background:var(--navy);color:#fff;border-radius:10px;padding:16px;text-decoration:none;margin:14px 0}
+.linkcard:hover{background:var(--navy2)}
+.linkcard .lc-t{font-weight:700;font-size:16px}
+.linkcard .lc-d{font-size:13px;color:#cfd9e4;margin-top:4px}
+.field{margin:0 0 14px}
+.field label{display:block;font-weight:700;margin-bottom:5px}
+.field .fl-note{font-weight:400;font-size:12.5px;color:var(--mut)}
+.field input{width:100%;padding:12px 14px;font-size:17px;border:2px solid var(--navy);border-radius:10px;background:#fff;color:var(--ink)}
+.field input:focus{outline:3px solid var(--amber);outline-offset:0;border-color:var(--amber-d)}
+.btn{display:block;width:100%;min-height:50px;border:0;border-radius:10px;background:linear-gradient(180deg,#ffc44d,var(--amber));color:#231a00;font-size:16px;font-weight:800;cursor:pointer}
+.btn:hover{filter:brightness(1.05)}
+.err{display:none;background:#fdecea;border:1px solid var(--red);color:var(--red);border-radius:10px;padding:12px 14px;margin:14px 0;font-size:14px}
+.result{display:none;background:var(--card);border:2px solid var(--amber);border-radius:10px;padding:16px;margin:14px 0}
+.result .ans{font-size:23px;font-weight:800;color:var(--navy);margin:0 0 8px}
+footer{margin:26px 0 0;background:var(--navy2);color:#cfd9e4}
+footer .wrap{max-width:980px;margin:0 auto;padding:18px 12px}
+footer .note{color:#9fb0c1}
+footer .credit{margin:8px 0 0;font-size:13px;color:#fff}
+
+
+/* 数学コーナー固有のHUD調整 */
+html[data-theme="andy"] .sitenav{background:#0a1e30}
+html[data-theme="andy"] :is(.formula,.example){background:#0a1e30;color:#d8f1f6;border-color:rgba(110,205,230,.32)}
+html[data-theme="andy"] .badge-lv{color:#fff}
+html[data-theme="andy"] .badge-calc{color:#fff}
+html[data-theme="andy"] .tri-fig{color:#d8f1f6}
+html[data-theme="andy"] .linkcard{background:#0d2a42}
+html[data-theme="andy"] .err{background:rgba(255,82,82,.13);color:#ff9d94}
+html[data-theme="andy"] .chip[aria-pressed="true"]{background:linear-gradient(180deg,#8ff2ff,#46d9ec);color:#03222e;border-color:#46d9ec}
+html[data-theme="andy"] .jump-link{background:rgba(70,217,236,.10);color:#d8f1f6}
+html[data-theme="andy"] .result-group-head{color:#d8f1f6}
+
+
+/* プライバシーポリシー（共通・移動サイトと同一文面/同一流儀） */
+.pp-footer{text-align:center;margin:1rem 0 0;}
+.pp-link{background:none;border:0;padding:10px 14px;min-height:44px;color:inherit;opacity:.75;font-size:13px;text-decoration:underline;cursor:pointer;}
+.pp-overlay{position:fixed;inset:0;z-index:10001;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(8,18,30,.55);}
+.pp-overlay.open{display:flex;}
+.pp-dialog{width:100%;max-width:640px;max-height:min(86dvh,760px);display:flex;flex-direction:column;overflow:hidden;background:#fff;border:1px solid #d7dee6;border-radius:14px;box-shadow:0 12px 40px rgba(0,0,0,.25);color:#1c2b3a;text-align:left;}
+.pp-scroll{overflow-y:auto;padding:22px 22px 8px;-webkit-overflow-scrolling:touch;}
+.pp-actions{border-top:1px solid #d7dee6;padding:12px 22px 14px;}
+.pp-btn-row{display:flex;gap:10px;}
+.pp-close-btn{flex:1;min-height:48px;border:0;border-radius:9px;cursor:pointer;background:#16324f;color:#fff;font-size:15px;font-weight:700;}
+.privacy-policy h2{font-size:16px;margin:0 0 6px;}
+.privacy-policy p{font-size:13px;color:#42566b;line-height:1.8;}
+
+.article-lead{font-size:16px}
+.card ul{margin:8px 0;padding-left:22px}
+.card li{margin-bottom:7px}
+
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;word-break:break-all}
+.field textarea,.field select{width:100%;padding:12px 14px;font-size:16px;border:2px solid var(--navy);border-radius:10px;background:#fff;color:var(--ink);font-family:inherit}
+.field textarea:focus,.field select:focus{outline:3px solid var(--amber);border-color:var(--amber-d)}
+.field input[type="color"]{height:52px;padding:4px}
+.field input[type="range"]{padding:0;border:0}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+@media(max-width:640px){.row2,.row3{grid-template-columns:1fr}}
+table.tbl{width:100%;border-collapse:collapse;margin:10px 0;font-size:14px}
+table.tbl th,table.tbl td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+table.tbl th{background:var(--soft);color:var(--navy);white-space:nowrap}
+.meter{height:16px;border-radius:999px;background:rgba(127,127,127,.25);overflow:hidden;margin:8px 0}
+.meter>i{display:block;height:100%;width:0;background:var(--red);transition:width .25s}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:10px 0}
+.kv dt{font-weight:700;color:var(--navy)}
+.kv dd{margin:0}
+.copy-btn{border:2px solid var(--navy);background:var(--card);color:var(--navy);border-radius:999px;padding:4px 14px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.copy-btn:hover{border-color:var(--amber-d)}
+.swatch{height:110px;border-radius:10px;border:1px solid var(--line);margin:10px 0}
+#qrCanvas{display:block;margin:12px auto;max-width:100%;height:auto;background:#fff;border:1px solid var(--line)}
+.checks label{display:inline-flex;gap:6px;align-items:center;margin:0 14px 8px 0;font-weight:400}
+.checks input{width:auto}
+html[data-theme="andy"] .field textarea,html[data-theme="andy"] .field select,html[data-theme="andy"] .field input{background:#0a1e30;color:#d8f1f6}
+html[data-theme="andy"] table.tbl th{background:#0d2a42;color:#d8f1f6}
+html[data-theme="andy"] .kv dt{color:#d8f1f6}
+
+/* informatics-theme-fix */
+/* DEF/HUD 共通（既存ページの hud-theme-style と同一） */
+/* ===== DEF/HUD テーマ切替（共通） ===== */
+.ido-theme-switch{position:relative;z-index:1;display:flex;gap:4px;padding:4px;border:1px solid rgba(255,255,255,.18);border-radius:999px;background:rgba(255,255,255,.07);flex:none}
+.ido-theme-switch button{border:0;border-radius:999px;padding:6px 13px;background:transparent;box-shadow:none;color:#cfe2f3;font:inherit;font-size:12.5px;font-weight:800;line-height:1.25;cursor:pointer}
+.ido-theme-switch button[aria-pressed="true"]{background:linear-gradient(180deg,#ffc44d,var(--amber));color:#14273c}
+html[data-theme="andy"] .ido-theme-switch button[aria-pressed="true"]{background:linear-gradient(180deg,#8ff2ff,#46d9ec);color:#03222e;box-shadow:0 0 16px rgba(70,217,236,.55)}
+:root[data-theme="andy"]{color-scheme:dark;--navy:#1d4568;--navy2:#02070d;--amber:#46d9ec;--amber-d:#8ff2ff;--bg:#04090f;--card:#081623;--ink:#d8f1f6;--mut:#a9c9d9;--line:rgba(110,205,230,.32);--red:#ff6b61;--green:#3ddc97;--soft:rgba(70,217,236,.10);--good:#3ddc97;--bad:#ff6b61;--sat:#7cc7ff;--sun:#ff6b61}
+html[data-theme="andy"]{background:#04090f}
+html[data-theme="andy"] body{background:radial-gradient(900px 480px at 85% -120px,rgba(70,217,236,.13),rgba(70,217,236,0) 60%),repeating-linear-gradient(0deg,rgba(140,230,255,.022) 0 1px,transparent 1px 4px),linear-gradient(rgba(110,205,230,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(110,205,230,.045) 1px,transparent 1px),linear-gradient(180deg,#030a12,#04090f);background-size:auto,auto,52px 52px,52px 52px,auto}
+html[data-theme="andy"] a{color:#ffcf4d}
+html[data-theme="andy"] .sitebar a{color:#fff}
+html[data-theme="andy"] :is(.card h2,.card h3,.tool-card h3,.tool-card h3 a,.result .ans){color:#d8f1f6}
+html[data-theme="andy"] :is(.suggest,.chip,.plan,.rank li,.dir-cell,.hexbox.sub,.result .action,.checks label,.badges span,.rank-num,.prod .cond,.prod .nodatabox,.chips button,.tabs button,.cal-nav button,.btn-ghost,.btn.ghost,.presets button,.lp-line .lp,button.dbtn,.plan.dim){background:#0a1e30;color:#d8f1f6;border-color:rgba(110,205,230,.32)}
+html[data-theme="andy"] input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),html[data-theme="andy"] select,html[data-theme="andy"] textarea{background-color:#0a1a29;color:#d8f1f6;border-color:rgba(110,205,230,.42)}
+html[data-theme="andy"] :is(.badge,.best-b,.birthday-banner,.rank-num.top,.chip.active,button.draw,.mini.kyo,.mini.kichi){color:#03222e}
+html[data-theme="andy"] :is(.badge.badge-ins,.badge.badge-uranai,.badge.badge-mob,.badge.na,.badge.agency){color:#fff}
+/* 情報コーナー固有の調整 */
+:root{--mut:#5b6470;--amber-d:#966000}
+.ido-theme-switch .yd-theme-btn{border:0;border-radius:999px;padding:6px 13px;background:transparent;color:#cfe2f3}
+::placeholder{color:var(--mut);opacity:1}
+html[data-theme="andy"] .badge-lv{color:#fff}
+html[data-theme="andy"] .badge-calc{color:#03222e}
+html[data-theme="andy"] .copy-btn{background:#0a1e30;color:#d8f1f6;border-color:rgba(110,205,230,.42)}
+html[data-theme="andy"] .copy-btn:hover{border-color:#46d9ec}
+html[data-theme="andy"] .chip{border-color:rgba(110,205,230,.42)}
+html[data-theme="andy"] .checks label{background:transparent;color:#d8f1f6}
+html[data-theme="andy"] :is(.field input,.field textarea,.field select){border-color:rgba(110,205,230,.42)}
+html[data-theme="andy"] .meter{background:rgba(110,205,230,.18)}
+
+.drop{border:2px dashed var(--navy);border-radius:10px;padding:22px 14px;text-align:center;background:var(--soft);cursor:pointer}
+.drop.over{border-color:var(--amber-d);background:rgba(242,160,7,.18)}
+.drop input{display:none}
+.btn2{display:inline-block;min-height:46px;border:2px solid var(--navy);border-radius:10px;background:var(--card);color:var(--navy);font:inherit;font-weight:800;padding:9px 18px;cursor:pointer}
+.btn2:hover{border-color:var(--amber-d)}
+.btn2:disabled,.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn-danger{border-color:var(--red);color:var(--red)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+.btnrow .btn{width:auto;flex:1 1 200px;padding:0 18px}
+.filelist{list-style:none;margin:10px 0;padding:0}
+.filelist li{display:flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0;background:var(--card);flex-wrap:wrap}
+.filelist .fn{flex:1 1 180px;word-break:break-all;font-weight:700}
+.filelist img{width:56px;height:56px;object-fit:cover;border-radius:6px;border:1px solid var(--line)}
+.mini{border:1px solid var(--navy);background:var(--card);color:var(--navy);border-radius:8px;padding:4px 10px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.dl{display:inline-block;background:var(--green);color:#fff;border-radius:8px;padding:6px 14px;text-decoration:none;font-weight:800}
+.status{font-size:14px;margin:10px 0;white-space:pre-wrap}
+.bigstat{font-size:30px;font-weight:800;color:var(--navy)}
+canvas.view{width:100%;height:auto;background:#101820;border-radius:10px;border:1px solid var(--line)}
+video.view{width:100%;height:auto;background:#101820;border-radius:10px;border:1px solid var(--line)}
+.levelwrap{height:22px;border-radius:999px;background:rgba(127,127,127,.25);overflow:hidden}
+.levelwrap>i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--green),var(--amber),var(--red))}
+.kb{overflow-x:auto;padding:6px 0}
+.kb-row{display:flex;gap:5px;margin:5px 0;min-width:640px}
+.key{flex:1;text-align:center;border:1px solid var(--line);border-bottom-width:3px;border-radius:7px;padding:8px 2px;font-size:12.5px;background:var(--card);color:var(--ink);user-select:none}
+.key.wide{flex:1.8}.key.xwide{flex:2.6}.key.space{flex:6}
+.key.on{background:var(--amber);color:#231a00;border-color:var(--amber-d);font-weight:800}
+.key.seen{box-shadow:inset 0 0 0 2px var(--amber)}
+#reactBox{height:300px;border-radius:12px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:24px;font-weight:800;color:#fff;background:var(--navy);cursor:pointer;user-select:none;padding:16px;touch-action:manipulation}
+#reactBox.wait{background:#b03a2e}#reactBox.go{background:#1e7d46}#reactBox.early{background:#7d3c98}
+.type-target{font-size:21px;line-height:2;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:16px;letter-spacing:.04em}
+.type-target .ok{color:var(--green);font-weight:700}
+.type-target .ng{color:var(--red);text-decoration:underline}
+.type-target .cur{background:rgba(242,160,7,.45);border-radius:3px}
+.seg{display:inline-flex;flex-direction:column;gap:2px;margin:4px;padding:6px;border:1px solid var(--line);border-radius:8px;vertical-align:top;background:var(--card)}
+.seg .base{font-size:19px;text-align:center;font-weight:700}
+.seg input{width:110px;padding:6px;font-size:14px;border:1px solid var(--navy);border-radius:6px;background:var(--card);color:var(--ink)}
+.ruby-preview{font-size:22px;line-height:2.2;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:16px}
+.outbox{width:100%;min-height:90px;padding:12px;font-size:14px;border:2px solid var(--navy);border-radius:10px;background:var(--card);color:var(--ink);font-family:ui-monospace,Menlo,Consolas,monospace}
+html[data-theme="andy"] .bigstat{color:#d8f1f6}
+html[data-theme="andy"] .drop{background:rgba(70,217,236,.08)}
+html[data-theme="andy"] .seg input{background:#0a1e30}
+</style>
+<!-- yd-jsonld:start -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "ルビ振り（ふりがな・HTML rubyタグ／青空文庫形式）", "url": "https://yorozu-dougubako.com/informatics/ruby.html", "inLanguage": "ja", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web browser", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "description": "文章の漢字にルビ（ふりがな）を振る無料ツール。内蔵辞書の読み候補＋手動編集で、HTML rubyタグと青空文庫形式（｜漢字《よみ》）で出力。外部API不使用。"}</script>
+<!-- yd-jsonld:end -->
+<!-- yd-preconnect --><link rel="preconnect" href="https://www.googletagmanager.com">
+<!-- yd-theme --><link rel="stylesheet" href="https://yorozu-dougubako.com/yorozu-theme.css?v=1126379260"><script src="https://yorozu-dougubako.com/yorozu-theme.js?v=1126379260"></script>
+<!-- yd-seo:start -->
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<link rel="alternate" hreflang="ja" href="https://yorozu-dougubako.com/informatics/ruby.html">
+<link rel="alternate" hreflang="x-default" href="https://yorozu-dougubako.com/informatics/ruby.html">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:title" content="ルビ振り（ふりがな・HTML rubyタグ／青空文庫形式）｜情報ツール集">
+<meta name="twitter:description" content="文章の漢字にルビ（ふりがな）を振る無料ツール。内蔵辞書の読み候補＋手動編集で、HTML rubyタグと青空文庫形式（｜漢字《よみ》）で出力。外部API不使用。">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "ルビ振り（ふりがな・HTML rubyタグ／青空文庫形式）｜情報ツール集", "url": "https://yorozu-dougubako.com/informatics/ruby.html", "inLanguage": "ja", "isPartOf": {"@type": "WebSite", "name": "よろず道具箱", "url": "https://yorozu-dougubako.com/"}, "publisher": {"@type": "Organization", "name": "よろず道具箱", "url": "https://yorozu-dougubako.com/", "logo": "https://yorozu-dougubako.com/ogp.png"}, "primaryImageOfPage": "https://yorozu-dougubako.com/informatics/ogp-informatics.png", "description": "文章の漢字にルビ（ふりがな）を振る無料ツール。内蔵辞書の読み候補＋手動編集で、HTML rubyタグと青空文庫形式（｜漢字《よみ》）で出力。外部API不使用。"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "よろず道具箱", "item": "https://yorozu-dougubako.com/"}, {"@type": "ListItem", "position": 2, "name": "情報ツール集", "item": "https://yorozu-dougubako.com/informatics/"}, {"@type": "ListItem", "position": 3, "name": "ルビ振り（ふりがな・HTML rubyタグ／青空文庫形式）", "item": "https://yorozu-dougubako.com/informatics/ruby.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "自動の読みは正確ですか？", "acceptedAnswer": {"@type": "Answer", "text": "小規模な内蔵辞書による候補のため、人名・地名や文脈で変わる読みは誤読することがあります。必ず確認・修正してから使ってください。辞書にない漢字は空欄になるので手で入力してください。"}}, {"@type": "Question", "name": "入力した文章は送信されますか？", "acceptedAnswer": {"@type": "Answer", "text": "されません。外部APIも使わず、すべてブラウザの中で処理します。"}}, {"@type": "Question", "name": "青空文庫形式とは何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "ルビ範囲の前に「｜」、読みを「《》」で囲む表記です（例：｜漢字《かんじ》）。小説投稿や電子書籍原稿でも広く使われています。"}}]}]}</script>
+<!-- yd-seo:end -->
+</head>
+<body>
+<div class="sitebar"><div class="sb-in"><span class="sb-name">情報ツール集</span><span style="display:flex;align-items:center;gap:12px;"><a href="https://yorozu-dougubako.com/">よろず道具箱</a><div class="ido-theme-switch" role="group" aria-label="表示モード切替"><button type="button" data-ido-theme="kuma" aria-pressed="true">DEF</button><button type="button" data-ido-theme="andy" aria-pressed="false">HUD</button></div></span></div></div>
+<nav class="sitenav"><div class="sn-in">
+<a href="https://yorozu-dougubako.com/">よろず道具箱</a>
+<a href="https://yorozu-dougubako.com/mobility-simulator/">移動シミュレーター</a>
+<a href="https://yorozu-dougubako.com/money-tools/">お金計算ツール集</a>
+<a href="https://yorozu-dougubako.com/insurance/">保険ツール集</a>
+<a href="https://yorozu-dougubako.com/uranai/">占いツール集</a>
+<a href="https://yorozu-dougubako.com/history/">歴史人物名鑑</a>
+<a href="https://yorozu-dougubako.com/math/">数学ツール集</a>
+<a href="https://yorozu-dougubako.com/physics/">物理ツール集</a>
+<a href="https://yorozu-dougubako.com/chemistry/">化学ツール集</a>
+<a href="./" class="cur">情報ツール集</a>
+<a href="https://yorozu-dougubako.com/timecode.html">タイムコード変換</a>
+</div></nav>
+<header><div class="wrap"><h1>ルビ<span class="accent">振り</span></h1><p>漢字に読み仮名を付け、HTMLのrubyタグ形式と青空文庫形式でコピーできます。読みは手で直せます。入力は送信されません。</p></div></header>
+<div class="wrap">
+<p class="crumb"><a href="./">情報ツール集トップ</a> ＞ 文字・文章 ＞ ルビ振り（ふりがな・HTML rubyタグ／青空文庫形式）</p>
+<p><span class="badge badge-genre">文字・文章</span> <span class="badge badge-calc">ブラウザ内処理・アップロードなし</span></p>
+
+<section class="card">
+<h2>漢字にルビ（ふりがな）を振る</h2>
+<p>文章を入力すると、内蔵の読み辞書で分かる範囲の漢字に読み仮名の候補を付けます。候補はすべて手で直せます。HTMLのrubyタグ形式と、青空文庫形式（｜漢字《よみ》）の両方でコピーできます。入力は送信されません。外部の読み上げ・形態素解析APIは使っていません。</p>
+<div class="summary-box"><span class="sb-lab">注意</span>自動の読みは小規模な内蔵辞書による候補です。人名・地名・熟字訓・文脈で変わる読み（例：「行く」と「行列」）は誤読することがあります。必ず目で確認してから使ってください。辞書にない漢字は読みが空欄になるので、手で入力してください。</div>
+<div class="field"><label for="src">文章</label>
+<textarea id="src" rows="5" placeholder="例：今日は良い天気なので、友達と公園へ散歩に行きます。"></textarea></div>
+<div class="btnrow">
+<button class="btn" id="analyze">漢字を分割して読みを付ける</button>
+<button class="btn2" id="sample">サンプル文を入れる</button>
+</div>
+<h3>読みの確認・編集</h3>
+<p class="note">漢字のまとまりごとに読みが入っています。空欄や間違いは直接書き換えてください。読みを空にすると、その部分はルビなしになります。</p>
+<div id="segments"><p class="note">まだ分割していません。</p></div>
+<h3>プレビュー</h3>
+<div class="ruby-preview" id="preview">（ここにルビ付きで表示されます）</div>
+<h3>HTML形式（rubyタグ）</h3>
+<textarea class="outbox" id="outHtml" readonly></textarea>
+<div class="btnrow"><button class="btn2 copy" data-target="outHtml">HTMLをコピー</button></div>
+<h3>青空文庫形式</h3>
+<textarea class="outbox" id="outAozora" readonly></textarea>
+<div class="btnrow"><button class="btn2 copy" data-target="outAozora">青空文庫形式をコピー</button></div>
+<p class="status" id="status" role="status"></p>
+</section>
+<section class="card">
+<h2>ルビの形式について</h2>
+<h3>HTMLのrubyタグ</h3>
+<p>Webページでは <span class="mono">&lt;ruby&gt;漢字&lt;rt&gt;かんじ&lt;/rt&gt;&lt;/ruby&gt;</span> のように書くと、漢字の上に小さく読みが表示されます。対応していない古い環境では「漢字かんじ」のように並んで表示されるため、括弧を入れる <span class="mono">&lt;rp&gt;</span> タグを併記する書き方もあります。このツールはシンプルな ruby + rt 形式で出力します。</p>
+<h3>青空文庫形式</h3>
+<p>青空文庫のテキストでは、ルビを振る範囲の前に「｜」を置き、読みを「《》」で囲みます（例：｜漢字《かんじ》）。範囲が明確な場合は「｜」を省略できますが、このツールでは誤解を避けるため常に出力します。小説投稿サイトや電子書籍の原稿形式でも広く使われています。</p>
+<h3>自動読みの限界</h3>
+<p>漢字の読みは文脈で変わります。「今日」は「きょう」ですが「今日日」は「きょうび」、「明日」は「あした」とも「あす」とも読みます。人名や地名は辞書ではまず当たりません。大きな形態素解析辞書を使えば精度は上がりますが、このツールは外部APIを使わず、ページ内に収まる小規模辞書＋手動編集を主としています。最終確認は必ず人の目で行ってください。文字数を確認したい場合は<a href="text-counter.html">文字数・バイト数カウンタ</a>、旧字体に直したい場合は<a href="kyujitai.html">旧字体・新字体変換</a>もどうぞ。</p>
+</section>
+<script>
+var RUBY_DICT={"今日": "きょう", "明日": "あした", "昨日": "きのう", "明後日": "あさって", "一昨日": "おととい", "今朝": "けさ", "今夜": "こんや", "今年": "ことし", "去年": "きょねん", "来年": "らいねん", "毎日": "まいにち", "時間": "じかん", "午前": "ごぜん", "午後": "ごご", "学校": "がっこう", "先生": "せんせい", "学生": "がくせい", "教室": "きょうしつ", "勉強": "べんきょう", "試験": "しけん", "宿題": "しゅくだい", "電車": "でんしゃ", "天気": "てんき", "晴れ": "はれ", "雨": "あめ", "雪": "ゆき", "風": "かぜ", "海": "うみ", "山": "やま", "川": "かわ", "空": "そら", "星": "ほし", "月": "つき", "花": "はな", "森": "もり", "林": "はやし", "島": "しま", "橋": "はし", "道": "みち", "町": "まち", "村": "むら", "国": "くに", "言葉": "ことば", "漢字": "かんじ", "文字": "もじ", "文章": "ぶんしょう", "物語": "ものがたり", "手紙": "てがみ", "写真": "しゃしん", "映画": "えいが", "音楽": "おんがく", "歌": "うた", "声": "こえ", "心": "こころ", "夢": "ゆめ", "力": "ちから", "光": "ひかり", "影": "かげ", "音": "おと", "色": "いろ", "形": "かたち", "名前": "なまえ", "友達": "ともだち", "家族": "かぞく", "父": "ちち", "母": "はは", "兄": "あに", "姉": "あね", "弟": "おとうと", "妹": "いもうと", "子供": "こども", "大人": "おとな", "男": "おとこ", "女": "おんな", "人": "ひと", "仕事": "しごと", "会社": "かいしゃ", "会議": "かいぎ", "電話": "でんわ", "部屋": "へや", "家": "いえ", "店": "みせ", "駅": "えき", "空港": "くうこう", "病院": "びょういん", "銀行": "ぎんこう", "図書館": "としょかん", "公園": "こうえん", "神社": "じんじゃ", "寺": "てら", "城": "しろ", "庭": "にわ", "窓": "まど", "扉": "とびら", "鍵": "かぎ", "本": "ほん", "紙": "かみ", "車": "くるま", "船": "ふね", "飛行機": "ひこうき", "自転車": "じてんしゃ", "食べ物": "たべもの", "飲み物": "のみもの", "朝ご飯": "あさごはん", "昼ご飯": "ひるごはん", "晩ご飯": "ばんごはん", "日本": "にほん", "東京": "とうきょう", "京都": "きょうと", "大阪": "おおさか", "北海道": "ほっかいどう", "沖縄": "おきなわ", "世界": "せかい", "歴史": "れきし", "科学": "かがく", "数学": "すうがく", "社会": "しゃかい", "自然": "しぜん", "動物": "どうぶつ", "植物": "しょくぶつ", "鳥": "とり", "魚": "さかな", "犬": "いぬ", "猫": "ねこ", "馬": "うま", "桜": "さくら", "梅": "うめ", "松": "まつ", "竹": "たけ", "春": "はる", "夏": "なつ", "秋": "あき", "冬": "ふゆ", "朝": "あさ", "昼": "ひる", "夜": "よる", "夕方": "ゆうがた", "大切": "たいせつ", "大事": "だいじ", "有名": "ゆうめい", "元気": "げんき", "便利": "べんり", "安全": "あんぜん", "危険": "きけん", "簡単": "かんたん", "複雑": "ふくざつ", "自由": "じゆう", "平和": "へいわ", "幸福": "こうふく", "希望": "きぼう", "勇気": "ゆうき", "努力": "どりょく", "成功": "せいこう", "失敗": "しっぱい", "約束": "やくそく", "秘密": "ひみつ", "質問": "しつもん", "答え": "こたえ", "問題": "もんだい", "理由": "りゆう", "方法": "ほうほう", "場所": "ばしょ", "方向": "ほうこう", "距離": "きょり", "速度": "そくど", "温度": "おんど", "季節": "きせつ", "景色": "けしき", "旅行": "りょこう", "写真家": "しゃしんか", "作家": "さっか", "画家": "がか", "歌手": "かしゅ", "選手": "せんしゅ", "試合": "しあい", "優勝": "ゆうしょう", "記録": "きろく", "情報": "じょうほう", "技術": "ぎじゅつ", "機械": "きかい", "電気": "でんき", "電池": "でんち", "画面": "がめん", "入力": "にゅうりょく", "出力": "しゅつりょく", "変換": "へんかん", "保存": "ほぞん", "削除": "さくじょ", "検索": "けんさく", "表示": "ひょうじ", "設定": "せってい", "確認": "かくにん", "開始": "かいし", "終了": "しゅうりょう", "選択": "せんたく", "決定": "けってい", "変更": "へんこう", "追加": "ついか", "作成": "さくせい", "編集": "へんしゅう", "公開": "こうかい", "発売": "はつばい", "価格": "かかく", "無料": "むりょう", "有料": "ゆうりょう", "割引": "わりびき", "注文": "ちゅうもん", "配送": "はいそう", "到着": "とうちゃく", "出発": "しゅっぱつ", "帰宅": "きたく", "散歩": "さんぽ", "運動": "うんどう", "健康": "けんこう", "病気": "びょうき", "薬": "くすり", "医者": "いしゃ", "看護師": "かんごし", "警察": "けいさつ", "消防": "しょうぼう", "事故": "じこ", "事件": "じけん", "裁判": "さいばん", "法律": "ほうりつ", "政治": "せいじ", "経済": "けいざい", "文化": "ぶんか", "芸術": "げいじゅつ", "伝統": "でんとう", "祭り": "まつり", "行事": "ぎょうじ", "結婚": "けっこん", "誕生日": "たんじょうび", "記念日": "きねんび", "贈り物": "おくりもの", "お土産": "おみやげ", "思い出": "おもいで", "未来": "みらい", "過去": "かこ", "現在": "げんざい", "一生": "いっしょう", "人生": "じんせい", "運命": "うんめい", "奇跡": "きせき", "魔法": "まほう", "冒険": "ぼうけん", "探検": "たんけん", "宝物": "たからもの", "伝説": "でんせつ", "神話": "しんわ", "英雄": "えいゆう", "王様": "おうさま", "姫": "ひめ", "王子": "おうじ", "騎士": "きし", "戦士": "せんし", "剣": "けん", "盾": "たて", "弓": "ゆみ", "矢": "や", "鎧": "よろい", "兜": "かぶと", "侍": "さむらい", "忍者": "にんじゃ", "龍": "りゅう", "虎": "とら", "狼": "おおかみ", "熊": "くま", "鹿": "しか", "兎": "うさぎ", "亀": "かめ", "蛇": "へび", "蛙": "かえる", "蝶": "ちょう", "蜂": "はち", "蟻": "あり", "蜘蛛": "くも", "雲": "くも", "雷": "かみなり", "虹": "にじ", "霧": "きり", "霜": "しも", "氷": "こおり", "炎": "ほのお", "煙": "けむり", "灰": "はい", "石": "いし", "岩": "いわ", "砂": "すな", "土": "つち", "金": "きん", "銀": "ぎん", "銅": "どう", "鉄": "てつ", "木": "き", "葉": "は", "根": "ね", "枝": "えだ", "実": "み", "種": "たね", "芽": "め", "行く": "いく", "行きます": "いきます", "行った": "いった", "来ます": "きます", "見ます": "みます", "良い": "よい", "咲く": "さく", "咲": "さ", "大学": "だいがく", "小学校": "しょうがっこう", "中学校": "ちゅうがっこう", "高校": "こうこう", "行列": "ぎょうれつ", "生活": "せいかつ", "先生方": "せんせいがた", "来る": "くる", "見る": "みる", "聞く": "きく", "話す": "はなす", "読む": "よむ", "書く": "かく", "買う": "かう", "売る": "うる", "作る": "つくる", "会う": "あう", "知る": "しる", "思う": "おもう", "考える": "かんがえる", "教える": "おしえる", "習う": "ならう", "働く": "はたらく", "遊ぶ": "あそぶ", "走る": "はしる", "歩く": "あるく", "泳ぐ": "およぐ", "飛ぶ": "とぶ", "笑う": "わらう", "泣く": "なく", "怒る": "おこる", "寝る": "ねる", "起きる": "おきる", "食べる": "たべる", "飲む": "のむ", "歌う": "うたう", "踊る": "おどる", "開ける": "あける", "閉める": "しめる", "始める": "はじめる", "終わる": "おわる", "終わり": "おわり", "始まり": "はじまり", "大きい": "おおきい", "小さい": "ちいさい", "高い": "たかい", "低い": "ひくい", "新しい": "あたらしい", "古い": "ふるい", "早い": "はやい", "遅い": "おそい", "強い": "つよい", "弱い": "よわい", "明るい": "あかるい", "暗い": "くらい", "遠い": "とおい", "近い": "ちかい", "広い": "ひろい", "狭い": "せまい", "深い": "ふかい", "浅い": "あさい", "重い": "おもい", "軽い": "かるい", "暑い": "あつい", "寒い": "さむい", "冷たい": "つめたい", "暖かい": "あたたかい", "忙しい": "いそがしい", "楽しい": "たのしい", "嬉しい": "うれしい", "悲しい": "かなしい", "難しい": "むずかしい", "易しい": "やさしい", "優しい": "やさしい", "美しい": "うつくしい", "美味しい": "おいしい", "美味い": "うまい", "素晴らしい": "すばらしい", "珍しい": "めずらしい", "懐かしい": "なつかしい", "恥ずかしい": "はずかしい", "素敵": "すてき", "立派": "りっぱ", "立場": "たちば", "気持ち": "きもち", "気持ちいい": "きもちいい", "一": "いち", "二": "に", "三": "さん", "四": "よん", "五": "ご", "六": "ろく", "七": "なな", "八": "はち", "九": "きゅう", "十": "じゅう", "百": "ひゃく", "千": "せん", "万": "まん", "円": "えん", "年": "とし", "日": "ひ", "時": "とき", "分": "ふん", "秒": "びょう", "週間": "しゅうかん", "曜日": "ようび", "月曜日": "げつようび", "火曜日": "かようび", "水曜日": "すいようび", "木曜日": "もくようび", "金曜日": "きんようび", "土曜日": "どようび", "日曜日": "にちようび", "大": "だい", "小": "しょう", "中": "ちゅう", "上": "うえ", "下": "した", "左": "ひだり", "右": "みぎ", "前": "まえ", "後": "あと", "内": "うち", "外": "そと", "東": "ひがし", "西": "にし", "南": "みなみ", "北": "きた"};
+(function(){
+"use strict";
+var src=document.getElementById("src"),segBox=document.getElementById("segments"),
+preview=document.getElementById("preview"),outHtml=document.getElementById("outHtml"),
+outAozora=document.getElementById("outAozora"),status=document.getElementById("status");
+var segments=[]; // {base, reading|null}
+var MAXLEN=0;
+Object.keys(RUBY_DICT).forEach(function(k){if(k.length>MAXLEN)MAXLEN=k.length;});
+function isKanji(ch){return /[一-鿿々〆ヶ]/.test(ch);}
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function analyze(text){
+  segments=[];
+  var i=0,plain="";
+  function flushPlain(){if(plain){segments.push({base:plain,reading:null});plain="";}}
+  while(i<text.length){
+    var matched=null;
+    for(var len=Math.min(MAXLEN,text.length-i);len>=1;len--){
+      var sub=text.substr(i,len);
+      if(Object.prototype.hasOwnProperty.call(RUBY_DICT,sub)){matched=sub;break;}
+    }
+    if(matched){
+      flushPlain();
+      segments.push({base:matched,reading:RUBY_DICT[matched]});
+      i+=matched.length;
+    }else if(isKanji(text[i])){
+      // 辞書にない漢字の連続は、まとまりとして手動入力に回す
+      flushPlain();
+      var j=i;
+      while(j<text.length&&isKanji(text[j])){
+        // 途中から辞書語が始まる場合はそこで切る
+        if(j>i){
+          var hit=false;
+          for(var l=Math.min(MAXLEN,text.length-j);l>=2;l--){
+            if(Object.prototype.hasOwnProperty.call(RUBY_DICT,text.substr(j,l))){hit=true;break;}
+          }
+          if(hit)break;
+        }
+        j++;
+      }
+      segments.push({base:text.slice(i,j),reading:""});
+      i=j;
+    }else{
+      plain+=text[i];i++;
+    }
+  }
+  flushPlain();
+}
+function renderSegments(){
+  segBox.innerHTML="";
+  if(!segments.length){segBox.innerHTML='<p class="note">文章が空です。</p>';return;}
+  segments.forEach(function(seg,idx){
+    if(seg.reading===null){
+      var span=document.createElement("span");
+      span.textContent=seg.base;span.style.fontSize="19px";
+      segBox.appendChild(span);
+      return;
+    }
+    var wrap=document.createElement("span");wrap.className="seg";
+    var base=document.createElement("span");base.className="base";base.textContent=seg.base;
+    var input=document.createElement("input");
+    input.value=seg.reading;input.placeholder="読みを入力";
+    input.setAttribute("aria-label",seg.base+"の読み");
+    input.addEventListener("input",function(){segments[idx].reading=input.value;renderOutputs();});
+    wrap.appendChild(base);wrap.appendChild(input);
+    segBox.appendChild(wrap);
+  });
+}
+function renderOutputs(){
+  var html="",aozora="",prev="";
+  segments.forEach(function(seg){
+    if(seg.reading){
+      html+="<ruby>"+esc(seg.base)+"<rt>"+esc(seg.reading)+"</rt></ruby>";
+      aozora+="｜"+seg.base+"《"+seg.reading+"》";
+      prev+="<ruby>"+esc(seg.base)+"<rt>"+esc(seg.reading)+"</rt></ruby>";
+    }else{
+      html+=esc(seg.base);aozora+=seg.base;prev+=esc(seg.base);
+    }
+  });
+  outHtml.value=html;outAozora.value=aozora;
+  preview.innerHTML=prev||"（ここにルビ付きで表示されます）";
+}
+document.getElementById("analyze").addEventListener("click",function(){
+  analyze(src.value);renderSegments();renderOutputs();
+  var empty=segments.filter(function(s){return s.reading==="";}).length;
+  status.textContent=empty?
+    "辞書にない漢字のまとまりが"+empty+"件あります。読みを手で入力してください。自動の読みも必ず確認してください。":
+    "読み候補を付けました。誤読がないか必ず確認してください。";
+});
+document.getElementById("sample").addEventListener("click",function(){
+  src.value="今日は良い天気なので、友達と公園へ散歩に行きます。桜の花が咲いていて、とても美しい景色でした。";
+  document.getElementById("analyze").click();
+});
+document.querySelectorAll(".copy").forEach(function(btn){
+  btn.addEventListener("click",function(){
+    var el=document.getElementById(btn.dataset.target);
+    if(!el.value){status.textContent="コピーする内容がありません。先に分割してください。";return;}
+    function done(){status.textContent="コピーしました。";}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(el.value).then(done,function(){el.select();document.execCommand("copy");done();});
+    }else{el.select();document.execCommand("copy");done();}
+  });
+});
+})();
+</script>
+
+<section class="card"><h2>よくある質問</h2>
+<h3>自動の読みは正確ですか？</h3><p>小規模な内蔵辞書による候補のため、人名・地名や文脈で変わる読みは誤読することがあります。必ず確認・修正してから使ってください。辞書にない漢字は空欄になるので手で入力してください。</p>
+<h3>入力した文章は送信されますか？</h3><p>されません。外部APIも使わず、すべてブラウザの中で処理します。</p>
+<h3>青空文庫形式とは何ですか？</h3><p>ルビ範囲の前に「｜」、読みを「《》」で囲む表記です（例：｜漢字《かんじ》）。小説投稿や電子書籍原稿でも広く使われています。</p>
+</section>
+</div>
+<!-- yd-related:start -->
+<nav aria-label="関連ツール" style="max-width:960px;margin:28px auto;padding:16px 20px;border:1px solid rgba(128,128,128,.45);border-radius:12px;line-height:1.6;">
+  <h2 style="font-size:1.05rem;margin:0 0 8px;">関連ツール</h2>
+  <ul style="margin:0;padding-left:1.2em;">
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.com/informatics/kyujitai.html" style="color:inherit;">旧字体・新字体変換</a> <span style="opacity:.65;font-size:.88em;">（情報）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.com/informatics/text-counter.html" style="color:inherit;">文字数・バイト数カウンタ</a> <span style="opacity:.65;font-size:.88em;">（情報）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.com/informatics/typing-test.html" style="color:inherit;">タイピング速度テスト</a> <span style="opacity:.65;font-size:.88em;">（情報）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.com/informatics/hash.html" style="color:inherit;">ハッシュ計算（SHA-256など）</a> <span style="opacity:.65;font-size:.88em;">（情報）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.com/informatics/qr-code.html" style="color:inherit;">QRコード生成</a> <span style="opacity:.65;font-size:.88em;">（情報）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.com/informatics/password-strength.html" style="color:inherit;">パスワード強度チェッカー</a> <span style="opacity:.65;font-size:.88em;">（情報）</span></li>
+  </ul>
+</nav>
+<!-- yd-related:end -->
+<footer>
+  <div class="wrap">
+    <p class="note">このサイトのツールは非公式の個人ツールです。計算結果は目安であり、正確性を保証するものではありません。大事な判断の前に、公式の情報もあわせてご確認ください。</p>
+    <p class="credit"><span style="display:inline-block">著作権は andy に帰属します。</span><span style="display:inline-block">無断転載を禁止します</span><span style="display:inline-block">（リンクは自由です）。</span><span style="display:inline-block">iframe等による埋め込み表示は、</span><span style="display:inline-block">埋め込み先できちんと</span><span style="display:inline-block">動作するか確認したうえで</span><span style="display:inline-block">自由です（動作は保証しません）。</span><span style="display:inline-block">プログラムの複製・転用も</span><span style="display:inline-block">禁止します。</span><span style="display:inline-block">｜© 2026-2027 andy</span></p>
+    <p class="credit">制作：andy × 熊八 🐾</p>
+  </div>
+  <p class="pp-footer" style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;column-gap:4px;row-gap:2px;"><a class="pp-link" style="white-space:nowrap" href="/privacy.html">プライバシーポリシー</a><a class="pp-link" style="white-space:nowrap" href="/about.html">運営者情報</a><a class="pp-link" style="white-space:nowrap" href="https://forms.gle/qwDBSCjG1rgiiRdT6" target="_blank" rel="noopener">お問い合わせ・ご意見</a></p>
+</footer>
+<script>
+(function(){
+  var btns=document.querySelectorAll("[data-ido-theme]");
+  function sync(){var cur=document.documentElement.dataset.theme||"kuma";btns.forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.idoTheme===cur));});}
+  btns.forEach(function(b){b.addEventListener("click",function(){document.documentElement.dataset.theme=b.dataset.idoTheme;try{localStorage.setItem("ido_theme_v1",b.dataset.idoTheme);}catch(e){}sync();});});
+  sync();
+})();
+</script>
+<!-- yd-all-tools --><script src="https://yorozu-dougubako.com/all-tools.js?v=581a9590bd" defer></script>
+</body>
+</html>

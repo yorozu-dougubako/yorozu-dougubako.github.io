@@ -1,5 +1,5 @@
 /* よろず道具箱 全ツール横断プルダウン ローダー（自動生成: seo-tools/build_all_tools.py）
-   全569件。手で編集しないこと。再生成で上書きされる。
+   全592件。手で編集しないこと。再生成で上書きされる。
    データ本体は all-tools-data.js に分け、ボタンに触れた時に読み込む（表示速度対策）。 */
 (function(){
 "use strict";
@@ -61,7 +61,7 @@ try{
   window.addEventListener("load",ydAttemptRestore);
  }
 }catch(e){}
-var TOOLS=null,COUNT=569,DATA_URL="https://yorozu-dougubako.com/all-tools-data.js?v=d6921e5071",loading=false,loadFailed=false;
+var TOOLS=null,COUNT=592,DATA_URL="https://yorozu-dougubako.com/all-tools-data.js?v=d6921e5071",loading=false,loadFailed=false;
 var css=".yd-at-btn{font:inherit;font-size:13px;font-weight:700;color:#12283f;background:#f2a81d;border:0;border-radius:999px;padding:5px 14px;cursor:pointer;white-space:nowrap}"
 +".yd-at-btn:hover{background:#ffc14d}"
 +".yd-at-bar{background:#12283f;padding:7px 12px;display:flex;justify-content:flex-end}"

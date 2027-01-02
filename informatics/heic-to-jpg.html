@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script>try{var _t=localStorage.getItem("ido_theme_v1");if(_t==="andy"||_t==="kuma")document.documentElement.dataset.theme=_t;}catch(e){}</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HEIC→JPG変換（無料・アップロードなし）｜情報ツール集</title>
+<link rel="icon" type="image/svg+xml" href="favicon-informatics.svg">
+<meta name="description" content="HEIC・HEIF形式の写真をJPGに変換する無料ツール。複数ファイルの一括変換と画質指定に対応。ファイルはアップロードされずブラウザ内で処理されます。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="情報ツール集">
+<meta property="og:title" content="HEIC→JPG変換（無料・アップロードなし）｜情報ツール集">
+<meta property="og:description" content="HEIC・HEIF形式の写真をJPGに変換する無料ツール。複数ファイルの一括変換と画質指定に対応。ファイルはアップロードされずブラウザ内で処理されます。">
+<meta property="og:url" content="https://yorozu-dougubako.com/informatics/heic-to-jpg.html">
+<meta property="og:image" content="https://yorozu-dougubako.com/informatics/ogp-informatics.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="canonical" href="https://yorozu-dougubako.com/informatics/heic-to-jpg.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://yorozu-dougubako.com/informatics/ogp-informatics.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QQ4435VBMK"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-QQ4435VBMK');
+</script>
+<style>
+:root{
+  --navy:#12283f; --navy2:#0b1a2c; --amber:#f2a007; --amber-d:#c77f02;
+  --bg:#f4f2ec; --card:#ffffff; --ink:#1d2733; --mut:#68707c;
+  --line:#ddd6c8; --red:#b03a2e; --green:#1e7d46; --soft:#fdf6e0;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.7}
+a{color:var(--navy)}
+header{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff;padding:22px 16px 18px;border-bottom:4px solid var(--amber)}
+header .wrap{max-width:980px;margin:0 auto}
+header h1{margin:0;font-size:24px;letter-spacing:.04em}
+header h1 .accent{color:var(--amber)}
+header p{margin:6px 0 0;font-size:13px;color:#cfd9e4}
+.wrap{max-width:980px;margin:0 auto;padding:0 12px}
+.note{font-size:12.5px;color:var(--mut)}
+.sitebar{background:var(--navy2);border-bottom:2px solid var(--amber)}
+.sitebar .sb-in{max-width:980px;margin:0 auto;padding:7px 12px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.sitebar a{color:#fff;text-decoration:none;font-size:13px}
+.sitebar a:hover{color:var(--amber)}
+.sitebar .sb-name{font-weight:700;letter-spacing:.03em;color:#fff;font-size:13px}
+.sitenav{background:var(--card);border-bottom:1px solid var(--line)}
+.sitenav .sn-in{max-width:980px;margin:0 auto;padding:8px 12px;display:flex;flex-wrap:wrap;gap:6px 16px}
+.sitenav a{font-size:13px;text-decoration:none;color:var(--navy)}
+.sitenav a:hover{text-decoration:underline;color:var(--amber-d)}
+.sitenav a.cur{font-weight:700;color:var(--amber-d)}
+.crumb{font-size:12.5px;color:var(--mut);margin:14px 0 2px}
+.crumb a{color:var(--navy);text-decoration:none}
+.crumb a:hover{text-decoration:underline}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;margin:14px 0;box-shadow:0 1px 3px rgba(18,40,63,.06)}
+.card h2{margin:0 0 10px;font-size:19px;color:var(--navy);border-left:5px solid var(--amber);padding-left:10px}
+.card h3{margin:16px 0 6px;font-size:16px;color:var(--navy)}
+.card p{margin:8px 0}
+.badge{display:inline-block;font-size:11.5px;font-weight:700;border-radius:999px;padding:1px 9px;line-height:1.7}
+.badge-lv{background:var(--navy);color:#fff}
+.badge-genre{background:var(--amber);color:#231a00}
+.badge-calc{background:var(--green);color:#fff}
+.tool-card{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;box-shadow:0 1px 3px rgba(18,40,63,.06);color:var(--ink);margin:12px 0}
+.tool-card:hover{border-color:var(--amber);box-shadow:0 2px 10px rgba(18,40,63,.13)}
+.tool-card h3{margin:0;font-size:17px;color:var(--navy)}
+.tool-card h3 a{color:var(--navy);text-decoration:none}
+.tool-card h3 a:hover{text-decoration:underline}
+.tool-card p{margin:8px 0 0;font-size:13.5px}
+.tool-card .tc-links{margin-top:10px;font-size:13.5px;display:flex;gap:18px;flex-wrap:wrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:2px 0 4px}
+.chip{border:2px solid var(--navy);background:var(--card);color:var(--navy);border-radius:999px;padding:6px 16px;font:inherit;font-size:13.5px;font-weight:700;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--navy);color:#fff}
+#searchResults h3{margin:14px 0 4px;font-size:16px;color:var(--navy)}
+.result-group-head{margin:18px 0 2px;font-size:16px;color:var(--navy);border-left:5px solid var(--amber);padding-left:10px}
+.result-group-head .rg-note{font-size:12.5px;font-weight:400;color:var(--mut);margin-left:8px}
+.jump-link{display:block;background:var(--soft);border:1px solid var(--amber);border-radius:10px;padding:12px 16px;margin:10px 0;color:var(--ink);text-decoration:none;font-weight:700}
+.jump-link:hover{border-color:var(--amber-d);text-decoration:underline}
+section.card{scroll-margin-top:12px}
+.summary-box{background:var(--soft);border:1px solid var(--amber);border-radius:10px;padding:14px 16px;font-size:15px;margin:12px 0}
+.summary-box .sb-lab{font-weight:700;color:var(--amber-d);font-size:12.5px;display:block;margin-bottom:4px}
+.formula{font-size:21px;text-align:center;padding:16px 10px;background:#fbfcfd;border:1px solid var(--line);border-radius:10px;margin:12px 0;letter-spacing:.03em}
+ol.steps{margin:8px 0;padding-left:22px}
+ol.steps li{margin-bottom:7px}
+.example{background:#fbfcfd;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:12px 0}
+.example .ex-q{font-weight:700}
+.tri-fig{text-align:center;margin:10px 0;color:var(--navy)}
+.linkcard{display:block;background:var(--navy);color:#fff;border-radius:10px;padding:16px;text-decoration:none;margin:14px 0}
+.linkcard:hover{background:var(--navy2)}
+.linkcard .lc-t{font-weight:700;font-size:16px}
+.linkcard .lc-d{font-size:13px;color:#cfd9e4;margin-top:4px}
+.field{margin:0 0 14px}
+.field label{display:block;font-weight:700;margin-bottom:5px}
+.field .fl-note{font-weight:400;font-size:12.5px;color:var(--mut)}
+.field input{width:100%;padding:12px 14px;font-size:17px;border:2px solid var(--navy);border-radius:10px;background:#fff;color:var(--ink)}
+.field input:focus{outline:3px solid var(--amber);outline-offset:0;border-color:var(--amber-d)}
+.btn{display:block;width:100%;min-height:50px;border:0;border-radius:10px;background:linear-gradient(180deg,#ffc44d,var(--amber));color:#231a00;font-size:16px;font-weight:800;cursor:pointer}
+.btn:hover{filter:brightness(1.05)}
+.err{display:none;background:#fdecea;border:1px solid var(--red);color:var(--red);border-radius:10px;padding:12px 14px;margin:14px 0;font-size:14px}
+.result{display:none;background:var(--card);border:2px solid var(--amber);border-radius:10px;padding:16px;margin:14px 0}
+.result .ans{font-size:23px;font-weight:800;color:var(--navy);margin:0 0 8px}
+footer{margin:26px 0 0;background:var(--navy2);color:#cfd9e4}
+footer .wrap{max-width:980px;margin:0 auto;padding:18px 12px}
+footer .note{color:#9fb0c1}
+footer .credit{margin:8px 0 0;font-size:13px;color:#fff}
+
+
+/* 数学コーナー固有のHUD調整 */
+html[data-theme="andy"] .sitenav{background:#0a1e30}
+html[data-theme="andy"] :is(.formula,.example){background:#0a1e30;color:#d8f1f6;border-color:rgba(110,205,230,.32)}
+html[data-theme="andy"] .badge-lv{color:#fff}
+html[data-theme="andy"] .badge-calc{color:#fff}
+html[data-theme="andy"] .tri-fig{color:#d8f1f6}
+html[data-theme="andy"] .linkcard{background:#0d2a42}
+html[data-theme="andy"] .err{background:rgba(255,82,82,.13);color:#ff9d94}
+html[data-theme="andy"] .chip[aria-pressed="true"]{background:linear-gradient(180deg,#8ff2ff,#46d9ec);color:#03222e;border-color:#46d9ec}
+html[data-theme="andy"] .jump-link{background:rgba(70,217,236,.10);color:#d8f1f6}
+html[data-theme="andy"] .result-group-head{color:#d8f1f6}
+
+
+/* プライバシーポリシー（共通・移動サイトと同一文面/同一流儀） */
+.pp-footer{text-align:center;margin:1rem 0 0;}
+.pp-link{background:none;border:0;padding:10px 14px;min-height:44px;color:inherit;opacity:.75;font-size:13px;text-decoration:underline;cursor:pointer;}
+.pp-overlay{position:fixed;inset:0;z-index:10001;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(8,18,30,.55);}
+.pp-overlay.open{display:flex;}
+.pp-dialog{width:100%;max-width:640px;max-height:min(86dvh,760px);display:flex;flex-direction:column;overflow:hidden;background:#fff;border:1px solid #d7dee6;border-radius:14px;box-shadow:0 12px 40px rgba(0,0,0,.25);color:#1c2b3a;text-align:left;}
+.pp-scroll{overflow-y:auto;padding:22px 22px 8px;-webkit-overflow-scrolling:touch;}
+.pp-actions{border-top:1px solid #d7dee6;padding:12px 22px 14px;}
+.pp-btn-row{display:flex;gap:10px;}
+.pp-close-btn{flex:1;min-height:48px;border:0;border-radius:9px;cursor:pointer;background:#16324f;color:#fff;font-size:15px;font-weight:700;}
+.privacy-policy h2{font-size:16px;margin:0 0 6px;}
+.privacy-policy p{font-size:13px;color:#42566b;line-height:1.8;}
+
+.article-lead{font-size:16px}
+.card ul{margin:8px 0;padding-left:22px}
+.card li{margin-bottom:7px}
+
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;word-break:break-all}
+.field textarea,.field select{width:100%;padding:12px 14px;font-size:16px;border:2px solid var(--navy);border-radius:10px;background:#fff;color:var(--ink);font-family:inherit}
+.field textarea:focus,.field select:focus{outline:3px solid var(--amber);border-color:var(--amber-d)}
+.field input[type="color"]{height:52px;padding:4px}
+.field input[type="range"]{padding:0;border:0}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+@media(max-width:640px){.row2,.row3{grid-template-columns:1fr}}
+table.tbl{width:100%;border-collapse:collapse;margin:10px 0;font-size:14px}
+table.tbl th,table.tbl td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+table.tbl th{background:var(--soft);color:var(--navy);white-space:nowrap}
+.meter{height:16px;border-radius:999px;background:rgba(127,127,127,.25);overflow:hidden;margin:8px 0}
+.meter>i{display:block;height:100%;width:0;background:var(--red);transition:width .25s}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:10px 0}
+.kv dt{font-weight:700;color:var(--navy)}
+.kv dd{margin:0}
+.copy-btn{border:2px solid var(--navy);background:var(--card);color:var(--navy);border-radius:999px;padding:4px 14px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.copy-btn:hover{border-color:var(--amber-d)}
+.swatch{height:110px;border-radius:10px;border:1px solid var(--line);margin:10px 0}
+#qrCanvas{display:block;margin:12px auto;max-width:100%;height:auto;background:#fff;border:1px solid var(--line)}
+.checks label{display:inline-flex;gap:6px;align-items:center;margin:0 14px 8px 0;font-weight:400}
+.checks input{width:auto}
+html[data-theme="andy"] .field textarea,html[data-theme="andy"] .field select,html[data-theme="andy"] .field input{background:#0a1e30;color:#d8f1f6}
+html[data-theme="andy"] table.tbl th{background:#0d2a42;color:#d8f1f6}
+html[data-theme="andy"] .kv dt{color:#d8f1f6}
+
+/* informatics-theme-fix */
+/* DEF/HUD 共通（既存ページの hud-theme-style と同一） */
+/* ===== DEF/HUD テーマ切替（共通） ===== */
+.ido-theme-switch{position:relative;z-index:1;display:flex;gap:4px;padding:4px;border:1px solid rgba(255,255,255,.18);border-radius:999px;background:rgba(255,255,255,.07);flex:none}
+.ido-theme-switch button{border:0;border-radius:999px;padding:6px 13px;background:transparent;box-shadow:none;color:#cfe2f3;font:inherit;font-size:12.5px;font-weight:800;line-height:1.25;cursor:pointer}
+.ido-theme-switch button[aria-pressed="true"]{background:linear-gradient(180deg,#ffc44d,var(--amber));color:#14273c}
+html[data-theme="andy"] .ido-theme-switch button[aria-pressed="true"]{background:linear-gradient(180deg,#8ff2ff,#46d9ec);color:#03222e;box-shadow:0 0 16px rgba(70,217,236,.55)}
+:root[data-theme="andy"]{color-scheme:dark;--navy:#1d4568;--navy2:#02070d;--amber:#46d9ec;--amber-d:#8ff2ff;--bg:#04090f;--card:#081623;--ink:#d8f1f6;--mut:#a9c9d9;--line:rgba(110,205,230,.32);--red:#ff6b61;--green:#3ddc97;--soft:rgba(70,217,236,.10);--good:#3ddc97;--bad:#ff6b61;--sat:#7cc7ff;--sun:#ff6b61}
+html[data-theme="andy"]{background:#04090f}
+html[data-theme="andy"] body{background:radial-gradient(900px 480px at 85% -120px,rgba(70,217,236,.13),rgba(70,217,236,0) 60%),repeating-linear-gradient(0deg,rgba(140,230,255,.022) 0 1px,transparent 1px 4px),linear-gradient(rgba(110,205,230,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(110,205,230,.045) 1px,transparent 1px),linear-gradient(180deg,#030a12,#04090f);background-size:auto,auto,52px 52px,52px 52px,auto}
+html[data-theme="andy"] a{color:#ffcf4d}
+html[data-theme="andy"] .sitebar a{color:#fff}
+html[data-theme="andy"] :is(.card h2,.card h3,.tool-card h3,.tool-card h3 a,.result .ans){color:#d8f1f6}
+html[data-theme="andy"] :is(.suggest,.chip,.plan,.rank li,.dir-cell,.hexbox.sub,.result .action,.checks label,.badges span,.rank-num,.prod .cond,.prod .nodatabox,.chips button,.tabs button,.cal-nav button,.btn-ghost,.btn.ghost,.presets button,.lp-line .lp,button.dbtn,.plan.dim){background:#0a1e30;color:#d8f1f6;border-color:rgba(110,205,230,.32)}
+html[data-theme="andy"] input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),html[data-theme="andy"] select,html[data-theme="andy"] textarea{background-color:#0a1a29;color:#d8f1f6;border-color:rgba(110,205,230,.42)}
+html[data-theme="andy"] :is(.badge,.best-b,.birthday-banner,.rank-num.top,.chip.active,button.draw,.mini.kyo,.mini.kichi){color:#03222e}
+html[data-theme="andy"] :is(.badge.badge-ins,.badge.badge-uranai,.badge.badge-mob,.badge.na,.badge.agency){color:#fff}
+/* 情報コーナー固有の調整 */
+:root{--mut:#5b6470;--amber-d:#966000}
+.ido-theme-switch .yd-theme-btn{border:0;border-radius:999px;padding:6px 13px;background:transparent;color:#cfe2f3}
+::placeholder{color:var(--mut);opacity:1}
+html[data-theme="andy"] .badge-lv{color:#fff}
+html[data-theme="andy"] .badge-calc{color:#03222e}
+html[data-theme="andy"] .copy-btn{background:#0a1e30;color:#d8f1f6;border-color:rgba(110,205,230,.42)}
+html[data-theme="andy"] .copy-btn:hover{border-color:#46d9ec}
+html[data-theme="andy"] .chip{border-color:rgba(110,205,230,.42)}
+html[data-theme="andy"] .checks label{background:transparent;color:#d8f1f6}
+html[data-theme="andy"] :is(.field input,.field textarea,.field select){border-color:rgba(110,205,230,.42)}
+html[data-theme="andy"] .meter{background:rgba(110,205,230,.18)}
+
+.drop{border:2px dashed var(--navy);border-radius:10px;padding:22px 14px;text-align:center;background:var(--soft);cursor:pointer}
+.drop.over{border-color:var(--amber-d);background:rgba(242,160,7,.18)}
+.drop input{display:none}
+.btn2{display:inline-block;min-height:46px;border:2px solid var(--navy);border-radius:10px;background:var(--card);color:var(--navy);font:inherit;font-weight:800;padding:9px 18px;cursor:pointer}
+.btn2:hover{border-color:var(--amber-d)}
+.btn2:disabled,.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn-danger{border-color:var(--red);color:var(--red)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+.btnrow .btn{width:auto;flex:1 1 200px;padding:0 18px}
+.filelist{list-style:none;margin:10px 0;padding:0}
+.filelist li{display:flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0;background:var(--card);flex-wrap:wrap}
+.filelist .fn{flex:1 1 180px;word-break:break-all;font-weight:700}
+.filelist img{width:56px;height:56px;object-fit:cover;border-radius:6px;border:1px solid var(--line)}
+.mini{border:1px solid var(--navy);background:var(--card);color:var(--navy);border-radius:8px;padding:4px 10px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.dl{display:inline-block;background:var(--green);color:#fff;border-radius:8px;padding:6px 14px;text-decoration:none;font-weight:800}
+.status{font-size:14px;margin:10px 0;white-space:pre-wrap}
+.bigstat{font-size:30px;font-weight:800;color:var(--navy)}
+canvas.view{width:100%;height:auto;background:#101820;border-radius:10px;border:1px solid var(--line)}
+video.view{width:100%;height:auto;background:#101820;border-radius:10px;border:1px solid var(--line)}
+.levelwrap{height:22px;border-radius:999px;background:rgba(127,127,127,.25);overflow:hidden}
+.levelwrap>i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--green),var(--amber),var(--red))}
+.kb{overflow-x:auto;padding:6px 0}
+.kb-row{display:flex;gap:5px;margin:5px 0;min-width:640px}
+.key{flex:1;text-align:center;border:1px solid var(--line);border-bottom-width:3px;border-radius:7px;padding:8px 2px;font-size:12.5px;background:var(--card);color:var(--ink);user-select:none}
+.key.wide{flex:1.8}.key.xwide{flex:2.6}.key.space{flex:6}
+.key.on{background:var(--amber);color:#231a00;border-color:var(--amber-d);font-weight:800}
+.key.seen{box-shadow:inset 0 0 0 2px var(--amber)}
+#reactBox{height:300px;border-radius:12px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:24px;font-weight:800;color:#fff;background:var(--navy);cursor:pointer;user-select:none;padding:16px;touch-action:manipulation}
+#reactBox.wait{background:#b03a2e}#reactBox.go{background:#1e7d46}#reactBox.early{background:#7d3c98}
+.type-target{font-size:21px;line-height:2;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:16px;letter-spacing:.04em}
+.type-target .ok{color:var(--green);font-weight:700}
+.type-target .ng{color:var(--red);text-decoration:underline}
+.type-target .cur{background:rgba(242,160,7,.45);border-radius:3px}
+.seg{display:inline-flex;flex-direction:column;gap:2px;margin:4px;padding:6px;border:1px solid var(--line);border-radius:8px;vertical-align:top;background:var(--card)}
+.seg .base{font-size:19px;text-align:center;font-weight:700}
+.seg input{width:110px;padding:6px;font-size:14px;border:1px solid var(--navy);border-radius:6px;background:var(--card);color:var(--ink)}
+.ruby-preview{font-size:22px;line-height:2.2;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:16px}
+.outbox{width:100%;min-height:90px;padding:12px;font-size:14px;border:2px solid var(--navy);border-radius:10px;background:var(--card);color:var(--ink);font-family:ui-monospace,Menlo,Consolas,monospace}
+html[data-theme="andy"] .bigstat{color:#d8f1f6}
+html[data-theme="andy"] .drop{background:rgba(70,217,236,.08)}
+html[data-theme="andy"] .seg input{background:#0a1e30}
+</style>
+<!-- yd-jsonld:start -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "HEIC→JPG変換（無料・アップロードなし）", "url": "https://yorozu-dougubako.com/informatics/heic-to-jpg.html", "inLanguage": "ja", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web browser", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "description": "HEIC・HEIF形式の写真をJPGに変換する無料ツール。複数ファイルの一括変換と画質指定に対応。ファイルはアップロードされずブラウザ内で処理されます。"}</script>
+<!-- yd-jsonld:end -->
+<!-- yd-preconnect --><link rel="preconnect" href="https://www.googletagmanager.com">
+<!-- yd-theme --><link rel="stylesheet" href="https://yorozu-dougubako.com/yorozu-theme.css?v=1126379260"><script src="https://yorozu-dougubako.com/yorozu-theme.js?v=1126379260"></script>
+<!-- yd-seo:start -->
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<link rel="alternate" hreflang="ja" href="https://yorozu-dougubako.com/informatics/heic-to-jpg.html">
+<link rel="alternate" hreflang="x-default" href="https://yorozu-dougubako.com/informatics/heic-to-jpg.html">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:title" content="HEIC→JPG変換（無料・アップロードなし）｜情報ツール集">
+<meta name="twitter:description" content="HEIC・HEIF形式の写真をJPGに変換する無料ツール。複数ファイルの一括変換と画質指定に対応。ファイルはアップロードされずブラウザ内で処理されます。">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "HEIC→JPG変換（無料・アップロードなし）｜情報ツール集", "url": "https://yorozu-dougubako.com/informatics/heic-to-jpg.html", "inLanguage": "ja", "isPartOf": {"@type": "WebSite", "name": "よろず道具箱", "url": "https://yorozu-dougubako.com/"}, "publisher": {"@type": "Organization", "name": "よろず道具箱", "url": "https://yorozu-dougubako.com/", "logo": "https://yorozu-dougubako.com/ogp.png"}, "primaryImageOfPage": "https://yorozu-dougubako.com/informatics/ogp-informatics.png", "description": "HEIC・HEIF形式の写真をJPGに変換する無料ツール。複数ファイルの一括変換と画質指定に対応。ファイルはアップロードされずブラウザ内で処理されます。"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "よろず道具箱", "item": "https://yorozu-dougubako.com/"}, {"@type": "ListItem", "position": 2, "name": "情報ツール集", "item": "https://yorozu-dougubako.com/informatics/"}, {"@type": "ListItem", "position": 3, "name": "HEIC→JPG変換（無料・アップロードなし）", "item": "https://yorozu-dougubako.com/informatics/heic-to-jpg.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "写真はサーバーに送られますか？", "acceptedAnswer": {"@type": "Answer", "text": "送られません。変換はお使いのブラウザの中だけで行われます。HEICを読めないブラウザでは変換プログラム（heic2any）をCDNから読み込みますが、写真のデータは外部へ送信されません。"}}, {"@type": "Question", "name": "変換できないときは？", "acceptedAnswer": {"@type": "Answer", "text": "CDNのライブラリを読み込めない環境（オフラインやネットワーク制限）では変換できません。接続を確認するか、SafariなどHEIC対応ブラウザでお試しください。壊れたファイルや、HEIC以外の形式（HEICSの連写など）も変換できない場合があります。"}}, {"@type": "Question", "name": "Exif情報や撮影日時は残りますか？", "acceptedAnswer": {"@type": "Answer", "text": "残りません。JPGは画像だけを書き出すため、撮影日時・位置情報などのExifは引き継がれません。元のHEICは保管しておくことをおすすめします。"}}]}]}</script>
+<!-- yd-seo:end -->
+</head>
+<body>
+<div class="sitebar"><div class="sb-in"><span class="sb-name">情報ツール集</span><span style="display:flex;align-items:center;gap:12px;"><a href="https://yorozu-dougubako.com/">よろず道具箱</a><div class="ido-theme-switch" role="group" aria-label="表示モード切替"><button type="button" data-ido-theme="kuma" aria-pressed="true">DEF</button><button type="button" data-ido-theme="andy" aria-pressed="false">HUD</button></div></span></div></div>
+<nav class="sitenav"><div class="sn-in">
+<a href="https://yorozu-dougubako.com/">よろず道具箱</a>
+<a href="https://yorozu-dougubako.com/mobility-simulator/">移動シミュレーター</a>
+<a href="https://yorozu-dougubako.com/money-tools/">お金計算ツール集</a>
+<a href="https://yorozu-dougubako.com/insurance/">保険ツール集</a>
+<a href="https://yorozu-dougubako.com/uranai/">占いツール集</a>
+<a href="https://yorozu-dougubako.com/history/">歴史人物名鑑</a>
+<a href="https://yorozu-dougubako.com/math/">数学ツール集</a>
+<a href="https://yorozu-dougubako.com/physics/">物理ツール集</a>
+<a href="https://yorozu-dougubako.com/chemistry/">化学ツール集</a>
+<a href="./" class="cur">情報ツール集</a>
+<a href="https://yorozu-dougubako.com/timecode.html">タイムコード変換</a>
+</div></nav>
+<header><div class="wrap"><h1>HEIC→JPG<span class="accent">変換</span></h1><p>iPhoneのHEIC写真をJPGに変換します。複数ファイル対応、画質指定可。ファイルは送信されず、ブラウザの中で変換されます。</p></div></header>
+<div class="wrap">
+<p class="crumb"><a href="./">情報ツール集トップ</a> ＞ ファイル変換 ＞ HEIC→JPG変換（無料・アップロードなし）</p>
+<p><span class="badge badge-genre">ファイル変換</span> <span class="badge badge-calc">ブラウザ内処理・アップロードなし</span></p>
+
+<section class="card">
+<h2>HEICをJPGに変換する</h2>
+<p>iPhoneで撮った写真のHEIC（HEIF）形式を、どこでも開けるJPGに変換します。<strong>ファイルはアップロードされません。</strong>変換はすべてお使いのブラウザの中で行われます。複数ファイルをまとめて選べます。</p>
+<label class="drop" id="drop"><input type="file" id="files" accept=".heic,.heif,image/heic,image/heif" multiple>
+<strong>ここをクリックしてHEICファイルを選ぶ</strong><br><span class="note">またはファイルをドラッグ＆ドロップ（複数可）</span></label>
+<div class="field" style="margin-top:14px"><label for="quality">JPGの画質 <span class="fl-note" id="qVal">90%</span></label>
+<input type="range" id="quality" min="50" max="100" value="90"></div>
+<div class="btnrow"><button class="btn" id="convert" disabled>JPGに変換する</button>
+<button class="btn2" id="clear">クリア</button></div>
+<p class="status" id="status" role="status"></p>
+<ul class="filelist" id="list"></ul>
+</section>
+<section class="card">
+<h2>仕組みと注意</h2>
+<h3>まずブラウザ標準のデコードを試します</h3>
+<p>Safariなど一部のブラウザはHEICを標準で読み込めます。このページはまずブラウザ標準の画像デコード（createImageBitmap）で読み込みを試し、成功すればそのままCanvas経由でJPGに書き出します。</p>
+<h3>読み込めないブラウザでは変換ライブラリを読み込みます</h3>
+<p>ChromeやFirefoxなど、HEICを標準で読めないブラウザでは、HEVCデコーダを内蔵したJavaScriptライブラリ「heic2any」をCDN（cdn.jsdelivr.net）から読み込んで変換します。HEICの圧縮方式HEVCのデコーダは数MB規模になり、ページ本体に埋め込むと全員に重い読み込みを強いるため、必要なときだけ外部から読み込む方式にしています。読み込むのはプログラムだけで、<strong>写真のデータが外部へ送信されることはありません</strong>。変換は端末の中で完結します。</p>
+<p>CDNからライブラリを読み込めない場合（オフライン、社内ネットワークの制限、広告ブロッカーなど）は変換できません。その場合は、ネットワーク接続を確認して再試行するか、SafariなどHEIC対応ブラウザで開くか、iPhone側で「設定 → カメラ → フォーマット → 互換性優先」に変えて撮り直す・共有時にJPGへ変換する方法をお試しください。</p>
+<h3>画質とファイルサイズ</h3>
+<p>画質90%前後が、見た目とサイズのバランスがよい目安です。100%にするとファイルは大きくなりますが、元のHEICより画質が良くなることはありません。JPGへの変換では、撮影日時などのExif情報は引き継がれません。また、HDRや深度情報（ポートレートモードのぼかし情報）もJPGには残りません。元のHEICファイルは消さずに保管しておくことをおすすめします。</p>
+<h3>HEICとは</h3>
+<p>HEICはHEIFという画像コンテナ形式の一種で、中身は動画用の圧縮技術HEVCで圧縮されています。同じ画質ならJPGの半分ほどのサイズになるため、iPhoneの標準保存形式になっています。反面、古いソフトやWindowsの標準環境では開けないことがあり、提出・共有の場面ではJPGへの変換が必要になることがあります。</p>
+</section>
+<script>
+(function(){
+"use strict";
+var input=document.getElementById("files"),drop=document.getElementById("drop"),
+list=document.getElementById("list"),status=document.getElementById("status"),
+btn=document.getElementById("convert"),q=document.getElementById("quality");
+var files=[];
+q.addEventListener("input",function(){document.getElementById("qVal").textContent=q.value+"%";});
+function fmt(n){return n<1024?n+" B":n<1048576?(n/1024).toFixed(1)+" KB":(n/1048576).toFixed(2)+" MB";}
+function setFiles(fs){
+  files=Array.prototype.filter.call(fs,function(f){return /\.hei[cf]$/i.test(f.name)||/hei[cf]/.test(f.type);});
+  list.innerHTML="";
+  files.forEach(function(f){
+    var li=document.createElement("li");
+    li.innerHTML='<span class="fn"></span><span class="note">'+fmt(f.size)+'</span><span class="res note">未変換</span>';
+    li.querySelector(".fn").textContent=f.name;
+    list.appendChild(li);
+  });
+  btn.disabled=!files.length;
+  status.textContent=files.length?files.length+"件のファイルを選択しました。":"HEICファイルが見つかりませんでした。.heic / .heif 形式のファイルを選んでください。";
+}
+input.addEventListener("change",function(){setFiles(input.files);});
+["dragover","dragenter"].forEach(function(e){drop.addEventListener(e,function(ev){ev.preventDefault();drop.classList.add("over");});});
+["dragleave","drop"].forEach(function(e){drop.addEventListener(e,function(ev){ev.preventDefault();drop.classList.remove("over");});});
+drop.addEventListener("drop",function(ev){setFiles(ev.dataTransfer.files);});
+document.getElementById("clear").addEventListener("click",function(){files=[];list.innerHTML="";input.value="";btn.disabled=true;status.textContent="";});
+var libPromise=null;
+function loadLib(){
+  if(window.heic2any)return Promise.resolve();
+  if(libPromise)return libPromise;
+  libPromise=new Promise(function(resolve,reject){
+    var s=document.createElement("script");
+    s.src="https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js";
+    s.onload=function(){window.heic2any?resolve():reject(new Error("ライブラリを読み込めませんでした"));};
+    s.onerror=function(){libPromise=null;reject(new Error("変換ライブラリ（CDN）を読み込めませんでした。ネットワーク接続やブロッカーを確認して再試行するか、SafariなどHEIC対応ブラウザでお試しください。"));};
+    document.head.appendChild(s);
+  });
+  return libPromise;
+}
+function bitmapToJpeg(bmp,quality){
+  return new Promise(function(resolve,reject){
+    var c=document.createElement("canvas");c.width=bmp.width;c.height=bmp.height;
+    c.getContext("2d").drawImage(bmp,0,0);
+    c.toBlob(function(b){b?resolve(b):reject(new Error("JPGへの書き出しに失敗しました"));},"image/jpeg",quality);
+  });
+}
+function convertOne(file,quality){
+  // 1) ブラウザ標準デコード
+  if(window.createImageBitmap){
+    return createImageBitmap(file).then(function(bmp){return bitmapToJpeg(bmp,quality);})
+    .catch(function(){return convertWithLib(file,quality);});
+  }
+  return convertWithLib(file,quality);
+}
+function convertWithLib(file,quality){
+  return loadLib().then(function(){
+    return window.heic2any({blob:file,toType:"image/jpeg",quality:quality});
+  }).then(function(out){return Array.isArray(out)?out[0]:out;});
+}
+btn.addEventListener("click",function(){
+  btn.disabled=true;
+  var quality=Number(q.value)/100,done=0,failed=0;
+  var items=list.children;
+  var chain=Promise.resolve();
+  files.forEach(function(f,i){
+    chain=chain.then(function(){
+      status.textContent="変換中… "+(i+1)+" / "+files.length+"（"+f.name+"）";
+      return convertOne(f,quality).then(function(blob){
+        done++;
+        var url=URL.createObjectURL(blob);
+        var li=items[i];
+        var img=document.createElement("img");img.src=url;img.alt="";
+        li.insertBefore(img,li.firstChild);
+        var res=li.querySelector(".res");
+        res.textContent="→ JPG "+fmt(blob.size);
+        var a=document.createElement("a");a.className="dl";a.href=url;
+        a.download=f.name.replace(/\.hei[cf]$/i,"")+".jpg";a.textContent="ダウンロード";
+        li.appendChild(a);
+      }).catch(function(err){
+        failed++;
+        items[i].querySelector(".res").textContent="失敗: "+(err&&err.message?err.message:err);
+      });
+    });
+  });
+  chain.then(function(){
+    status.textContent="完了: 成功 "+done+"件"+(failed?" / 失敗 "+failed+"件":"")+"。ダウンロードボタンから保存してください。";
+    btn.disabled=false;
+  });
+});
+})();
+</script>
+
+<section class="card"><h2>よくある質問</h2>
+<h3>写真はサーバーに送られますか？</h3><p>送られません。変換はお使いのブラウザの中だけで行われます。HEICを読めないブラウザでは変換プログラム（heic2any）をCDNから読み込みますが、写真のデータは外部へ送信されません。</p>
+<h3>変換できないときは？</h3><p>CDNのライブラリを読み込めない環境（オフラインやネットワーク制限）では変換できません。接続を確認するか、SafariなどHEIC対応ブラウザでお試しください。壊れたファイルや、HEIC以外の形式（HEICSの連写など）も変換できない場合があります。</p>
+<h3>Exif情報や撮影日時は残りますか？</h3><p>残りません。JPGは画像だけを書き出すため、撮影日時・位置情報などのExifは引き継がれません。元のHEICは保管しておくことをおすすめします。</p>
+</section>
+</div>
+<!-- yd-related:start -->
+<nav aria-label="関連ツール" style="max-width:960px;margin:28px auto;padding:16px 20px;border:1px solid rgba(128,128,128,.45);border-radius:12px;line-height:1.6;">
+  <h2 style="font-size:1.05rem;margin:0 0 8px;">関連ツール</h2>
+  <ul style="margin:0;padding-left:1.2em;">
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.com/informatics/image-compress.html" style="color:inherit;">画像を指定KB以下に圧縮</a> <span style="opacity:.65;font-size:.88em;">（情報）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.com/informatics/pdf-merge-split.html" style="color:inherit;">PDF結合・分割</a> <span style="opacity:.65;font-size:.88em;">（情報）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.com/informatics/camera-test.html" style="color:inherit;">カメラテスト</a> <span style="opacity:.65;font-size:.88em;">（情報）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.com/informatics/data-size.html" style="color:inherit;">データ容量変換（GB・TB・ビット）</a> <span style="opacity:.65;font-size:.88em;">（情報）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.com/informatics/qr-code.html" style="color:inherit;">QRコード生成</a> <span style="opacity:.65;font-size:.88em;">（情報）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.com/informatics/hash.html" style="color:inherit;">ハッシュ計算（SHA-256など）</a> <span style="opacity:.65;font-size:.88em;">（情報）</span></li>
+  </ul>
+</nav>
+<!-- yd-related:end -->
+<footer>
+  <div class="wrap">
+    <p class="note">このサイトのツールは非公式の個人ツールです。計算結果は目安であり、正確性を保証するものではありません。大事な判断の前に、公式の情報もあわせてご確認ください。</p>
+    <p class="credit"><span style="display:inline-block">著作権は andy に帰属します。</span><span style="display:inline-block">無断転載を禁止します</span><span style="display:inline-block">（リンクは自由です）。</span><span style="display:inline-block">iframe等による埋め込み表示は、</span><span style="display:inline-block">埋め込み先できちんと</span><span style="display:inline-block">動作するか確認したうえで</span><span style="display:inline-block">自由です（動作は保証しません）。</span><span style="display:inline-block">プログラムの複製・転用も</span><span style="display:inline-block">禁止します。</span><span style="display:inline-block">｜© 2026-2027 andy</span></p>
+    <p class="credit">制作：andy × 熊八 🐾</p>
+  </div>
+  <p class="pp-footer" style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;column-gap:4px;row-gap:2px;"><a class="pp-link" style="white-space:nowrap" href="/privacy.html">プライバシーポリシー</a><a class="pp-link" style="white-space:nowrap" href="/about.html">運営者情報</a><a class="pp-link" style="white-space:nowrap" href="https://forms.gle/qwDBSCjG1rgiiRdT6" target="_blank" rel="noopener">お問い合わせ・ご意見</a></p>
+</footer>
+<script>
+(function(){
+  var btns=document.querySelectorAll("[data-ido-theme]");
+  function sync(){var cur=document.documentElement.dataset.theme||"kuma";btns.forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.idoTheme===cur));});}
+  btns.forEach(function(b){b.addEventListener("click",function(){document.documentElement.dataset.theme=b.dataset.idoTheme;try{localStorage.setItem("ido_theme_v1",b.dataset.idoTheme);}catch(e){}sync();});});
+  sync();
+})();
+</script>
+<!-- yd-all-tools --><script src="https://yorozu-dougubako.com/all-tools.js?v=581a9590bd" defer></script>
+</body>
+</html>
