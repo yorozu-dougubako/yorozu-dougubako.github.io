@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script>try{var _t=localStorage.getItem("ido_theme_v1");if(_t==="andy"||_t==="kuma")document.documentElement.dataset.theme=_t;}catch(e){}</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>履歴書の年月一覧生成機（学歴・職歴・和暦西暦切替）｜情報ツール集</title>
+<link rel="icon" type="image/svg+xml" href="favicon-informatics.svg">
+<meta name="description" content="生年月日から小学校〜大学の入学・卒業年月を自動生成し、学歴・職歴・資格の行を編集して履歴書に貼れるテキストを出力する無料ツール。和暦／西暦切替、改元境界対応、浪人・留年調整付き。入力は送信されません。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="情報ツール集">
+<meta property="og:title" content="履歴書の年月一覧生成機（学歴・職歴・和暦西暦切替）｜情報ツール集">
+<meta property="og:description" content="生年月日から入学・卒業年月を自動生成。学歴・職歴・資格を編集して、履歴書にそのまま貼れる年月一覧を出力。和暦／西暦切替・改元境界対応。">
+<meta property="og:url" content="https://yorozu-dougubako.com/informatics/rirekisho-nengetsu.html">
+<meta property="og:image" content="https://yorozu-dougubako.com/informatics/ogp-informatics.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="canonical" href="https://yorozu-dougubako.com/informatics/rirekisho-nengetsu.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://yorozu-dougubako.com/informatics/ogp-informatics.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QQ4435VBMK"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-QQ4435VBMK');
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"履歴書の年月一覧生成機","url":"https://yorozu-dougubako.com/informatics/rirekisho-nengetsu.html","description":"生年月日から小学校〜大学の入学・卒業年月を自動生成し、学歴・職歴・資格の行を編集して履歴書に貼れるテキストを出力する無料ツール。和暦／西暦切替、改元境界対応。","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":"ja","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"4月1日生まれと4月2日生まれで入学年は変わりますか？","acceptedAnswer":{"@type":"Answer","text":"変わります。日本の学年は4月2日〜翌年4月1日生まれが同学年で、4月1日生まれは1つ上の学年に入ります。たとえば2000年4月1日生まれの小学校入学は2006年4月、2000年4月2日生まれは2007年4月です。"}},{"@type":"Question","name":"履歴書の年月は和暦と西暦どちらで書きますか？","acceptedAnswer":{"@type":"Answer","text":"どちらでも構いませんが、履歴書全体でどちらか一方に統一するのが原則です。生年月日・学歴・職歴・資格で表記を混ぜないようにしましょう。"}},{"@type":"Question","name":"2019年3月卒業は平成何年ですか？","acceptedAnswer":{"@type":"Answer","text":"平成31年3月です。2019年4月30日までが平成31年、5月1日から令和元年なので、2019年3月の卒業は平成31年、2019年4月の入学も平成31年4月と書きます。"}}]}</script>
+<style>
+:root{--navy:#12283f;--navy2:#0b1a2c;--amber:#f2a007;--amber-d:#c77f02;--bg:#f4f2ec;--card:#fff;--ink:#1d2733;--mut:#68707c;--line:#ddd6c8;--soft:#fdf6e0}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.65}
+header{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff;padding:22px 16px 18px;border-bottom:4px solid var(--amber)}
+header .wrap{max-width:980px;margin:0 auto}header h1{margin:0;font-size:24px;letter-spacing:.04em}
+header h1 .accent{color:var(--amber)}header p{margin:6px 0 0;font-size:13px;color:#cfd9e4}
+.wrap{max-width:980px;margin:0 auto;padding:0 12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0;box-shadow:0 1px 3px rgba(18,40,63,.06)}
+.card h2{margin:0 0 10px;font-size:17px;color:var(--navy);border-left:5px solid var(--amber);padding-left:9px}
+.note{font-size:12.5px;color:var(--mut)}a{color:#1d4e89}
+label{display:block;font-size:13px;color:var(--mut);margin:10px 0 4px}
+input,select,textarea{font-size:16px;padding:9px 10px;border:1px solid #b9b2a2;border-radius:7px;background:#fff;color:var(--ink);max-width:100%}
+button{background:var(--navy);color:#fff;border:0;border-radius:7px;padding:10px 18px;font-size:15px;cursor:pointer;min-height:44px}
+button:hover{background:var(--amber-d)}
+button.sub{background:#fff;color:var(--navy);border:1.5px solid var(--line);padding:8px 14px;font-size:14px}
+button.sub:hover{border-color:var(--amber);background:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0 16px}
+.rowline{display:flex;flex-wrap:wrap;gap:6px;align-items:center;border:1px solid var(--line);border-radius:9px;padding:8px;margin:8px 0;background:#fff}
+.rowline .ym{font-weight:700;color:var(--navy);min-width:118px;font-size:14px}
+.rowline .age{font-size:12.5px;color:var(--mut);min-width:64px}
+.rowline input[type=number]{width:82px;padding:7px 8px;font-size:15px}
+.rowline input[type=text]{flex:1 1 220px;padding:7px 9px;font-size:15px}
+.rowline select{padding:7px 6px;font-size:14px}
+.rowline .mini{min-height:38px;padding:6px 10px;font-size:13px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.seg{display:inline-flex;border:1.5px solid var(--line);border-radius:9px;overflow:hidden}
+.seg button{background:#fff;color:var(--navy);border-radius:0;min-height:44px;padding:9px 20px}
+.seg button[aria-pressed=true]{background:var(--navy);color:#fff}
+textarea#out{width:100%;min-height:300px;font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:15px;line-height:1.8;white-space:pre}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.links a{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 13px;text-decoration:none;font-size:13.5px}
+.links a:hover{border-color:var(--amber);background:var(--soft)}
+footer{max-width:980px;margin:26px auto 0;padding:18px 16px 30px;border-top:1px solid var(--line);color:var(--mut);font-size:12.5px;text-align:center}
+@media print{
+ header,.noprint,footer{display:none!important}
+ body{background:#fff}
+ .card{border:0;box-shadow:none;margin:0;padding:0}
+ textarea#out{border:0;min-height:auto}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap"><h1>履歴書の<span class="accent">年月一覧</span>生成機</h1><p>生年月日から入学・卒業年月を自動生成。学歴・職歴・資格を並べて、貼れるテキストで出力。</p></div></header>
+<div class="wrap">
+
+<div class="card noprint"><h2>1. 生年月日と進学の条件</h2>
+<div class="grid">
+<div><label for="birth">生年月日</label><input type="date" id="birth"></div>
+<div><label for="univ">大学・短大・専門学校</label>
+<select id="univ">
+<option value="4">大学（4年制）</option>
+<option value="2">短期大学（2年制）</option>
+<option value="2">専門学校（2年制）</option>
+<option value="3">専門学校（3年制）</option>
+<option value="4">専門学校（4年制）</option>
+<option value="6">大学＋大学院修士（6年）</option>
+<option value="0">進学しない（高校まで）</option>
+</select></div>
+<div><label for="ronin">浪人年数（高校卒業〜大学入学）</label><input type="number" id="ronin" min="0" max="10" value="0"></div>
+<div><label for="ryunen">留年・休学年数（大学在学中）</label><input type="number" id="ryunen" min="0" max="10" value="0"></div>
+</div>
+<p class="note">日本の学年制度（4月2日〜翌年4月1日生まれが同学年、入学は満6歳になった年の4月）で計算します。たとえば2000年4月1日生まれの小学校入学は2006年4月、2000年4月2日生まれは2007年4月です。入力内容はサーバーへ送信されず、このブラウザの中だけで処理します。</p>
+<div class="btns"><button id="gen" type="button">学歴の年月を生成する</button></div>
+<p class="note" id="genmsg" aria-live="polite"></p>
+</div>
+
+<div class="card noprint"><h2>2. 行の編集（学歴・職歴・資格）</h2>
+<p class="note">年月と内容は直接書き換えられます。学校名・会社名はご自身のものを入れてください（例示は「○○高等学校」のような一般形だけを置いています）。↑↓で並び替え、×で削除できます。各行の右には当時の満年齢が出ます。</p>
+<div id="rows"></div>
+<div class="btns">
+<button class="sub" id="add-gaku" type="button">＋ 学歴の行</button>
+<button class="sub" id="add-shoku" type="button">＋ 職歴（入社・退社のペア）</button>
+<button class="sub" id="add-shikaku" type="button">＋ 資格の行</button>
+<button class="sub" id="sort" type="button">年月順に並べ直す</button>
+</div>
+</div>
+
+<div class="card"><h2>3. 出力（履歴書に貼れるテキスト）</h2>
+<div class="btns noprint">
+<span class="seg" role="group" aria-label="年号の表記">
+<button id="era-seireki" type="button" aria-pressed="true">西暦</button>
+<button id="era-wareki" type="button" aria-pressed="false">和暦</button>
+</span>
+<button id="copy" type="button">コピーする</button>
+<button class="sub" id="print" type="button">印刷する</button>
+</div>
+<p class="note noprint">履歴書の年月は、西暦か和暦のどちらか一方に統一するのが原則です。生年月日・学歴・職歴・資格で表記を混ぜないよう、切り替えは全体に効きます。改元境界は日付単位で判定します（2019年4月は平成31年、2019年5月から令和元年。1989年1月7日まで昭和64年、1月8日から平成元年）。年月だけの行は、その月の1日時点の元号で表示します。</p>
+<textarea id="out" readonly aria-label="生成された年月一覧"></textarea>
+<p class="note" id="copymsg" aria-live="polite"></p>
+</div>
+
+<div class="card noprint"><h2>関連ツール</h2><div class="links">
+<a href="../uranai/wareki.html">和暦西暦変換</a>
+<a href="../uranai/nenrei-hayamihyo.html">年齢早見表</a>
+<a href="../uranai/yakudoshi.html">厄年早見表</a>
+<a href="text-counter.html">文字数カウント</a>
+<a href="ruby.html">ルビ振り</a>
+<a href="kyujitai.html">旧字体・新字体変換</a>
+</div></div>
+</div>
+<footer>
+<p>このサイトのツールは非公式の個人ツールです。生成結果は目安であり、正確性を保証するものではありません。提出前にご自身の記録と照合してください。</p>
+<p>著作権は andy に帰属します。無断転載を禁止します（リンクは自由です）。プログラムの複製・転用も禁止します。｜© 2026-2027 andy</p>
+<p>制作：andy × 熊八 🐾</p>
+<p><a href="/privacy.html">プライバシーポリシー</a>　<a href="/about.html">運営者情報</a></p>
+</footer>
+<script>
+"use strict";
+/* 和暦変換：uranai/wareki.html と同じ元号境界テーブル */
+var ERAS=[
+ {name:"明治",start:[1868,9,8],end:[1912,7,29],base:1867},
+ {name:"大正",start:[1912,7,30],end:[1926,12,24],base:1911},
+ {name:"昭和",start:[1926,12,25],end:[1989,1,7],base:1925},
+ {name:"平成",start:[1989,1,8],end:[2019,4,30],base:1988},
+ {name:"令和",start:[2019,5,1],end:null,base:2018}
+];
+function cmp(a,b){for(var i=0;i<3;i++){if(a[i]!==b[i])return a[i]<b[i]?-1:1;}return 0;}
+function eraOf(y,m,d){var t=[y,m,d];
+ for(var i=0;i<ERAS.length;i++){var e=ERAS[i];
+  if(cmp(t,e.start)>=0&&(!e.end||cmp(t,e.end)<=0))return{name:e.name,year:y-e.base};}
+ return null;}
+function warekiYM(y,m){var r=eraOf(y,m,1);if(!r)return y+"年";
+ return r.name+(r.year===1?"元":r.year)+"年";}
+
+/* 学年計算 */
+function elementaryEntranceYear(by,bm,bd){
+ /* 4月2日〜翌4月1日生まれが同学年。4月1日生まれは1つ上の学年 */
+ var afterApr1=(bm>4)||(bm===4&&bd>=2);
+ return by+(afterApr1?7:6);
+}
+function ageAt(by,bm,bd,y,m){
+ /* その月の1日時点の満年齢（入学月の4月1日時点など） */
+ var a=y-by;
+ if(m<bm||(m===bm&&1<bd))a--;
+ return a;
+}
+
+var rows=[]; /* {cat,y,m,text} */
+var eraMode="seireki";
+var birth=null;
+
+function fmtYM(y,m){
+ return eraMode==="wareki" ? warekiYM(y,m)+" "+m+"月" : y+"年 "+m+"月";
+}
+function $(id){return document.getElementById(id);}
+
+function generate(){
+ var v=$("birth").value,msg=$("genmsg");
+ if(!v){msg.textContent="生年月日を入力してください。";return;}
+ var p=v.split("-").map(Number);birth=p;
+ var e=elementaryEntranceYear(p[0],p[1],p[2]);
+ var ronin=Math.max(0,Number($("ronin").value)||0);
+ var ryunen=Math.max(0,Number($("ryunen").value)||0);
+ var univYears=Number($("univ").value);
+ var univLabel=$("univ").selectedOptions[0].textContent;
+ var gaku=[
+  {cat:"学歴",y:e,m:4,text:"○○市立○○小学校 入学"},
+  {cat:"学歴",y:e+6,m:3,text:"○○市立○○小学校 卒業"},
+  {cat:"学歴",y:e+6,m:4,text:"○○市立○○中学校 入学"},
+  {cat:"学歴",y:e+9,m:3,text:"○○市立○○中学校 卒業"},
+  {cat:"学歴",y:e+9,m:4,text:"○○高等学校 入学"},
+  {cat:"学歴",y:e+12,m:3,text:"○○高等学校 卒業"}
+ ];
+ if(univYears>0){
+  var uin=e+12+ronin, uout=uin+univYears+ryunen;
+  var kind=univLabel.indexOf("短期大学")>=0?"○○短期大学":
+           univLabel.indexOf("専門学校")>=0?"○○専門学校":"○○大学";
+  gaku.push({cat:"学歴",y:uin,m:4,text:kind+" 入学"});
+  gaku.push({cat:"学歴",y:uout,m:3,text:kind+" 卒業"});
+ }
+ /* 既存の職歴・資格は残し、学歴だけ差し替える */
+ rows=gaku.concat(rows.filter(function(r){return r.cat!=="学歴";}));
+ msg.textContent="学歴"+gaku.length+"行を生成しました。学校名を書き換えてください。";
+ render();
+}
+
+function render(){
+ var box=$("rows");box.innerHTML="";
+ rows.forEach(function(r,i){
+  var div=document.createElement("div");div.className="rowline";
+  var ym=document.createElement("span");ym.className="ym";ym.textContent=fmtYM(r.y,r.m);
+  var cat=document.createElement("select");cat.setAttribute("aria-label","分類");
+  ["学歴","職歴","資格"].forEach(function(c){
+   var o=document.createElement("option");o.value=c;o.textContent=c;
+   if(c===r.cat)o.selected=true;cat.appendChild(o);});
+  cat.addEventListener("change",function(){r.cat=cat.value;renderOut();});
+  var yi=document.createElement("input");yi.type="number";yi.value=r.y;yi.setAttribute("aria-label","年（西暦）");
+  yi.addEventListener("input",function(){r.y=Number(yi.value)||r.y;ym.textContent=fmtYM(r.y,r.m);age.textContent=ageText(r);renderOut();});
+  var mi=document.createElement("input");mi.type="number";mi.min=1;mi.max=12;mi.value=r.m;mi.setAttribute("aria-label","月");
+  mi.addEventListener("input",function(){r.m=Math.min(12,Math.max(1,Number(mi.value)||1));ym.textContent=fmtYM(r.y,r.m);age.textContent=ageText(r);renderOut();});
+  var ti=document.createElement("input");ti.type="text";ti.value=r.text;ti.setAttribute("aria-label","内容");
+  ti.addEventListener("input",function(){r.text=ti.value;renderOut();});
+  var age=document.createElement("span");age.className="age";age.textContent=ageText(r);
+  function mini(label,fn){var b=document.createElement("button");b.type="button";
+   b.className="sub mini";b.textContent=label;b.addEventListener("click",fn);return b;}
+  div.appendChild(ym);div.appendChild(cat);div.appendChild(yi);div.appendChild(mi);
+  div.appendChild(ti);div.appendChild(age);
+  div.appendChild(mini("↑",function(){if(i>0){var t=rows[i-1];rows[i-1]=rows[i];rows[i]=t;render();}}));
+  div.appendChild(mini("↓",function(){if(i<rows.length-1){var t=rows[i+1];rows[i+1]=rows[i];rows[i]=t;render();}}));
+  div.appendChild(mini("×",function(){rows.splice(i,1);render();}));
+  box.appendChild(div);
+ });
+ renderOut();
+}
+function ageText(r){
+ if(!birth)return "";
+ var a=ageAt(birth[0],birth[1],birth[2],r.y,r.m);
+ return a>=0?"満"+a+"歳":"";
+}
+function renderOut(){
+ var cats=["学歴","職歴","資格"],lines=[];
+ var now=new Date();
+ cats.forEach(function(c){
+  var rs=rows.filter(function(r){return r.cat===c;});
+  if(!rs.length)return;
+  lines.push(c);
+  rs.forEach(function(r){
+   var text=r.text;
+   var future=(r.y>now.getFullYear())||(r.y===now.getFullYear()&&r.m>now.getMonth()+1);
+   if(future&&/卒業$/.test(text))text+="見込み";
+   if(future&&/退社$/.test(text))text+="予定";
+   lines.push(fmtYM(r.y,r.m)+"\t"+text);
+  });
+  lines.push("");
+ });
+ $("out").value=lines.join("\n").replace(/\n+$/,"\n");
+}
+
+$("gen").addEventListener("click",generate);
+$("add-gaku").addEventListener("click",function(){
+ rows.push({cat:"学歴",y:new Date().getFullYear(),m:4,text:"○○学校 入学"});render();});
+$("add-shoku").addEventListener("click",function(){
+ var y=new Date().getFullYear();
+ rows.push({cat:"職歴",y:y,m:4,text:"株式会社○○ 入社"});
+ rows.push({cat:"職歴",y:y,m:12,text:"株式会社○○ 退社"});render();});
+$("add-shikaku").addEventListener("click",function(){
+ rows.push({cat:"資格",y:new Date().getFullYear(),m:1,text:"○○資格 取得"});render();});
+$("sort").addEventListener("click",function(){
+ rows.sort(function(a,b){return a.y-b.y||a.m-b.m;});render();});
+function setEra(mode){
+ eraMode=mode;
+ $("era-seireki").setAttribute("aria-pressed",String(mode==="seireki"));
+ $("era-wareki").setAttribute("aria-pressed",String(mode==="wareki"));
+ render();
+}
+$("era-seireki").addEventListener("click",function(){setEra("seireki");});
+$("era-wareki").addEventListener("click",function(){setEra("wareki");});
+$("copy").addEventListener("click",function(){
+ var out=$("out"),msg=$("copymsg");
+ function done(){msg.textContent="コピーしました。履歴書の学歴・職歴欄に貼り付けてください。";}
+ if(navigator.clipboard&&navigator.clipboard.writeText){
+  navigator.clipboard.writeText(out.value).then(done,function(){
+   out.select();document.execCommand("copy");done();});
+ }else{out.select();document.execCommand("copy");done();}
+});
+$("print").addEventListener("click",function(){window.print();});
+render();
+window.Rirekisho={eraOf:eraOf,warekiYM:warekiYM,elementaryEntranceYear:elementaryEntranceYear,ageAt:ageAt};
+</script>
+<!-- yd-all-tools --><script src="https://yorozu-dougubako.com/all-tools.js?v=581a9590bd" defer></script>
+</body>
+</html>
