@@ -1,0 +1,25 @@
+{
+ "name": "画像を指定KB以下に圧縮（無料・アップロードなし）",
+ "short_name": "画像を指定KB以下に圧縮（無",
+ "lang": "ja",
+ "start_url": "./image-compress.html",
+ "scope": "./",
+ "id": "./image-compress.html",
+ "display": "standalone",
+ "background_color": "#12283f",
+ "theme_color": "#12283f",
+ "icons": [
+  {
+   "src": "app-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
