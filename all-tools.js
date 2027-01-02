@@ -11,6 +11,56 @@ try{
   else{fetch("https://yorozu-counter.wankodo01.workers.dev/hit",{method:"POST",headers:{"Content-Type":"text/plain"},body:ydHit,keepalive:true}).catch(function(){});}
  }
 }catch(e){}
+/* リロード復元（全ページ共通・神名録出典書庫と同じ構造）:
+   ページのスクロール位置をsessionStorageに保存し、リロード／戻る・進むの時に
+   元の位置へ戻す（タブを閉じたら消える）。遅延読み込みで後から高さが伸びる
+   ページ（神社神名録等）でも底へ飛ばないよう、届くまで短く再試行し、
+   復元中はスクロールアンカリングと位置保存を止める。利用者が触れたら即やめる。 */
+try{
+ var ydStateKey="yd-view-state:"+location.pathname;
+ var ydSavedY=0;
+ try{var ydSaved=JSON.parse(sessionStorage.getItem(ydStateKey)||"null");if(ydSaved&&typeof ydSaved.y==="number")ydSavedY=ydSaved.y;}catch(e){}
+ if("scrollRestoration" in history)history.scrollRestoration="manual";
+ var ydNavType="";
+ try{var ydNav=performance.getEntriesByType("navigation")[0];if(ydNav)ydNavType=ydNav.type;}catch(e){}
+ var ydHashAnchor=false;
+ try{if(location.hash.length>1&&document.getElementById(decodeURIComponent(location.hash.slice(1))))ydHashAnchor=true;}catch(e){}
+ var ydRestoring=ydSavedY>0&&(ydNavType==="reload"||ydNavType==="back_forward"||(ydNavType===""&&!ydHashAnchor));
+ var ydSaveTimer=null;
+ function ydSave(){
+  if(ydRestoring)return;
+  try{sessionStorage.setItem(ydStateKey,JSON.stringify({y:window.scrollY}));}catch(e){}
+ }
+ function ydSaveSoon(){if(ydSaveTimer)return;ydSaveTimer=setTimeout(function(){ydSaveTimer=null;ydSave();},200);}
+ window.addEventListener("scroll",ydSaveSoon,{passive:true});
+ window.addEventListener("pagehide",ydSave);
+ if(ydRestoring){
+  var ydAnchorStyle=document.createElement("style");
+  ydAnchorStyle.textContent="html{overflow-anchor:none!important}";
+  document.head.appendChild(ydAnchorStyle);
+  var ydDeadline=Date.now()+10000,ydTimer=null;
+  function ydFinishRestore(){
+   if(!ydRestoring)return;
+   ydRestoring=false;
+   if(ydTimer)clearInterval(ydTimer);
+   if(ydAnchorStyle.parentNode)ydAnchorStyle.parentNode.removeChild(ydAnchorStyle);
+   ["wheel","touchstart","keydown","pointerdown"].forEach(function(ev){
+    window.removeEventListener(ev,ydFinishRestore,{passive:true});});
+   ydSave();
+  }
+  function ydAttemptRestore(){
+   window.scrollTo({top:ydSavedY,behavior:"instant"});
+   var ydMax=document.documentElement.scrollHeight-window.innerHeight;
+   if(Math.abs(window.scrollY-ydSavedY)<=2&&ydMax>=ydSavedY-2)ydFinishRestore();
+   else if(Date.now()>ydDeadline)ydFinishRestore();
+  }
+  ["wheel","touchstart","keydown","pointerdown"].forEach(function(ev){
+   window.addEventListener(ev,ydFinishRestore,{passive:true});});
+  ydAttemptRestore();
+  ydTimer=setInterval(ydAttemptRestore,100);
+  window.addEventListener("load",ydAttemptRestore);
+ }
+}catch(e){}
 var TOOLS=null,COUNT=569,DATA_URL="https://yorozu-dougubako.com/all-tools-data.js?v=d6921e5071",loading=false,loadFailed=false;
 var css=".yd-at-btn{font:inherit;font-size:13px;font-weight:700;color:#12283f;background:#f2a81d;border:0;border-radius:999px;padding:5px 14px;cursor:pointer;white-space:nowrap}"
 +".yd-at-btn:hover{background:#ffc14d}"
