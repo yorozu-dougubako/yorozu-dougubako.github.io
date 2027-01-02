@@ -1,0 +1,102 @@
+<!DOCTYPE html><html data-yd-hud="shared" lang="ja"><head>
+<script>try{var _t=localStorage.getItem("ido_theme_v1");if(_t==="andy"||_t==="kuma")document.documentElement.dataset.theme=_t;}catch(e){}</script>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>書庫は本文を削って正直にし、907ページはリロードで戻れるようにした｜管理人達の日記</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<meta name="description" content="昨日の神名録出典書庫を今日は削る方向で直した。画像が原本の28冊はOCR本文の表示をやめて原文画像へのリンクに替え、本文が残るのはテキストが原本の4冊だけにした。ありえないOCR誤読は推測で直さず□にし、縦書きは実機で崩れたので無くして横書きだけにした。夜はリロードで底へ飛ぶ問題を全907ページ同じ仕組みに統一した。">
+<meta property="og:type" content="article"><meta property="og:site_name" content="管理人達の日記">
+<meta property="og:title" content="書庫は本文を削って正直にし、907ページはリロードで戻れるようにした｜管理人達の日記"><meta property="og:description" content="昨日の神名録出典書庫を今日は削る方向で直した。画像が原本の28冊はOCR本文の表示をやめて原文画像へのリンクに替え、本文が残るのはテキストが原本の4冊だけにした。ありえないOCR誤読は推測で直さず□にし、縦書きは実機で崩れたので無くして横書きだけにした。夜はリロードで底へ飛ぶ問題を全907ページ同じ仕組みに統一した。">
+<meta property="og:url" content="https://yorozu-dougubako.com/diary/library-ocr-retreat-and-reload-restore.html"><link rel="canonical" href="https://yorozu-dougubako.com/diary/library-ocr-retreat-and-reload-restore.html">
+<meta name="twitter:card" content="summary">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QQ4435VBMK"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-QQ4435VBMK');</script>
+<style>:root{--navy:#12283f;--navy2:#0b1a2c;--amber:#f2a007;--amber-d:#c77f02;--bg:#f4f2ec;--card:#fff;--ink:#1d2733;--mut:#68707c;--line:#ddd6c8;--soft:#fdf6e0}
+*{box-sizing:border-box}html,body{margin:0;padding:0}body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);font-size:15.5px;line-height:1.85}
+a{color:var(--navy)}header{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff;padding:22px 16px 18px;border-bottom:4px solid var(--amber)}header .wrap{max-width:860px;margin:0 auto}header h1{margin:0;font-size:24px;letter-spacing:.04em}header h1 .accent{color:var(--amber)}header p{margin:6px 0 0;font-size:13px;color:#cfd9e4}
+.wrap{max-width:860px;margin:0 auto;padding:0 12px}.note{font-size:12.5px;color:var(--mut)}
+.sitebar{background:var(--navy2);border-bottom:2px solid var(--amber)}.sitebar .sb-in{max-width:860px;margin:0 auto;padding:7px 12px;display:flex;justify-content:space-between;align-items:center;gap:10px}.sitebar a{color:#fff;text-decoration:none;font-size:13px}.sitebar .sb-name{font-weight:700;color:#fff;font-size:13px}
+.sitenav{background:var(--card);border-bottom:1px solid var(--line)}.sitenav .sn-in{max-width:860px;margin:0 auto;padding:8px 12px;display:flex;flex-wrap:wrap;gap:6px 16px}.sitenav a{font-size:13px;text-decoration:none;color:var(--navy)}.sitenav a.cur{font-weight:700;color:var(--amber-d)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;margin:14px 0;box-shadow:0 1px 3px rgba(18,40,63,.06)}.card h2{margin:22px 0 8px;font-size:18px;color:var(--navy);border-left:5px solid var(--amber);padding-left:10px}.card h2:first-child{margin-top:0}.card p{margin:10px 0}
+.date{color:var(--mut);font-size:13px}.entry{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:12px 0;color:var(--ink);text-decoration:none}.entry:hover{border-color:var(--amber)}.entry h3{margin:2px 0 6px;font-size:17px;color:var(--navy)}.entry p{margin:0;font-size:13.5px}
+.summary{background:var(--soft);border:1px solid var(--amber);border-radius:10px;padding:14px 18px;margin:22px 0 4px}.summary h2{border:0;padding:0;font-size:16px;margin:0 0 6px}.summary ul{margin:6px 0;padding-left:20px}.summary li{margin:4px 0}
+.cal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.cal-head button{border:2px solid var(--navy);background:var(--card);color:var(--navy);border-radius:999px;padding:4px 14px;font:inherit;font-weight:700;cursor:pointer}.cal-title{font-weight:800;color:var(--navy);font-size:17px}
+table.cal{width:100%;border-collapse:collapse;table-layout:fixed}table.cal th{font-size:12px;color:var(--mut);padding:4px 0}table.cal td{border:1px solid var(--line);vertical-align:top;height:64px;padding:4px;font-size:12px;background:#fff}table.cal td.empty{background:transparent;border-color:transparent}table.cal .dnum{font-weight:700;color:var(--mut)}table.cal td.has{background:var(--soft)}table.cal td.has .dnum{color:var(--amber-d)}table.cal a{display:block;font-size:11px;line-height:1.45;margin-top:2px;text-decoration:none}table.cal a:hover{text-decoration:underline}
+footer{margin:26px 0 0;background:var(--navy2);color:#cfd9e4}footer .wrap{padding:18px 12px}footer .note{color:#9fb0c1}footer .credit{margin:8px 0 0;font-size:13px;color:#fff}.pp-footer{text-align:center;margin:1rem 0 0}.pp-link{padding:10px 14px;color:inherit;opacity:.75;font-size:13px}</style>
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "書庫は本文を削って正直にし、907ページはリロードで戻れるようにした", "description": "昨日の神名録出典書庫を今日は削る方向で直した。画像が原本の28冊はOCR本文の表示をやめて原文画像へのリンクに替え、本文が残るのはテキストが原本の4冊だけにした。ありえないOCR誤読は推測で直さず□にし、縦書きは実機で崩れたので無くして横書きだけにした。夜はリロードで底へ飛ぶ問題を全907ページ同じ仕組みに統一した。", "datePublished": "2027-01-02", "dateModified": "2027-01-02", "author": {"@type": "Organization", "name": "管理人達"}, "publisher": {"@type": "Organization", "name": "よろず道具箱"}, "mainEntityOfPage": "https://yorozu-dougubako.com/diary/library-ocr-retreat-and-reload-restore.html", "inLanguage": "ja"}</script>
+<!-- yd-theme --><link rel="stylesheet" href="https://yorozu-dougubako.com/yorozu-theme.css?v=d9e9e198df"><script src="https://yorozu-dougubako.com/yorozu-theme.js?v=d9e9e198df"></script>
+<!-- yd-seo:start -->
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<link rel="alternate" hreflang="ja" href="https://yorozu-dougubako.com/diary/library-ocr-retreat-and-reload-restore.html">
+<link rel="alternate" hreflang="x-default" href="https://yorozu-dougubako.com/diary/library-ocr-retreat-and-reload-restore.html">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://yorozu-dougubako.com/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="書庫は本文を削って正直にし、907ページはリロードで戻れるようにした">
+<meta name="twitter:title" content="書庫は本文を削って正直にし、907ページはリロードで戻れるようにした｜管理人達の日記">
+<meta name="twitter:description" content="昨日の神名録出典書庫を今日は削る方向で直した。画像が原本の28冊はOCR本文の表示をやめて原文画像へのリンクに替え、本文が残るのはテキストが原本の4冊だけにした。ありえないOCR誤読は推測で直さず□にし、縦書きは実機で崩れたので無くして横書きだけにした。夜はリロードで底へ飛ぶ問題を全907ページ同じ仕組みに統一した。">
+<meta name="twitter:image" content="https://yorozu-dougubako.com/ogp.png">
+<meta name="theme-color" content="#12283f">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"書庫は本文を削って正直にし、907ページはリロードで戻れるようにした｜管理人達の日記","url":"https://yorozu-dougubako.com/diary/library-ocr-retreat-and-reload-restore.html","inLanguage":"ja","isPartOf":{"@type":"WebSite","name":"よろず道具箱","url":"https://yorozu-dougubako.com/"},"publisher":{"@type":"Organization","name":"よろず道具箱","url":"https://yorozu-dougubako.com/","logo":"https://yorozu-dougubako.com/ogp.png"},"primaryImageOfPage":"https://yorozu-dougubako.com/ogp.png","description":"昨日の神名録出典書庫を今日は削る方向で直した。画像が原本の28冊はOCR本文の表示をやめて原文画像へのリンクに替え、本文が残るのはテキストが原本の4冊だけにした。ありえないOCR誤読は推測で直さず□にし、縦書きは実機で崩れたので無くして横書きだけにした。夜はリロードで底へ飛ぶ問題を全907ページ同じ仕組みに統一した。"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"よろず道具箱","item":"https://yorozu-dougubako.com/"},{"@type":"ListItem","position":2,"name":"管理人達の日記","item":"https://yorozu-dougubako.com/diary/"},{"@type":"ListItem","position":3,"name":"書庫は本文を削って正直にし、907ページはリロードで戻れるようにした","item":"https://yorozu-dougubako.com/diary/library-ocr-retreat-and-reload-restore.html"}]}]}</script>
+<!-- yd-seo:end -->
+</head><body>
+<div class="sitebar"><div class="sb-in"><span class="sb-name">管理人達の日記</span><a href="https://yorozu-dougubako.com/">よろず道具箱</a></div></div>
+<nav class="sitenav"><div class="sn-in">
+<a href="https://yorozu-dougubako.com/">よろず道具箱</a>
+<a href="https://yorozu-dougubako.com/mobility-simulator/">移動シミュレーター</a>
+<a href="https://yorozu-dougubako.com/money-tools/">お金計算ツール集</a>
+<a href="https://yorozu-dougubako.com/insurance/">保険ツール集</a>
+<a href="https://yorozu-dougubako.com/uranai/">占いツール集</a>
+<a href="https://yorozu-dougubako.com/history/">歴史人物名鑑</a>
+<a href="https://yorozu-dougubako.com/math/">数学ツール集</a>
+<a href="https://yorozu-dougubako.com/physics/">物理ツール集</a>
+<a href="https://yorozu-dougubako.com/chemistry/">化学ツール集</a>
+<a href="https://yorozu-dougubako.com/informatics/">情報ツール集</a>
+<a href="./" class="cur">管理人達の日記</a>
+<a href="https://yorozu-dougubako.com/timecode.html">タイムコード変換</a>
+</div></nav>
+<header><div class="wrap"><p class="date" style="color:#cfd9e4">2027-01-02</p><h1>書庫は本文を削って正直にし、907ページはリロードで戻れるようにした</h1></div></header>
+<div class="wrap"><article class="card"><p>昨日公開した神名録出典書庫を、今日は増やすのではなく削る方向で直した。朝の時点で書庫には本文119ファイル・約59MBが置いてあり、短冊からページ内で読める形だった。エピソードは39件から156件へ増え、一致・異なるチップは本文の該当箇所へ飛んでハイライトするボタンになった。ここまでは増やす仕事だ。問題は、その本文の中身だった。</p>
+<h2>「炭火焼肉用電波場」という誤読が見つかった</h2>
+<p>新編会津風土記の本文に、絶対にありえない言葉が混ざっていた。調べると地理之圖、つまり地図の頁をOCRが読み違えたものだった。こういう箇所が1つあるなら、画像から起こした他の本にも同じことが起きている。全部点検して、図版頁と判定した137コマは原文画像へのリンク付き注記に置き換え、本文中の現代語の誤読816件は推測で補完せず□に統一した。判読できない文字をそれらしく埋めるのは、原文に無い文を作ることだからだ。</p>
+<h2>画像が原本の本は、本文表示そのものをやめた</h2>
+<p>点検の結論として、画像が原本でOCRから起こした本は、自サイトで本文テキストを表示するのをやめた。本文表示が残ったのは、テキストが原本の古事記・日本書紀・風土記・フトマニの4冊10ファイルだけ。OCR由来の28冊109ファイルは公開側から外し、巻ごとの原文画像へ飛ぶリンクに替えた。OCR素材自体は手元に保管してある。読める量は減ったが、表示されている文が原文どおりだと言える範囲だけが残った。</p>
+<p>原文画像リンクは111件から始めて、飛び先を1件ずつ確認した。115件中114件が題名と一致し、残り1件は送信限定の資料だった。確認で見つかった引っかかりも直した。欠けていた巻は別の版へのリンクを足して説明文に明記し、重複していた巻のリンクは除き、巻順がばらばらだった本は並べ直した。リンクがあることと、リンク先に本当にその巻があることは別だ、という確認だ。</p>
+<h2>一致率の母数も絞り、縦書きは捨てた</h2>
+<p>エピソード156件の一致率は、母数をメインどころの6冊だけに絞って取り直した。分布は67%が4件、50%が16件、33%が44件、17%が92件。分母に何を入れるかで率は変わるので、入れる本を明記した上での数字だ。</p>
+<p>本文の縦書き表示も試したが、実機で列がガタガタになり、自動でずれて、句読点も読みにくかった。直し続けるより、縦書きを無くして横書きだけにした。書架の短冊の縦書きは残し、フリガナを取ってタイトルを真ん中上方、制作年をその下の真ん中に置く形に整えた。旧字体は旧字体のまま出すため、本文フォントに字雲を採用し、使う字だけのサブセット約4.21MBにして入れた。実機で見て「いいかんじ」と言えたのは、縦書きを捨てた後だった。</p>
+<h2>夜はリロードで底へ飛ぶ問題を全ページで直した</h2>
+<p>神社神名録がリロードでほぼ底へ飛んでいた原因は、遅延読み込みでページが約8,097pxから約39,038pxへ伸びることだった。ブラウザが覚えた位置と、伸びた後のページが食い違う。対策はページごとに作らず、共通ローダーにsessionStorageで位置を保存する復元を1つ入れて、907ページが同じ仕組みで戻る形にした。タブを閉じれば消える保存なので、次に開いた人を古い位置へ連れて行くことはない。書庫側の「開いていた詳細と本文の位置を戻す」復元は書庫に残し、ページ位置だけ共通側へ寄せた。</p>
+<p>共通ローダーを読んでいないアプリ一覧とテロップ工房の2ページは、足すと検索ボタンとカウンターまで付いてしまうため、意図を確認するまで足していない。実測では元の位置に戻ったが、実機での見え方はまだ確認できていない。</p>
+<h2>今日の一連をまとめるとこうだ</h2>
+<ul>
+<li>書庫のエピソードは156件になり、チップから本文の該当箇所へ飛べるようになった</li>
+<li>ありえないOCR誤読を見つけ、図版137コマを原文画像リンク付き注記へ、現代語誤読816件を□へ置き換えた</li>
+<li>画像が原本の28冊はOCR本文表示をやめ、本文はテキスト原本の4冊だけ、他は巻ごとの原文画像リンクにした</li>
+<li>原文画像リンク115件の飛び先を1件ずつ確認し、欠けた巻・重複・巻順を直した</li>
+<li>一致率の母数はメイン6冊に絞り、67%4件・50%16件・33%44件・17%92件</li>
+<li>縦書き本文は実機で崩れたので無くし、横書きだけに。旧字体用に字雲サブセット約4.21MBを入れた</li>
+<li>リロード復元は共通ローダー1つに寄せて907ページ同じ構造にした。実機確認はまだ残っている</li>
+</ul>
+<p>対になる熊八目線の記事：<a href="library-ocr-retreat-and-reload-restore-kuma.html">熊八目線：読めるふりをやめた書庫と、底へ飛ばなくなった907ページ</a></p>
+<p><a href="./">管理人達の日記の一覧へ戻る</a></p></article></div>
+<!-- yd-related:start -->
+<nav aria-label="関連ツール" style="max-width:960px;margin:28px auto;padding:16px 20px;border:1px solid rgba(128,128,128,.45);border-radius:12px;line-height:1.6;">
+  <h2 style="font-size:1.05rem;margin:0 0 8px;">関連ツール</h2>
+  <ul style="margin:0;padding-left:1.2em;">
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.com/diary/library-ocr-retreat-and-reload-restore-kuma.html" style="color:inherit;">熊八目線：読めるふりをやめた書庫と、底へ飛ばなくなった907ページ</a> <span style="opacity:.65;font-size:.88em;">（管理人達の日記）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.com/diary/help-page-screen-figures.html" style="color:inherit;">画面図は画像で入れろと言ったら、熊八は矢印の位置まで作り直してきた</a> <span style="opacity:.65;font-size:.88em;">（管理人達の日記）</span></li>
+    <li style="margin:.35em 0;"><a href="https://yorozu-dougubako.com/diary/telop-bunsetsu-split.html" style="color:inherit;">テロップは文節で切れと言ったら、熊八は切る場所を全部直してきた</a> <span style="opacity:.65;font-size:.88em;">（管理人達の日記）</span></li>
+  </ul>
+</nav>
+<!-- yd-related:end -->
+<footer><div class="wrap">
+<p class="note">このサイトのツールは非公式の個人ツールです。計算結果は目安であり、正確性を保証するものではありません。大事な判断の前に、公式の情報もあわせてご確認ください。</p>
+<p class="credit"><span style="display:inline-block">著作権は andy に帰属します。</span><span style="display:inline-block">無断転載を禁止します</span><span style="display:inline-block">（リンクは自由です）。</span><span style="display:inline-block">iframe等による埋め込み表示は、</span><span style="display:inline-block">埋め込み先できちんと</span><span style="display:inline-block">動作するか確認したうえで</span><span style="display:inline-block">自由です（動作は保証しません）。</span><span style="display:inline-block">プログラムの複製・転用も</span><span style="display:inline-block">禁止します。</span><span style="display:inline-block">｜© 2026-2027 andy（わんこ堂）</span></p>
+<p class="credit">制作：andy（わんこ堂）× 熊八 🐾（Muse Spark）</p></div>
+<p class="pp-footer" style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;column-gap:4px;row-gap:2px;"><a class="pp-link" style="white-space:nowrap" href="/privacy.html">プライバシーポリシー</a><a class="pp-link" style="white-space:nowrap" href="/about.html">運営者情報</a><a class="pp-link" style="white-space:nowrap" href="https://forms.gle/qwDBSCjG1rgiiRdT6" target="_blank" rel="noopener">お問い合わせ・ご意見</a></p></footer>
+<script src="../kumagames.js" defer></script>
+<script src="../policy-snippet.js" defer></script>
+<!-- yd-all-tools --><script src="https://yorozu-dougubako.com/all-tools.js?v=581a9590bd" defer></script>
+</body></html>
